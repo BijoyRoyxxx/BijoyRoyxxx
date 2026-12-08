@@ -1,41 +1,93 @@
-<!-- Animated Wave Banner Header with Text
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=161B22&height=250&section=header&text=BIJOY%20ROY&fontSize=65&textColor=ffffff&descColor=c9d1d9&animation=twinkling&fontAlignY=45&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%26%20Systems%20Builder&descAlignY=65&descAlign=50" alt="Header Banner" />
-</div> -->
-
+<!-- Animated SVG Hero Banner -->
 <p align="center">
-  <img src="./src/github-header-banner.png" alt="Bijoy Roy Header Banner" width="100%">
+  <img src="./src/hero-banner.svg" alt="Bijoy Roy Animated Header Banner" width="100%" />
 </p>
 
-<br/>
+<!-- Live Typing Subtitle -->
+<p align="center">
+  <a href="https://github.com/BijoyRoyxxx">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%7C+TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+Node.js;AI+Systems+Builder+%7C+LangGraph+%E2%80%A2+FastAPI+%E2%80%A2+PyTorch+%E2%80%A2+pgvector;Engineering+Autonomous+Agents%2C+Trust+Intel+%26+Real-Time+Dashboards" alt="Typing SVG" />
+  </a>
+</p>
 
-<!-- BADGES ROW -->
+<!-- BADGES & QUICK NAVIGATION ROW -->
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=BijoyRoyxxx&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub Followers](https://img.shields.io/github/followers/BijoyRoyxxx?style=for-the-badge&color=orange&label=FOLLOWERS)
 ![GitHub Stars](https://img.shields.io/github/stars/BijoyRoyxxx?style=for-the-badge&color=yellow&label=STARS)
 
-</div>
-
 <br/>
 
-<!-- ABOUT ME -->
-### Hi 👋, I'm **Bijoy Roy**
+[![Cockpit](https://img.shields.io/badge/⚡_Cockpit-0F172A?style=flat-square&logoColor=38BDF8)](#developer-cockpit)
+[![Telemetry](https://img.shields.io/badge/🧬_Live_Telemetry-0F172A?style=flat-square&logoColor=38BDF8)](#live-telemetry)
+[![Projects](https://img.shields.io/badge/🚀_Projects-0F172A?style=flat-square&logoColor=38BDF8)](#featured-projects)
+[![Skills](https://img.shields.io/badge/🛠️_Tech_Stack-0F172A?style=flat-square&logoColor=38BDF8)](#my-skills)
+[![Analytics](https://img.shields.io/badge/📊_Analytics-0F172A?style=flat-square&logoColor=38BDF8)](#github-analytics)
+[![Contact](https://img.shields.io/badge/📬_Connect-0F172A?style=flat-square&logoColor=38BDF8)](#contact-me)
 
-> **Full Stack Developer | JavaScript • TypeScript • React • Next.js • Node.js • Python • FastAPI**  
-> Building scalable, user-friendly web applications and AI-powered systems from front to back.
+</div>
 
-- 🎓 **B.Tech CSE** student from **India**, passionate about clean code, problem solving, and end-to-end engineering
-- 🔭 Building **multi-agent AI engineering tools**, **trust & security intelligence platforms**, and **real-time operational dashboards**
-- 🌱 Currently exploring **autonomous LLM agent loops**, **vector search (`pgvector`)**, and **cloud-native architectures**
-- 💬 Ask me about **React, Next.js, TypeScript, FastAPI, Node.js, and Full-Stack AI Systems**
-- 📫 Reach me at **[broy12345joy@gmail.com](mailto:broy12345joy@gmail.com)**
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- DEVELOPER COCKPIT -->
+<a id="developer-cockpit"></a>
+## ⚡ Developer Cockpit &amp; System Architecture
+
+<p align="center">
+  <img src="./src/developer-cockpit.svg" alt="Developer Terminal Profile and System Architecture Map" width="100%" />
+</p>
+
+- 🎓 **B.Tech CSE** student from **India**, focused on clean code, problem solving, and end-to-end engineering
+- 🔭 Building **multi-agent AI engineering tools**, **explainable trust intelligence**, and **real-time operational dashboards**
+- 🌱 Exploring **autonomous LLM agent loops**, **vector search (`pgvector`)**, and **containerized cloud deployments**
 - ⚡ Fun fact: **I think I am not Funny** 😄
 
----
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- AUTO-UPDATING LIVE TELEMETRY HUD -->
+<a id="live-telemetry"></a>
+## 🧬 Live GitHub Telemetry HUD
+
+<p align="center">
+  <img src="./src/live-telemetry.svg" alt="Auto-Updating Live GitHub Telemetry HUD" width="100%" />
+</p>
+
+<p align="center">
+  <sub><i>Self-updating HUD generated directly from the GitHub API via <a href="./.github/workflows/telemetry.yml">GitHub Actions</a> — zero external stat-card downtime.</i></sub>
+</p>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- FEATURED PROJECTS -->
+<a id="featured-projects"></a>
+## 🚀 Featured Projects
+
+| Project | Summary | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **AutoMend** | Autonomous multi-agent bug hunter &amp; auto-PR engine with Tree-sitter AST indexing, Docker sandboxes &amp; SSE streaming | `Python` `LangGraph` `FastAPI` `Next.js` `Docker` | [GitHub](https://github.com/BijoyRoyxxx/AutoMend) |
+| **CYBERNEXUS** | Passive, explainable website &amp; message trust intelligence combining heuristics, DNS/TLS checks, ML &amp; LLM explanations | `Python` `TypeScript` `React` `FastAPI` `Solidity` | [GitHub](https://github.com/BijoyRoyxxx/CYBERNEXUS) |
+| **RESQNET** | Multilingual (EN/BN/HI) disaster-report &amp; emergency coordination portal with Leaflet maps &amp; local Gemma/Ollama extraction | `TypeScript` `React` `Python` `FastAPI` `PostgreSQL` | [GitHub](https://github.com/BijoyRoyxxx/RESQNET) • [![Live](https://img.shields.io/badge/Live_App-0B7869?style=flat-square&logo=render&logoColor=white)](https://resqnet-7w72.onrender.com/) |
+| **TenderPulse AI** | Automated B2B tender, RFP &amp; grant matcher using `nomic-embed-text-v1.5`, Supabase `pgvector` &amp; LLM bid briefs | `Python` `PyTorch` `FastAPI` `Supabase` | [GitHub](https://github.com/BijoyRoyxxx/tenderpulseAI) |
+| **GEO-SHIELD** | Real-time mine subsidence monitoring, Isolation Forest anomaly detection &amp; TimesFM forecasting early-warning dashboard | `Python` `FastAPI` `JavaScript` `Scikit-learn` | [GitHub](https://github.com/BijoyRoyxxx/AI-enabled-Low-Cost-Real-Time-Mine-Subsidence-Monitoring-Prediction-and-Early-Warning-System-) • [![Live](https://img.shields.io/badge/Live_App-000000?style=flat-square&logo=vercel&logoColor=white)](https://ai-enabled-low-cost-real-time-mine.vercel.app/) |
+| **Email Dashboard** | Full-stack email campaign &amp; contact management dashboard with automated mail workflows | `JavaScript` `React` `Python` | [GitHub](https://github.com/BijoyRoyxxx/Professional-Email-Dashboard) • [![Live](https://img.shields.io/badge/Live_App-000000?style=flat-square&logo=vercel&logoColor=white)](https://professional-email-dashboard.vercel.app/) |
+
+<details>
+<summary><b>🔍 Click to Inspect System Architectures &amp; Engineering Highlights</b></summary>
+<br/>
+
+- **AutoMend**: Runs a cyclic LangGraph state machine (`Planner → Reproducer → Coder → Verifier`) over Tree-sitter ASTs, verifies patches inside network-isolated Docker sandboxes (`512m` RAM cap, `30s` timeout), streams live progress via SSE to Next.js, and opens GitHub PRs automatically.
+- **CYBERNEXUS**: Decoupled Vite/React + FastAPI trust engine combining URL heuristics, DNS/HTTP/TLS &amp; certificate transparency checks, external reputation APIs, ML message classification, and blockchain audit components (`Solidity`).
+- **RESQNET**: Multi-portal emergency coordination system (User / Admin / Department desks) with Leaflet geolocation, OpenStreetMap nearby responder lookup, schema-validated Gemma/Ollama JSON extraction with deterministic fallback, and optional CPU Faster-Whisper transcription.
+- **TenderPulse AI**: Thread-safe CPU singleton for `768`-dim `nomic-embed-text-v1.5` (`8,192`-token context), Supabase `pgvector` similarity RPC matching, `Qwen/Qwen3-4B` bid briefs, daily Resend digests, and HMAC-verified Razorpay/Stripe webhooks.
+- **GEO-SHIELD**: Replaces iframe polling with native Leaflet marker mutations, Plotly.js `Plotly.react` updates, `/ws/telemetry` 5-second WebSocket streaming, Isolation Forest anomaly scoring, and TimesFM 8-hour forward confidence intervals ($p_{10}, p_{50}, p_{90}$).
+
+</details>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
 <!-- Skills Section -->
+<a id="my-skills"></a>
 ## My Skills <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="30" height="30" />
 
 ### Languages <img src="https://img.icons8.com/?size=100&id=N5H8YRvduAGy&format=png&color=000000" alt="Code" width="30" height="30" />
@@ -53,7 +105,7 @@
   </tr>
 </table>
 
-### Frameworks & Libraries <img src="https://img.icons8.com/?size=100&id=DvUq7gVLNGVC&format=png&color=000000" alt="Framework" width="30" height="30" />
+### Frameworks &amp; Libraries <img src="https://img.icons8.com/?size=100&id=DvUq7gVLNGVC&format=png&color=000000" alt="Framework" width="30" height="30" />
 <table>
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React"/><br/><sub><b>React</b></sub></td>
@@ -77,7 +129,7 @@
   </tr>
 </table>
 
-### Tools & Cloud
+### Tools &amp; Cloud
 <table>
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
@@ -93,7 +145,7 @@
   </tr>
 </table>
 
-## AI Tools
+### AI Tools
 <table>
   <tr>
     <td align="center" width="96"><img src="https://img.icons8.com/?size=100&id=FBO05Dys9QCg&format=png&color=000000" width="48" height="48" alt="ChatGPT"/><br/><sub><b>ChatGPT</b></sub></td>
@@ -114,25 +166,10 @@
   </tr>
 </table>
 
-<br/>
-
----
-
-<!-- FEATURED PROJECTS -->
-## 🚀 Featured Projects
-
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **AutoMend** | Autonomous multi-agent bug hunter & auto-PR engine with Tree-sitter AST indexing, Docker sandboxes & SSE streaming | `Python` `LangGraph` `FastAPI` `Next.js` `Docker` | [GitHub](https://github.com/BijoyRoyxxx/AutoMend) |
-| **CYBERNEXUS** | Passive, explainable website & message trust intelligence combining heuristics, DNS/TLS checks, ML & LLM insights | `Python` `TypeScript` `React` `FastAPI` `Solidity` | [GitHub](https://github.com/BijoyRoyxxx/CYBERNEXUS) |
-| **RESQNET** | Multilingual disaster-report & emergency coordination workspace with Leaflet maps & local Gemma/Ollama extraction | `TypeScript` `React` `Python` `FastAPI` `PostgreSQL` | [GitHub](https://github.com/BijoyRoyxxx/RESQNET) • [Live App](https://resqnet-7w72.onrender.com/) |
-| **TenderPulse AI** | Automated B2B tender, RFP & grant matcher using `nomic-embed-text-v1.5`, Supabase `pgvector` & LLM bid briefs | `Python` `PyTorch` `FastAPI` `Supabase` | [GitHub](https://github.com/BijoyRoyxxx/tenderpulseAI) |
-| **GEO-SHIELD** | Real-time mine subsidence monitoring, Isolation Forest anomaly detection & TimesFM forecasting early-warning dashboard | `Python` `FastAPI` `JavaScript` `Scikit-learn` | [GitHub](https://github.com/BijoyRoyxxx/AI-enabled-Low-Cost-Real-Time-Mine-Subsidence-Monitoring-Prediction-and-Early-Warning-System-) • [Live App](https://ai-enabled-low-cost-real-time-mine.vercel.app/) |
-| **Email Dashboard** | Full-stack email campaign & contact management dashboard with automated mail workflows | `JavaScript` `React` `Python` | [GitHub](https://github.com/BijoyRoyxxx/Professional-Email-Dashboard) • [Live App](https://professional-email-dashboard.vercel.app/) |
-
----
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
 <!-- GITHUB STATS -->
+<a id="github-analytics"></a>
 ## 📊 GitHub Analytics
 <div align="center">
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BijoyRoyxxx&rank_icon=github&custom_title=Bijoy%20Roy%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=yeblu" alt="Bijoy Roy GitHub Stats"/>
@@ -157,8 +194,10 @@
 </picture>
 </div>
 
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
 <!-- CONTACT ME -->
----
+<a id="contact-me"></a>
 ## 📬 Contact Me
 <table align="center">
   <tr>
@@ -201,9 +240,9 @@
   </tr>
 </table>
 
----
+<br/>
 
-<!-- FOOTER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A192F&customColorList=6,11,20&height=100&section=footer" alt="Footer Banner"/>
-</div>
+<!-- ANIMATED CYBER WAVE FOOTER -->
+<p align="center">
+  <img src="./src/footer-wave.svg" alt="Bijoy Roy Animated Wave Footer" width="100%" />
+</p>
