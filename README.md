@@ -17,8 +17,8 @@
 ![GitHub Followers](https://img.shields.io/github/followers/BijoyRoyxxx?style=for-the-badge&color=be123c&label=FOLLOWERS)
 ![GitHub Stars](https://img.shields.io/github/stars/BijoyRoyxxx?style=for-the-badge&color=881337&label=STARS)
 [![ShadowPulse Live](https://img.shields.io/badge/SHADOWPULSE-LIVE_APP-881337?style=for-the-badge&labelColor=2A0512)](https://shadowpulse.in.net)
-[![2D Arcade Live](https://img.shields.io/badge/2D_ARCADE-PLAY_4_GAMES-BE123C?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
-[![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_3_GAMES-E11D48?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
+[![2D Arcade Live](https://img.shields.io/badge/2D_ARCADE-PLAY_9_GAMES-BE123C?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_8_GAMES-E11D48?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 
 <br/>
 
@@ -59,22 +59,28 @@
 
 <!-- 2D CYBER ARCADE BANNER -->
 <a id="web-arcade-2d"></a>
-## 🕹️ 2D Cyber Arcade — *4 Live 60-FPS Playable Games!*
+## 🕹️ 2D Cyber Arcade — *9 Live 60-FPS Playable 2D Games!*
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/" target="_blank">
-    <img src="./src/arcade-2d-banner.svg" alt="Bijoy Roy 4-in-1 2D Playable Cyber Arcade" width="100%" />
+    <img src="./src/arcade-2d-banner.svg" alt="Bijoy Roy 9-in-1 2D Playable Cyber Arcade" width="100%" />
   </a>
 </p>
 
 <div align="center">
 
-[![Play Drift Defender](https://img.shields.io/badge/PLAY-DRIFT_DEFENDER_2D-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=shooter)
-[![Play Crimson Serpent](https://img.shields.io/badge/PLAY-CRIMSON_SERPENT_2D-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=snake)
-[![Play Wine Breaker](https://img.shields.io/badge/PLAY-WINE_BREAKER_2D-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=breaker)
-[![Play Crimson Matrix](https://img.shields.io/badge/PLAY-CRIMSON_MATRIX_2D-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)
+[![Play Drift Defender](https://img.shields.io/badge/2D-DRIFT_DEFENDER-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=shooter)
+[![Play Crimson Serpent](https://img.shields.io/badge/2D-CRIMSON_SERPENT-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=snake)
+[![Play Wine Breaker](https://img.shields.io/badge/2D-WINE_BREAKER-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=breaker)
+[![Play Crimson Matrix](https://img.shields.io/badge/2D-CRIMSON_MATRIX-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)
+[![Play Flappy Pulse](https://img.shields.io/badge/2D-FLAPPY_PULSE-D97706?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=flappy)
+<br/>
+[![Play Crimson 2048](https://img.shields.io/badge/2D-CRIMSON_2048-B45309?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=g2048)
+[![Play Meteor Storm](https://img.shields.io/badge/2D-METEOR_STORM-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=asteroids)
+[![Play Neon Memory](https://img.shields.io/badge/2D-NEON_MEMORY-7C3AED?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=memory)
+[![Play Crimson Dodger](https://img.shields.io/badge/2D-CRIMSON_DODGER-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=dodger)
 
-<sub><i>Zero waiting — instant 60-FPS HTML5 Canvas 2D arcade hosted live on GitHub Pages with Web Audio synth SFX &amp; touch controls!</i></sub>
+<sub><i>Instant 60-FPS HTML5 Canvas 2D arcade hosted live on GitHub Pages with Web Audio synth SFX &amp; touch controls!</i></sub>
 
 </div>
 
@@ -82,21 +88,27 @@
 
 <!-- 3D CYBER ARCADE BANNER -->
 <a id="web-arcade-3d"></a>
-## 🧊 3D Cyber Arcade — *3 Live 60-FPS Playable 3D Games!*
+## 🧊 3D Cyber Arcade — *8 Live 60-FPS Playable 3D Games!*
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html" target="_blank">
-    <img src="./src/arcade-3d-banner.svg" alt="Bijoy Roy 3-in-1 3D Playable Cyber Arcade" width="100%" />
+    <img src="./src/arcade-3d-banner.svg" alt="Bijoy Roy 8-in-1 3D Playable Cyber Arcade" width="100%" />
   </a>
 </p>
 
 <div align="center">
 
-[![Play 3D Tunnel](https://img.shields.io/badge/PLAY-SHADOWPULSE_3D_TUNNEL-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=tunnel)
-[![Play 3D FPS](https://img.shields.io/badge/PLAY-CRIMSON_CITADEL_3D_FPS-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=fps)
-[![Play Curveball 3D](https://img.shields.io/badge/PLAY-CURVEBALL_3D_PONG-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=curveball)
+[![Play 3D Tunnel](https://img.shields.io/badge/3D-SHADOWPULSE_TUNNEL-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=tunnel)
+[![Play 3D FPS](https://img.shields.io/badge/3D-CRIMSON_CITADEL_FPS-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=fps)
+[![Play Curveball 3D](https://img.shields.io/badge/3D-CURVEBALL_PONG-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=curveball)
+[![Play SkyRoads 3D](https://img.shields.io/badge/3D-SKYROADS_HOVER-D97706?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=skyroads)
+<br/>
+[![Play Tower Stack 3D](https://img.shields.io/badge/3D-TOWER_STACK-B45309?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=stack)
+[![Play Cube Dodger 3D](https://img.shields.io/badge/3D-CUBE_DODGER-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=cubefield)
+[![Play Breakout 3D](https://img.shields.io/badge/3D-BREAKOUT_DEPTH-7C3AED?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=breakout3d)
+[![Play Target Range 3D](https://img.shields.io/badge/3D-TARGET_RANGE-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=range3d)
 
-<sub><i>Real-time 3D perspective engines (Octagon Warp Tunnel, Wolfenstein-style Raycaster FPS + Minimap, and 3D Depth Curveball Pong) — zero external dependencies!</i></sub>
+<sub><i>Real-time 3D perspective engines (Warp Tunnel, Raycaster FPS, Curveball Pong, SkyRoads Hover, Isometric Tower Stack, Cube Dodger, 3D Breakout &amp; 3D Target Range) — zero external dependencies!</i></sub>
 
 </div>
 

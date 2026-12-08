@@ -28,10 +28,10 @@
     <animate attributeName="opacity" values="1;0.35;1" dur="1.4s" repeatCount="indefinite"/>
   </circle>
   <text x="45" y="30" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.4" fill="#FFF1F2">
-    BIJOY'S 2D CYBER ARCADE // 4 LIVE 60-FPS PLAYABLE GAMES
+    BIJOY'S 2D CYBER ARCADE // 9 LIVE 60-FPS PLAYABLE GAMES
   </text>
-  <rect x="836" y="13" width="242" height="26" rx="13" fill="#881337" stroke="#FDE68A" stroke-opacity="0.65"/>
-  <text x="957" y="30" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">PLAY NOW ↗ 0ms INSTANT</text>
+  <rect x="826" y="13" width="252" height="26" rx="13" fill="#881337" stroke="#FDE68A" stroke-opacity="0.65"/>
+  <text x="952" y="30" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">+ 5 NEW 2D GAMES ↗ 0ms</text>
 
   <!-- Game Card 1: Drift Defender -->
   <g transform="translate(24, 68)">
