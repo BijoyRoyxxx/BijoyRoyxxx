@@ -97,6 +97,11 @@
     background: #3B081B;
     color: #fff;
   }
+  .pill-link.highlight {
+    background: linear-gradient(135deg, #881337, #4C0519);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
   .tabs {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -237,6 +242,7 @@
     </div>
     <div class="nav-links">
       <button class="pill-btn" id="soundBtn">🔊 SFX: ON</button>
+      <a class="pill-link highlight" href="./3d.html">🧊 3D Arcade</a>
       <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
       <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank">💻 GitHub Profile</a>
     </div>
@@ -797,6 +803,7 @@
 
   const games = { shooter, snake, breaker, matrix };
   function switchGame(name) {
+    if (!games[name]) name = "shooter";
     activeGame = name;
     document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.game === name));
     games[name].init();
@@ -855,7 +862,8 @@
     });
   });
 
-  switchGame("shooter");
+  const urlGame = new URLSearchParams(window.location.search).get("game");
+  switchGame(urlGame || "shooter");
   function loop() {
     games[activeGame].step();
     requestAnimationFrame(loop);

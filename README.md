@@ -18,11 +18,13 @@
 ![GitHub Stars](https://img.shields.io/github/stars/BijoyRoyxxx?style=for-the-badge&color=881337&label=STARS)
 [![ShadowPulse Live](https://img.shields.io/badge/SHADOWPULSE-LIVE_APP-881337?style=for-the-badge&labelColor=2A0512)](https://shadowpulse.in.net)
 [![2D Arcade Live](https://img.shields.io/badge/2D_ARCADE-PLAY_4_GAMES-BE123C?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_3_GAMES-E11D48?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 
 <br/>
 
 [![Flagship](https://img.shields.io/badge/ShadowPulse-881337?style=flat-square)](https://shadowpulse.in.net)
 [![2D Arcade](https://img.shields.io/badge/2D_Web_Arcade-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![3D Arcade](https://img.shields.io/badge/3D_Web_Arcade-E11D48?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 [![Cockpit](https://img.shields.io/badge/Cockpit-4C0519?style=flat-square)](#developer-cockpit)
 [![Playables](https://img.shields.io/badge/In--README_Games-4C0519?style=flat-square)](#interactive-playables)
 [![Arena](https://img.shields.io/badge/Crimson_Arena-4C0519?style=flat-square)](#crimson-matrix-arena)
@@ -67,12 +69,34 @@
 
 <div align="center">
 
-[![Play Drift Defender](https://img.shields.io/badge/PLAY-DRIFT_DEFENDER_2D-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
-[![Play Crimson Serpent](https://img.shields.io/badge/PLAY-CRIMSON_SERPENT_2D-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
-[![Play Wine Breaker](https://img.shields.io/badge/PLAY-WINE_BREAKER_2D-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
-[![Play Crimson Matrix](https://img.shields.io/badge/PLAY-CRIMSON_MATRIX_2D-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![Play Drift Defender](https://img.shields.io/badge/PLAY-DRIFT_DEFENDER_2D-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=shooter)
+[![Play Crimson Serpent](https://img.shields.io/badge/PLAY-CRIMSON_SERPENT_2D-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=snake)
+[![Play Wine Breaker](https://img.shields.io/badge/PLAY-WINE_BREAKER_2D-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=breaker)
+[![Play Crimson Matrix](https://img.shields.io/badge/PLAY-CRIMSON_MATRIX_2D-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)
 
 <sub><i>Zero waiting — instant 60-FPS HTML5 Canvas 2D arcade hosted live on GitHub Pages with Web Audio synth SFX &amp; touch controls!</i></sub>
+
+</div>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- 3D CYBER ARCADE BANNER -->
+<a id="web-arcade-3d"></a>
+## 🧊 3D Cyber Arcade — *3 Live 60-FPS Playable 3D Games!*
+
+<p align="center">
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html" target="_blank">
+    <img src="./src/arcade-3d-banner.svg" alt="Bijoy Roy 3-in-1 3D Playable Cyber Arcade" width="100%" />
+  </a>
+</p>
+
+<div align="center">
+
+[![Play 3D Tunnel](https://img.shields.io/badge/PLAY-SHADOWPULSE_3D_TUNNEL-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=tunnel)
+[![Play 3D FPS](https://img.shields.io/badge/PLAY-CRIMSON_CITADEL_3D_FPS-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=fps)
+[![Play Curveball 3D](https://img.shields.io/badge/PLAY-CURVEBALL_3D_PONG-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=curveball)
+
+<sub><i>Real-time 3D perspective engines (Octagon Warp Tunnel, Wolfenstein-style Raycaster FPS + Minimap, and 3D Depth Curveball Pong) — zero external dependencies!</i></sub>
 
 </div>
 
