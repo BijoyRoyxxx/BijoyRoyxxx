@@ -1,8 +1,8 @@
 {
   "board": [
-    "X",
     "",
-    "O",
+    "",
+    "",
     "",
     "",
     "",
@@ -10,15 +10,20 @@
     "",
     ""
   ],
-  "match_id": 1,
+  "match_id": 2,
   "challenger_wins": 0,
   "ai_wins": 0,
   "draws": 0,
   "total_moves": 2,
   "status": "active",
   "winning_line": [],
-  "last_event": "@BijoyRoyxxx played [1] \u2022 BijoyAI played [3] \u2014 Your move!",
+  "last_event": "Match #2 reset by @BijoyRoyxxx \u2014 Your move!",
   "history": [
+    {
+      "player": "@BijoyRoyxxx",
+      "action": "Reset arena",
+      "time": "2026-12-08 14:36 UTC"
+    },
     {
       "player": "@BijoyRoyxxx",
       "action": "X[1] \u2192 AI O[3]",
