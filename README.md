@@ -17,12 +17,14 @@
 ![GitHub Followers](https://img.shields.io/github/followers/BijoyRoyxxx?style=for-the-badge&color=be123c&label=FOLLOWERS)
 ![GitHub Stars](https://img.shields.io/github/stars/BijoyRoyxxx?style=for-the-badge&color=881337&label=STARS)
 [![ShadowPulse Live](https://img.shields.io/badge/SHADOWPULSE-LIVE_APP-881337?style=for-the-badge&labelColor=2A0512)](https://shadowpulse.in.net)
+[![2D Arcade Live](https://img.shields.io/badge/2D_ARCADE-PLAY_4_GAMES-BE123C?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
 
 <br/>
 
-[![Flagship](https://img.shields.io/badge/ShadowPulse-2A0512?style=flat-square)](https://shadowpulse.in.net)
-[![Cockpit](https://img.shields.io/badge/Cockpit-2A0512?style=flat-square)](#developer-cockpit)
-[![Playables](https://img.shields.io/badge/Playables-4C0519?style=flat-square)](#interactive-playables)
+[![Flagship](https://img.shields.io/badge/ShadowPulse-881337?style=flat-square)](https://shadowpulse.in.net)
+[![2D Arcade](https://img.shields.io/badge/2D_Web_Arcade-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![Cockpit](https://img.shields.io/badge/Cockpit-4C0519?style=flat-square)](#developer-cockpit)
+[![Playables](https://img.shields.io/badge/In--README_Games-4C0519?style=flat-square)](#interactive-playables)
 [![Arena](https://img.shields.io/badge/Crimson_Arena-4C0519?style=flat-square)](#crimson-matrix-arena)
 [![Telemetry](https://img.shields.io/badge/Telemetry_HUD-2A0512?style=flat-square)](#live-telemetry)
 [![Projects](https://img.shields.io/badge/Projects-2A0512?style=flat-square)](#featured-projects)
@@ -53,6 +55,29 @@
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
+<!-- 2D CYBER ARCADE BANNER -->
+<a id="web-arcade-2d"></a>
+## 🕹️ 2D Cyber Arcade — *4 Live 60-FPS Playable Games!*
+
+<p align="center">
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/" target="_blank">
+    <img src="./src/arcade-2d-banner.svg" alt="Bijoy Roy 4-in-1 2D Playable Cyber Arcade" width="100%" />
+  </a>
+</p>
+
+<div align="center">
+
+[![Play Drift Defender](https://img.shields.io/badge/PLAY-DRIFT_DEFENDER_2D-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![Play Crimson Serpent](https://img.shields.io/badge/PLAY-CRIMSON_SERPENT_2D-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![Play Wine Breaker](https://img.shields.io/badge/PLAY-WINE_BREAKER_2D-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![Play Crimson Matrix](https://img.shields.io/badge/PLAY-CRIMSON_MATRIX_2D-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+
+<sub><i>Zero waiting — instant 60-FPS HTML5 Canvas 2D arcade hosted live on GitHub Pages with Web Audio synth SFX &amp; touch controls!</i></sub>
+
+</div>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
 <!-- DEVELOPER COCKPIT -->
 <a id="developer-cockpit"></a>
 ## ⚡ Developer Cockpit &amp; System Architecture
@@ -68,14 +93,83 @@
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
-<!-- INTERACTIVE PLAYABLE #1: IN-README ZERO-RELOAD MISSION -->
+<!-- INTERACTIVE IN-README PLAYABLE GAMES -->
 <a id="interactive-playables"></a>
-## 🎮 Playable Zone — *Catch the API Drift!* (Play Right Here)
+## 🎮 In-README 2D Playables — *Play Right Here on GitHub!*
 
-> **Interactive Release-Gate Mission:** Production returned `200 OK`, but staging traffic has hidden regressions. Click your decision in each stage below — **no login or page reload required!**
+> **Two zero-login interactive games built directly into Markdown &amp; SVG — click to play instantly!**
 
 <details>
-<summary><b>🕹️ STAGE 1: Payload Contract Drift — <code>POST /api/v1/checkout</code> (Click to Play)</b></summary>
+<summary><b>🗺️ 2D GAME #1: Escape the Drift Maze! (2D Grid Adventure — Click to Play)</b></summary>
+<br/>
+
+<p align="center">
+  <img src="./src/maze-1.svg" width="560" alt="2D Maze Start" />
+</p>
+
+**Choose your first 2D move from `(0,0)`:**
+
+<details>
+<summary>➡️ <b>Move East</b> into <code>(1,0)</code></summary>
+
+> 🧱 **BLOCKED BY FIREWALL WALL!** Can't pass `(1,0)`. **Try South instead!**
+
+</details>
+
+<details>
+<summary>⬇️ <b>Move South → East → East</b> to Crossroads <code>(2,1)</code></summary>
+<br/>
+
+<p align="center">
+  <img src="./src/maze-2.svg" width="560" alt="2D Maze Crossroads" />
+</p>
+
+**You reached `(2,1)`! Choose your next direction:**
+
+<details>
+<summary>⬆️ <b>Go North</b> toward <code>(2,0)</code></summary>
+
+> 🔥 **CAUGHT BY DRIFT TRAP!** A breaking schema trap fried your packet. **Backtrack and go South!**
+
+</details>
+
+<details>
+<summary>⬇️ <b>Go South</b> to grab the Golden API Key at <code>(2,2)</code></summary>
+<br/>
+
+<p align="center">
+  <img src="./src/maze-3.svg" width="560" alt="2D Maze Key Acquired" />
+</p>
+
+**Key Collected! Final move to escape:**
+
+<details>
+<summary>⬅️ <b>Head West</b> back toward the start</summary>
+
+> 🔁 Wrong way! The Exit Portal is in the **Top-Right** corner. **Try North → East → North → East!**
+
+</details>
+
+<details>
+<summary>🧭 <b>Route North → East → Unlock Gate → Enter Portal <code>(4,0)</code></b></summary>
+<br/>
+
+<p align="center">
+  <img src="./src/maze-4.svg" width="560" alt="2D Maze Cleared" />
+</p>
+
+> 🏆 **2D DRIFT MAZE CLEARED!** Zero regressions escaped! Ready for 60-FPS action? 👉 **[Launch the 2D Web Arcade](https://bijoyroyxxx.github.io/BijoyRoyxxx/)**!
+
+</details>
+
+</details>
+
+</details>
+
+</details>
+
+<details>
+<summary><b>🕵️ 2D GAME #2: ShadowPulse — Catch the API Drift! (3-Stage Release Gate Mission)</b></summary>
 <br/>
 
 ```diff
@@ -147,7 +241,7 @@
 > > </details>
 > >
 > > </details>
->
+> >
 > </details>
 >
 > </details>
@@ -169,7 +263,7 @@
 
 - **Architecture Mantra:** *"Latency budgets and contract parity are features, not afterthoughts."*
 - **Favorite Stack Combo:** `Next.js 15` + `NestJS` + `FastAPI` + `PostgreSQL (pgvector + RLS)` + `Redis`
-- **Secret Challenge:** Beat **BijoyAI** in the **Crimson Matrix Arena** directly below — your GitHub `@username` gets etched live onto the board! 🍷
+- **Secret Challenge:** Beat **BijoyAI** in either the instant **[2D Web Arcade](https://bijoyroyxxx.github.io/BijoyRoyxxx/)** or the live **Crimson Matrix Arena** below! 🍷
 
 </details>
 
@@ -185,15 +279,19 @@
 
 <div align="center">
 
-**Click any cell to play `X` against BijoyAI (`O`) — GitHub Actions updates the SVG board automatically!**
+> **How to play here:** Click a cell → click **"Submit new issue"** → wait ~10s for GitHub Actions to run → refresh!  
+> ⚡ Want **0ms instant play** without opening issues? **[Launch Crimson Matrix 2D in the Web Arcade ↗](https://bijoyroyxxx.github.io/BijoyRoyxxx/)**
 
+<!-- ARENA_CONTROLS_START -->
 | | Col 1 | Col 2 | Col 3 |
 | :---: | :---: | :---: | :---: |
 | **Row 1** | [![Cell 1](https://img.shields.io/badge/PLAY-CELL_1-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A1&body=Playing+cell+%5B1%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 2](https://img.shields.io/badge/PLAY-CELL_2-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A2&body=Playing+cell+%5B2%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 3](https://img.shields.io/badge/PLAY-CELL_3-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A3&body=Playing+cell+%5B3%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
 | **Row 2** | [![Cell 4](https://img.shields.io/badge/PLAY-CELL_4-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A4&body=Playing+cell+%5B4%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 5](https://img.shields.io/badge/PLAY-CELL_5-881337?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A5&body=Playing+cell+%5B5%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 6](https://img.shields.io/badge/PLAY-CELL_6-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A6&body=Playing+cell+%5B6%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
 | **Row 3** | [![Cell 7](https://img.shields.io/badge/PLAY-CELL_7-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A7&body=Playing+cell+%5B7%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 8](https://img.shields.io/badge/PLAY-CELL_8-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A8&body=Playing+cell+%5B8%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 9](https://img.shields.io/badge/PLAY-CELL_9-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A9&body=Playing+cell+%5B9%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
+<!-- ARENA_CONTROLS_END -->
 
 [![Reset Arena](https://img.shields.io/badge/ARENA-START_FRESH_MATCH-9F1239?style=flat-square&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3ARESET&body=Resetting+the+Crimson+Matrix+Arena+for+a+fresh+match!)
+[![Instant 2D Arcade](https://img.shields.io/badge/OR_PLAY_INSTANTLY-2D_WEB_ARCADE-D97706?style=flat-square&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
 
 </div>
 
@@ -213,19 +311,19 @@
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
-<!-- FEATURED PROJECTS -->
+<!-- COLORFUL FEATURED PROJECTS -->
 <a id="featured-projects"></a>
 ## 🚀 Featured Projects
 
 | Project | Summary | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🍷 ShadowPulse** *(Flagship)* | Production API traffic mirroring, real-time contract &amp; latency drift detection, PII scrubbing &amp; automated CI/CD release gates | `Next.js 15` `NestJS` `FastAPI` `PostgreSQL` `Redis` | [GitHub](https://github.com/BijoyRoyxxx/SHADOWPULSE) • [![Live](https://img.shields.io/badge/Live_Site-881337?style=flat-square)](https://shadowpulse.in.net) |
-| **AutoMend** | Autonomous multi-agent bug hunter &amp; auto-PR engine with Tree-sitter AST indexing, Docker sandboxes &amp; SSE streaming | `Python` `LangGraph` `FastAPI` `Next.js` `Docker` | [GitHub](https://github.com/BijoyRoyxxx/AutoMend) |
-| **CYBERNEXUS** | Passive, explainable website &amp; message trust intelligence combining heuristics, DNS/TLS checks, ML &amp; LLM explanations | `Python` `TypeScript` `React` `FastAPI` `Solidity` | [GitHub](https://github.com/BijoyRoyxxx/CYBERNEXUS) |
-| **RESQNET** | Multilingual (EN/BN/HI) disaster-report &amp; emergency coordination portal with Leaflet maps &amp; local Gemma/Ollama extraction | `TypeScript` `React` `Python` `FastAPI` `PostgreSQL` | [GitHub](https://github.com/BijoyRoyxxx/RESQNET) • [![Live](https://img.shields.io/badge/Live_App-9F1239?style=flat-square&logo=render&logoColor=white)](https://resqnet-7w72.onrender.com/) |
-| **TenderPulse AI** | Automated B2B tender, RFP &amp; grant matcher using `nomic-embed-text-v1.5`, Supabase `pgvector` &amp; LLM bid briefs | `Python` `PyTorch` `FastAPI` `Supabase` | [GitHub](https://github.com/BijoyRoyxxx/tenderpulseAI) |
-| **GEO-SHIELD** | Real-time mine subsidence monitoring, Isolation Forest anomaly detection &amp; TimesFM forecasting early-warning dashboard | `Python` `FastAPI` `JavaScript` `Scikit-learn` | [GitHub](https://github.com/BijoyRoyxxx/AI-enabled-Low-Cost-Real-Time-Mine-Subsidence-Monitoring-Prediction-and-Early-Warning-System-) • [![Live](https://img.shields.io/badge/Live_App-881337?style=flat-square&logo=vercel&logoColor=white)](https://ai-enabled-low-cost-real-time-mine.vercel.app/) |
-| **Email Dashboard** | Full-stack email campaign &amp; contact management dashboard with automated mail workflows | `JavaScript` `React` `Python` | [GitHub](https://github.com/BijoyRoyxxx/Professional-Email-Dashboard) • [![Live](https://img.shields.io/badge/Live_App-881337?style=flat-square&logo=vercel&logoColor=white)](https://professional-email-dashboard.vercel.app/) |
+| **🍷 ShadowPulse**<br/>![Flagship](https://img.shields.io/badge/FLAGSHIP-BE123C?style=flat-square) | Production API traffic mirroring, real-time contract &amp; latency drift detection, PII scrubbing &amp; automated CI/CD release gates | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/SHADOWPULSE)<br/>[![Live Site](https://img.shields.io/badge/LIVE_SITE-E11D48?style=flat-square&logo=vercel&logoColor=white)](https://shadowpulse.in.net) |
+| **🤖 AutoMend**<br/>![AI Agent](https://img.shields.io/badge/AI_AGENT-7C3AED?style=flat-square) | Autonomous multi-agent bug hunter &amp; auto-PR engine with Tree-sitter AST indexing, Docker sandboxes &amp; SSE streaming | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![LangGraph](https://img.shields.io/badge/LangGraph-6D28D9?style=flat-square&logo=langchain&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/AutoMend) |
+| **🛡️ CYBERNEXUS**<br/>![Security](https://img.shields.io/badge/SECURITY-0284C7?style=flat-square) | Passive, explainable website &amp; message trust intelligence combining heuristics, DNS/TLS checks, ML &amp; LLM explanations | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/CYBERNEXUS) |
+| **🚨 RESQNET**<br/>![Civic Tech](https://img.shields.io/badge/CIVIC_TECH-059669?style=flat-square) | Multilingual (EN/BN/HI) disaster-report &amp; emergency coordination portal with Leaflet maps &amp; local Gemma/Ollama extraction | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/RESQNET)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-10B981?style=flat-square&logo=render&logoColor=white)](https://resqnet-7w72.onrender.com/) |
+| **📄 TenderPulse AI**<br/>![RAG AI](https://img.shields.io/badge/RAG_AI-D97706?style=flat-square) | Automated B2B tender, RFP &amp; grant matcher using `nomic-embed-text-v1.5`, Supabase `pgvector` &amp; LLM bid briefs | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/tenderpulseAI) |
+| **⛏️ GEO-SHIELD**<br/>![IoT + ML](https://img.shields.io/badge/IOT_+_ML-DB2777?style=flat-square) | Real-time mine subsidence monitoring, Isolation Forest anomaly detection &amp; TimesFM forecasting early-warning dashboard | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/AI-enabled-Low-Cost-Real-Time-Mine-Subsidence-Monitoring-Prediction-and-Early-Warning-System-)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-F59E0B?style=flat-square&logo=vercel&logoColor=black)](https://ai-enabled-low-cost-real-time-mine.vercel.app/) |
+| **✉️ Email Dashboard**<br/>![Full Stack](https://img.shields.io/badge/FULL_STACK-2563EB?style=flat-square) | Full-stack email campaign &amp; contact management dashboard with automated mail workflows | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/Professional-Email-Dashboard)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://professional-email-dashboard.vercel.app/) |
 
 <details>
 <summary><b>🔍 Click to Inspect System Architectures &amp; Engineering Highlights</b></summary>

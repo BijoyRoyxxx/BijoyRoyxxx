@@ -1,4 +1,4 @@
-"""Playable Community Crimson Matrix (Tic-Tac-Toe vs BijoyAI) engine & SVG renderer."""
+"""Playable Community Crimson Matrix (Tic-Tac-Toe vs BijoyAI) engine & SVG/README renderer."""
 
 from __future__ import annotations
 
@@ -7,6 +7,7 @@ import html
 import json
 import os
 import random
+import re
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -14,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STATE_PATH = ROOT / "data" / "arena_state.json"
 SVG_PATH = ROOT / "src" / "crimson-arena.svg"
+README_PATH = ROOT / "README.md"
 
 WIN_LINES: list[tuple[int, int, int]] = [
     (0, 1, 2),
@@ -73,21 +75,18 @@ def pick_ai_move(board: list[str]) -> int:
     if not empty:
         return -1
 
-    # 1. Take immediate winning move
     for idx in empty:
         probe = board[:]
         probe[idx] = "O"
         if find_winner(probe)[0] == "O":
             return idx
 
-    # 2. Block challenger winning threat
     for idx in empty:
         probe = board[:]
         probe[idx] = "X"
         if find_winner(probe)[0] == "X":
             return idx
 
-    # 3. Tactical priority with slight variety so matches stay dynamic
     if not board[4] and random.random() < 0.8:
         return 4
     corners = [c for c in (0, 2, 6, 8) if not board[c]]
@@ -143,7 +142,10 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
             [{"player": handle, "action": "Reset arena", "time": today}]
             + state["history"]
         )[:4]
-        return f"🔄 **Match #{state['match_id']} initialized by {handle}!** The Crimson Matrix board is ready."
+        return (
+            f"🔄 **Match #{state['match_id']} initialized by {handle}!**\n\n"
+            "Wait ~10 seconds and refresh your profile (`https://github.com/BijoyRoyxxx`) to see the fresh Crimson Matrix board."
+        )
 
     if not upper.startswith("ARENA:MOVE:"):
         return "⚠️ Unrecognized arena command. Use `ARENA:MOVE:1`..`9` or `ARENA:RESET`."
@@ -156,7 +158,6 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
     if not 1 <= cell <= 9:
         return "⚠️ Cell out of bounds. Choose a cell from `1` to `9`."
 
-    # Auto-start next match if previous match already finished
     if state["status"] != "active":
         state["board"] = [""] * 9
         state["match_id"] += 1
@@ -182,7 +183,7 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
             + state["history"]
         )[:4]
         reply_parts.append("🏆 **VICTORY!** You cracked the Crimson Matrix!")
-        return " ".join(reply_parts)
+        return " ".join(reply_parts) + "\n\n[Back to Profile](https://github.com/BijoyRoyxxx)"
 
     if all(state["board"]):
         state["draws"] += 1
@@ -193,7 +194,7 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
             + state["history"]
         )[:4]
         reply_parts.append("🤝 **DRAW!** Balanced standoff.")
-        return " ".join(reply_parts)
+        return " ".join(reply_parts) + "\n\n[Back to Profile](https://github.com/BijoyRoyxxx)"
 
     ai_idx = pick_ai_move(state["board"])
     state["board"][ai_idx] = "O"
@@ -247,7 +248,52 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
         )[:4]
         reply_parts.append("🎯 Board updated on the profile README!")
 
-    return " ".join(reply_parts)
+    return " ".join(reply_parts) + "\n\n[Back to Profile](https://github.com/BijoyRoyxxx)"
+
+
+def update_readme_controls(state: dict) -> None:
+    if not README_PATH.exists():
+        return
+    content = README_PATH.read_text(encoding="utf-8")
+    pattern = re.compile(
+        r"<!-- ARENA_CONTROLS_START -->.*?<!-- ARENA_CONTROLS_END -->",
+        re.DOTALL,
+    )
+    if not pattern.search(content):
+        return
+
+    board: list[str] = state.get("board", [""] * 9)
+    active = state.get("status", "active") == "active"
+
+    def cell_md(idx: int) -> str:
+        num = idx + 1
+        val = board[idx]
+        url = (
+            f"https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new"
+            f"?title=ARENA%3AMOVE%3A{num}"
+            f"&body=Playing+cell+%5B{num}%5D+in+Bijoy%27s+Crimson+Matrix+Arena!"
+        )
+        if active and val == "X":
+            return f"![X {num}](https://img.shields.io/badge/X-CELL_{num}-D97706?style=for-the-badge&labelColor=451A03)"
+        if active and val == "O":
+            return f"![O {num}](https://img.shields.io/badge/O-CELL_{num}-E11D48?style=for-the-badge&labelColor=4C0519)"
+        color = "881337" if num == 5 else "4C0519"
+        return f"[![Cell {num}](https://img.shields.io/badge/PLAY-CELL_{num}-{color}?style=for-the-badge&labelColor=1F0812)]({url})"
+
+    rows = []
+    for r in range(3):
+        c0, c1, c2 = cell_md(r * 3), cell_md(r * 3 + 1), cell_md(r * 3 + 2)
+        rows.append(f"| **Row {r + 1}** | {c0} | {c1} | {c2} |")
+
+    table = (
+        "<!-- ARENA_CONTROLS_START -->\n"
+        "| | Col 1 | Col 2 | Col 3 |\n"
+        "| :---: | :---: | :---: | :---: |\n"
+        + "\n".join(rows)
+        + "\n<!-- ARENA_CONTROLS_END -->"
+    )
+    updated = pattern.sub(table, content)
+    README_PATH.write_text(updated, encoding="utf-8")
 
 
 def render_svg(state: dict) -> None:
@@ -263,9 +309,9 @@ def render_svg(state: dict) -> None:
         y = 86 + row * 96
         cx, cy = CELL_CENTERS[i]
         is_win = i in win_line
-        stroke = "#FDE68A" if is_win else "#881337"
-        fill = "#2B0815" if is_win else "#15050B"
-        sw = "2" if is_win else "1.3"
+        stroke = "#FDE68A" if is_win else ("#FB7185" if val else "#9F1239")
+        fill = "#310918" if is_win else "#19060E"
+        sw = "2.2" if is_win else "1.4"
 
         cells_svg.append(
             f'<rect x="{x}" y="{y}" width="96" height="84" rx="12" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
@@ -282,7 +328,7 @@ def render_svg(state: dict) -> None:
         else:
             cells_svg.append(
                 f'<text x="{cx}" y="{cy + 6}" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" '
-                f'font-size="18" font-weight="700" fill="#703647">[{i + 1}]</text>'
+                f'font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[{i + 1}]</text>'
             )
 
     win_beam = ""
@@ -299,7 +345,7 @@ def render_svg(state: dict) -> None:
     if not history:
         history_svg.append(
             '<rect x="424" y="246" width="632" height="36" rx="8" fill="#18060D" stroke="#4C0519" stroke-width="1"/>'
-            '<text x="740" y="268" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#A87C87">No moves yet in Match #1 — Be the first challenger to strike!</text>'
+            '<text x="740" y="268" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#FDA4AF">No moves yet — Click any cell [1–9] below to strike first!</text>'
         )
     else:
         for idx, entry in enumerate(history[:3]):
@@ -326,9 +372,9 @@ def render_svg(state: dict) -> None:
       <stop offset="100%" stop-color="#200711"/>
     </linearGradient>
     <linearGradient id="arenaBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#881337" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.65"/>
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#881337" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.68"/>
     </linearGradient>
     <filter id="arenaGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
@@ -354,14 +400,13 @@ def render_svg(state: dict) -> None:
   <text x="998" y="32" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="{status_color}">{status_badge}</text>
 
   <!-- Left: 3x3 Matrix Board -->
-  <rect x="28" y="70" width="352" height="302" rx="14" fill="#100308" stroke="#4C0519" stroke-width="1.2"/>
+  <rect x="28" y="70" width="352" height="302" rx="14" fill="#100308" stroke="#881337" stroke-width="1.2"/>
   {''.join(cells_svg)}
   {win_beam}
 
   <!-- Right: Live Scoreboard & Feed -->
-  <rect x="402" y="70" width="674" height="302" rx="14" fill="#100308" stroke="#4C0519" stroke-width="1.2"/>
+  <rect x="402" y="70" width="674" height="302" rx="14" fill="#100308" stroke="#881337" stroke-width="1.2"/>
 
-  <!-- 4 Score Tiles -->
   <g transform="translate(424, 86)">
     <rect width="146" height="68" rx="10" fill="#18060D" stroke="#881337" stroke-width="1.1"/>
     <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDE68A">CHALLENGERS (X)</text>
@@ -383,16 +428,14 @@ def render_svg(state: dict) -> None:
     <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FDE68A">#{state.get('match_id', 1)}</text>
   </g>
 
-  <!-- Live Status Strip -->
-  <rect x="424" y="170" width="632" height="36" rx="8" fill="#1F0812" stroke="#BE123C" stroke-opacity="0.5"/>
+  <rect x="424" y="170" width="632" height="36" rx="8" fill="#1F0812" stroke="#BE123C" stroke-opacity="0.55"/>
   <text x="440" y="192" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" fill="#FFF1F2">{safe_event}</text>
 
-  <!-- Recent Challengers Log -->
   <text x="424" y="229" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#FDA4AF">RECENT CHALLENGERS LOG</text>
   {''.join(history_svg)}
 
-  <text x="424" y="360" font-family="system-ui, sans-serif" font-size="11.5" fill="#A87C87">
-    Click any cell [1–9] below this card to submit your move via a 1-click GitHub Issue — BijoyAI replies automatically!
+  <text x="424" y="360" font-family="system-ui, sans-serif" font-size="11.5" fill="#FECDD3">
+    Click cell [1–9] → Submit Issue → Wait ~10s &amp; refresh! (Or play 0ms instant 2D games in the Web Arcade)
   </text>
 </svg>
 """
@@ -412,10 +455,12 @@ def main() -> None:
         reply = process_issue_action(state, title, author)
         save_state(state)
         render_svg(state)
+        update_readme_controls(state)
         post_issue_comment_and_close(reply)
     else:
         save_state(state)
         render_svg(state)
+        update_readme_controls(state)
     print(f"Arena SVG rendered (Match #{state['match_id']}, status={state['status']})")
 
 
