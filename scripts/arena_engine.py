@@ -293,11 +293,11 @@ def update_readme_controls(state: dict) -> None:
             f"&body=Playing+cell+%5B{num}%5D+in+Bijoy%27s+Crimson+Matrix+Arena!"
         )
         if active and val == "X":
-            return f"![X {num}](https://img.shields.io/badge/X-CELL_{num}-D97706?style=for-the-badge&labelColor=451A03)"
+            return f"![X {num}](https://img.shields.io/badge/X-CELL_{num}-B45309?style=for-the-badge&labelColor=18181B)"
         if active and val == "O":
-            return f"![O {num}](https://img.shields.io/badge/O-CELL_{num}-E11D48?style=for-the-badge&labelColor=4C0519)"
+            return f"![O {num}](https://img.shields.io/badge/O-CELL_{num}-9F1239?style=for-the-badge&labelColor=18181B)"
         color = "881337" if num == 5 else "4C0519"
-        return f"[![Cell {num}](https://img.shields.io/badge/PLAY-CELL_{num}-{color}?style=for-the-badge&labelColor=1F0812)]({url})"
+        return f"[![Cell {num}](https://img.shields.io/badge/PLAY-CELL_{num}-{color}?style=for-the-badge&labelColor=18181B)]({url})"
 
     rows = []
     for r in range(3):
@@ -328,26 +328,26 @@ def render_svg(state: dict) -> None:
         y = 86 + row * 96
         cx, cy = CELL_CENTERS[i]
         is_win = i in win_line
-        stroke = "#FDE68A" if is_win else ("#FB7185" if val else "#9F1239")
-        fill = "#310918" if is_win else "#19060E"
-        sw = "2.2" if is_win else "1.4"
+        stroke = "#FDE68A" if is_win else ("#FB7185" if val else "#522737")
+        fill = "#28131B" if is_win else "#18151B"
+        sw = "2.2" if is_win else "1.3"
 
         cells_svg.append(
-            f'<rect x="{x}" y="{y}" width="96" height="84" rx="12" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+            f'<rect x="{x}" y="{y}" width="96" height="84" rx="11" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
         )
         if val == "X":
             cells_svg.append(
                 f'<path d="M {cx - 18} {cy - 18} L {cx + 18} {cy + 18} M {cx + 18} {cy - 18} L {cx - 18} {cy + 18}" '
-                f'stroke="#FDE68A" stroke-width="5.5" stroke-linecap="round" filter="url(#arenaGlow)"/>'
+                f'stroke="#FDE68A" stroke-width="5.5" stroke-linecap="round"/>'
             )
         elif val == "O":
             cells_svg.append(
-                f'<circle cx="{cx}" cy="{cy}" r="20" stroke="#FB7185" stroke-width="5.5" fill="none" filter="url(#arenaGlow)"/>'
+                f'<circle cx="{cx}" cy="{cy}" r="20" stroke="#FB7185" stroke-width="5.5" fill="none"/>'
             )
         else:
             cells_svg.append(
                 f'<text x="{cx}" y="{cy + 6}" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" '
-                f'font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[{i + 1}]</text>'
+                f'font-size="18" font-weight="700" fill="#D4D4D8">[{i + 1}]</text>'
             )
 
     win_beam = ""
@@ -356,15 +356,15 @@ def render_svg(state: dict) -> None:
         x2, y2 = CELL_CENTERS[win_line[-1]]
         win_beam = (
             f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#FDE68A" '
-            f'stroke-width="3.5" stroke-linecap="round" stroke-opacity="0.85" filter="url(#arenaGlow)"/>'
+            f'stroke-width="3.5" stroke-linecap="round"/>'
         )
 
     history = state.get("history", [])
     history_svg = []
     if not history:
         history_svg.append(
-            '<rect x="424" y="246" width="632" height="36" rx="8" fill="#18060D" stroke="#4C0519" stroke-width="1"/>'
-            '<text x="740" y="268" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#FDA4AF">No moves yet — Click any cell [1–9] below to strike first!</text>'
+            '<rect x="424" y="246" width="632" height="36" rx="8" fill="#151217" stroke="#3B232D" stroke-width="1"/>'
+            '<text x="740" y="268" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#D4D4D8">No moves yet — Click any cell [1–9] below to strike first!</text>'
         )
     else:
         for idx, entry in enumerate(history[:3]):
@@ -373,87 +373,82 @@ def render_svg(state: dict) -> None:
             a = html.escape(str(entry.get("action", ""))[:32])
             t = html.escape(str(entry.get("time", ""))[:16])
             history_svg.append(
-                f'<rect x="424" y="{hy}" width="632" height="30" rx="7" fill="#18060D" stroke="#4C0519" stroke-width="1"/>'
+                f'<rect x="424" y="{hy}" width="632" height="30" rx="7" fill="#151217" stroke="#3B232D" stroke-width="1"/>'
                 f'<text x="440" y="{hy + 19}" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FDE68A">{p}</text>'
-                f'<text x="615" y="{hy + 19}" font-family="system-ui, sans-serif" font-size="11.5" fill="#FECDD3">{a}</text>'
-                f'<text x="1040" y="{hy + 19}" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A87C87">{t}</text>'
+                f'<text x="615" y="{hy + 19}" font-family="system-ui, sans-serif" font-size="11.5" fill="#E4E4E7">{a}</text>'
+                f'<text x="1040" y="{hy + 19}" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">{t}</text>'
             )
 
-    status_color = "#4ADE80" if status == "active" else "#FDE68A"
+    status_bg = "#0F291E" if status == "active" else "#2E1C07"
+    status_color = "#86EFAC" if status == "active" else "#FDE68A"
+    status_dot = "#4ADE80" if status == "active" else "#FBBF24"
     status_badge = "LIVE TURN" if status == "active" else "MATCH COMPLETE"
     safe_event = html.escape(str(state.get("last_event", ""))[:72])
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" width="100%" fill="none">
   <defs>
     <linearGradient id="arenaBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0206"/>
-      <stop offset="50%" stop-color="#14050B"/>
-      <stop offset="100%" stop-color="#200711"/>
+      <stop offset="0%" stop-color="#0B0A0D"/>
+      <stop offset="55%" stop-color="#110F14"/>
+      <stop offset="100%" stop-color="#171115"/>
     </linearGradient>
     <linearGradient id="arenaBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.78"/>
-      <stop offset="50%" stop-color="#881337" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.68"/>
+      <stop offset="0%" stop-color="#522737"/>
+      <stop offset="50%" stop-color="#9F1239"/>
+      <stop offset="100%" stop-color="#3F232D"/>
     </linearGradient>
-    <filter id="arenaGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
-  <rect x="1" y="1" width="1098" height="388" rx="18" fill="url(#arenaBg)" stroke="url(#arenaBorder)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1098" height="388" rx="16" fill="url(#arenaBg)" stroke="url(#arenaBorder)" stroke-width="1.4"/>
 
   <!-- Header -->
-  <path d="M 1 19 A 18 18 0 0 1 19 1 H 1081 A 18 18 0 0 1 1099 19 V 54 H 1 Z" fill="#1C060F" fill-opacity="0.92"/>
-  <line x1="1" y1="54" x2="1099" y2="54" stroke="#4C0519" stroke-width="1"/>
-  <circle cx="28" cy="28" r="5" fill="{status_color}" filter="url(#arenaGlow)">
-    <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+  <path d="M 1 17 A 16 16 0 0 1 17 1 H 1083 A 16 16 0 0 1 1099 17 V 54 H 1 Z" fill="#161318"/>
+  <line x1="1" y1="54" x2="1099" y2="54" stroke="#3B232D" stroke-width="1"/>
+  <circle cx="28" cy="28" r="4.5" fill="{status_dot}">
+    <animate attributeName="opacity" values="1;0.45;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="45" y="32" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.4" fill="#FFF1F2">
+  <text x="45" y="32" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#FAFAFA">
     CRIMSON MATRIX ARENA // PLAYABLE COMMUNITY DUEL
   </text>
-  <rect x="920" y="15" width="156" height="26" rx="13" fill="#4C0519" stroke="{status_color}" stroke-opacity="0.6"/>
+  <rect x="920" y="15" width="156" height="26" rx="13" fill="{status_bg}" stroke="{status_color}" stroke-opacity="0.5"/>
   <text x="998" y="32" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="{status_color}">{status_badge}</text>
 
   <!-- Left: 3x3 Matrix Board -->
-  <rect x="28" y="70" width="352" height="302" rx="14" fill="#100308" stroke="#881337" stroke-width="1.2"/>
+  <rect x="28" y="70" width="352" height="302" rx="13" fill="#110F15" stroke="#3B232D" stroke-width="1.2"/>
   {''.join(cells_svg)}
   {win_beam}
 
   <!-- Right: Live Scoreboard & Feed -->
-  <rect x="402" y="70" width="674" height="302" rx="14" fill="#100308" stroke="#881337" stroke-width="1.2"/>
+  <rect x="402" y="70" width="674" height="302" rx="13" fill="#110F15" stroke="#3B232D" stroke-width="1.2"/>
 
   <g transform="translate(424, 86)">
-    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#881337" stroke-width="1.1"/>
-    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDE68A">CHALLENGERS (X)</text>
-    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FFF1F2">{state.get('challenger_wins', 0)}</text>
+    <rect width="146" height="68" rx="10" fill="#151217" stroke="#3B232D" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#A1A1AA">CHALLENGERS (X)</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FAFAFA">{state.get('challenger_wins', 0)}</text>
   </g>
   <g transform="translate(586, 86)">
-    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#881337" stroke-width="1.1"/>
-    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FB7185">BIJOY AI (O)</text>
-    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FFF1F2">{state.get('ai_wins', 0)}</text>
+    <rect width="146" height="68" rx="10" fill="#151217" stroke="#3B232D" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FB7185">BIJOY AI (O)</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FAFAFA">{state.get('ai_wins', 0)}</text>
   </g>
   <g transform="translate(748, 86)">
-    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#4C0519" stroke-width="1.1"/>
-    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDA4AF">DRAWS</text>
-    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FECDD3">{state.get('draws', 0)}</text>
+    <rect width="146" height="68" rx="10" fill="#151217" stroke="#3B232D" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#A1A1AA">DRAWS</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#E4E4E7">{state.get('draws', 0)}</text>
   </g>
   <g transform="translate(910, 86)">
-    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#4C0519" stroke-width="1.1"/>
-    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDA4AF">MATCH ID</text>
+    <rect width="146" height="68" rx="10" fill="#151217" stroke="#3B232D" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#A1A1AA">MATCH ID</text>
     <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FDE68A">#{state.get('match_id', 1)}</text>
   </g>
 
-  <rect x="424" y="170" width="632" height="36" rx="8" fill="#1F0812" stroke="#BE123C" stroke-opacity="0.55"/>
-  <text x="440" y="192" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" fill="#FFF1F2">{safe_event}</text>
+  <rect x="424" y="170" width="632" height="36" rx="8" fill="#181319" stroke="#6B2A3E" stroke-width="1.1"/>
+  <text x="440" y="192" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" fill="#FAFAFA">{safe_event}</text>
 
-  <text x="424" y="229" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#FDA4AF">RECENT CHALLENGERS LOG</text>
+  <text x="424" y="229" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#A1A1AA">RECENT CHALLENGERS LOG</text>
   {''.join(history_svg)}
 
-  <text x="424" y="360" font-family="system-ui, sans-serif" font-size="11.5" fill="#FECDD3">
+  <text x="424" y="360" font-family="system-ui, sans-serif" font-size="11.5" fill="#D4D4D8">
     Click cell [1–9] → Submit Issue → Wait ~10s &amp; refresh! (Or play 0ms instant 2D games in the Web Arcade)
   </text>
 </svg>

@@ -3,10 +3,14 @@
   <img src="./src/hero-banner.svg" alt="Bijoy Roy Wine-Red Animated Header Banner" width="100%" />
 </p>
 
-<!-- Live Wine-Red Typing Subtitle -->
+<!-- Live Wine-Red Typing Subtitle (Adaptive Light/Dark Contrast) -->
 <p align="center">
   <a href="https://shadowpulse.in.net">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=FB7185&center=true&vCenter=true&width=780&lines=Creator+of+ShadowPulse+%28shadowpulse.in.net%29+%E2%80%A2+API+Observability;Full+Stack+Developer+%7C+Next.js+%E2%80%A2+NestJS+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI;Building+Autonomous+AI+Agents%2C+Trust+Intel+%26+Live+Web+Systems" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=E4E4E7&center=true&vCenter=true&width=780&lines=Creator+of+ShadowPulse+%28shadowpulse.in.net%29+%E2%80%A2+API+Observability;Full+Stack+Developer+%7C+Next.js+%E2%80%A2+NestJS+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI;Building+Autonomous+AI+Agents%2C+Trust+Intel+%26+Live+Web+Systems">
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=881337&center=true&vCenter=true&width=780&lines=Creator+of+ShadowPulse+%28shadowpulse.in.net%29+%E2%80%A2+API+Observability;Full+Stack+Developer+%7C+Next.js+%E2%80%A2+NestJS+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI;Building+Autonomous+AI+Agents%2C+Trust+Intel+%26+Live+Web+Systems">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=881337&center=true&vCenter=true&width=780&lines=Creator+of+ShadowPulse+%28shadowpulse.in.net%29+%E2%80%A2+API+Observability;Full+Stack+Developer+%7C+Next.js+%E2%80%A2+NestJS+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI;Building+Autonomous+AI+Agents%2C+Trust+Intel+%26+Live+Web+Systems" alt="Typing SVG" />
+    </picture>
   </a>
 </p>
 
@@ -14,29 +18,29 @@
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=BijoyRoyxxx&color=9f1239&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub Followers](https://img.shields.io/github/followers/BijoyRoyxxx?style=for-the-badge&color=be123c&label=FOLLOWERS)
-![GitHub Stars](https://img.shields.io/github/stars/BijoyRoyxxx?style=for-the-badge&color=881337&label=STARS)
-[![ShadowPulse Live](https://img.shields.io/badge/SHADOWPULSE-LIVE_APP-881337?style=for-the-badge&labelColor=2A0512)](https://shadowpulse.in.net)
-[![2D Arcade Live](https://img.shields.io/badge/2D_ARCADE-PLAY_9_GAMES-BE123C?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
-[![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_8_GAMES-E11D48?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
-[![Dev Toolbox](https://img.shields.io/badge/DEV_TOOLBOX-6_UTILITIES-9F1239?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
+![GitHub Followers](https://img.shields.io/github/followers/BijoyRoyxxx?style=for-the-badge&color=9F1239&labelColor=18181B&label=FOLLOWERS)
+![GitHub Stars](https://img.shields.io/github/stars/BijoyRoyxxx?style=for-the-badge&color=881337&labelColor=18181B&label=STARS)
+[![ShadowPulse Live](https://img.shields.io/badge/SHADOWPULSE-LIVE_APP-881337?style=for-the-badge&labelColor=18181B)](https://shadowpulse.in.net)
+[![2D Arcade Live](https://img.shields.io/badge/2D_ARCADE-PLAY_9_GAMES-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_8_GAMES-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
+[![Dev Toolbox](https://img.shields.io/badge/DEV_TOOLBOX-6_UTILITIES-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
 
 <br/>
 
 [![Flagship](https://img.shields.io/badge/ShadowPulse-881337?style=flat-square)](https://shadowpulse.in.net)
-[![2D Arcade](https://img.shields.io/badge/2D_Web_Arcade-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
-[![3D Arcade](https://img.shields.io/badge/3D_Web_Arcade-E11D48?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
+[![2D Arcade](https://img.shields.io/badge/2D_Web_Arcade-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![3D Arcade](https://img.shields.io/badge/3D_Web_Arcade-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 [![Toolbox](https://img.shields.io/badge/Dev_Toolbox-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
-[![Cockpit](https://img.shields.io/badge/Cockpit-4C0519?style=flat-square)](#developer-cockpit)
-[![Capabilities](https://img.shields.io/badge/Capabilities-4C0519?style=flat-square)](#engineering-capabilities)
-[![Playables](https://img.shields.io/badge/In--README_Games-4C0519?style=flat-square)](#interactive-playables)
-[![Arena](https://img.shields.io/badge/Crimson_Arena-4C0519?style=flat-square)](#crimson-matrix-arena)
-[![Telemetry](https://img.shields.io/badge/Telemetry_HUD-2A0512?style=flat-square)](#live-telemetry)
-[![Uptime](https://img.shields.io/badge/Live_Uptime-2A0512?style=flat-square)](#live-uptime)
-[![Projects](https://img.shields.io/badge/Projects-2A0512?style=flat-square)](#featured-projects)
-[![Skills](https://img.shields.io/badge/Tech_Stack-2A0512?style=flat-square)](#my-skills)
-[![Analytics](https://img.shields.io/badge/Analytics-2A0512?style=flat-square)](#github-analytics)
-[![Contact](https://img.shields.io/badge/Connect-2A0512?style=flat-square)](#contact-me)
+[![Cockpit](https://img.shields.io/badge/Cockpit-27272A?style=flat-square)](#developer-cockpit)
+[![Capabilities](https://img.shields.io/badge/Capabilities-27272A?style=flat-square)](#engineering-capabilities)
+[![Playables](https://img.shields.io/badge/In--README_Games-27272A?style=flat-square)](#interactive-playables)
+[![Arena](https://img.shields.io/badge/Crimson_Arena-27272A?style=flat-square)](#crimson-matrix-arena)
+[![Telemetry](https://img.shields.io/badge/Telemetry_HUD-27272A?style=flat-square)](#live-telemetry)
+[![Uptime](https://img.shields.io/badge/Live_Uptime-27272A?style=flat-square)](#live-uptime)
+[![Projects](https://img.shields.io/badge/Projects-27272A?style=flat-square)](#featured-projects)
+[![Skills](https://img.shields.io/badge/Tech_Stack-27272A?style=flat-square)](#my-skills)
+[![Analytics](https://img.shields.io/badge/Analytics-27272A?style=flat-square)](#github-analytics)
+[![Contact](https://img.shields.io/badge/Connect-27272A?style=flat-square)](#contact-me)
 
 </div>
 
@@ -54,8 +58,8 @@
 
 <div align="center">
 
-[![Visit Live App](https://img.shields.io/badge/LAUNCH-SHADOWPULSE.IN.NET-881337?style=for-the-badge&labelColor=1F0812)](https://shadowpulse.in.net)
-[![ShadowPulse Repo](https://img.shields.io/badge/VIEW_REPOSITORY-SHADOWPULSE-4C0519?style=for-the-badge&logo=github&logoColor=FFF1F2&labelColor=14050B)](https://github.com/BijoyRoyxxx/SHADOWPULSE)
+[![Visit Live App](https://img.shields.io/badge/LAUNCH-SHADOWPULSE.IN.NET-881337?style=for-the-badge&labelColor=18181B)](https://shadowpulse.in.net)
+[![ShadowPulse Repo](https://img.shields.io/badge/VIEW_REPOSITORY-SHADOWPULSE-3F3F46?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=18181B)](https://github.com/BijoyRoyxxx/SHADOWPULSE)
 
 </div>
 
@@ -73,16 +77,16 @@
 
 <div align="center">
 
-[![Play Drift Defender](https://img.shields.io/badge/2D-DRIFT_DEFENDER-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=shooter)
-[![Play Crimson Serpent](https://img.shields.io/badge/2D-CRIMSON_SERPENT-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=snake)
-[![Play Wine Breaker](https://img.shields.io/badge/2D-WINE_BREAKER-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=breaker)
-[![Play Crimson Matrix](https://img.shields.io/badge/2D-CRIMSON_MATRIX-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)
-[![Play Flappy Pulse](https://img.shields.io/badge/2D-FLAPPY_PULSE-D97706?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=flappy)
+[![Play Drift Defender](https://img.shields.io/badge/2D-DRIFT_DEFENDER-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=shooter)
+[![Play Crimson Serpent](https://img.shields.io/badge/2D-CRIMSON_SERPENT-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=snake)
+[![Play Wine Breaker](https://img.shields.io/badge/2D-WINE_BREAKER-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=breaker)
+[![Play Crimson Matrix](https://img.shields.io/badge/2D-CRIMSON_MATRIX-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)
+[![Play Flappy Pulse](https://img.shields.io/badge/2D-FLAPPY_PULSE-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=flappy)
 <br/>
-[![Play Crimson 2048](https://img.shields.io/badge/2D-CRIMSON_2048-B45309?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=g2048)
-[![Play Meteor Storm](https://img.shields.io/badge/2D-METEOR_STORM-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=asteroids)
-[![Play Neon Memory](https://img.shields.io/badge/2D-NEON_MEMORY-7C3AED?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=memory)
-[![Play Crimson Dodger](https://img.shields.io/badge/2D-CRIMSON_DODGER-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=dodger)
+[![Play Crimson 2048](https://img.shields.io/badge/2D-CRIMSON_2048-B45309?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=g2048)
+[![Play Meteor Storm](https://img.shields.io/badge/2D-METEOR_STORM-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=asteroids)
+[![Play Neon Memory](https://img.shields.io/badge/2D-NEON_MEMORY-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=memory)
+[![Play Crimson Dodger](https://img.shields.io/badge/2D-CRIMSON_DODGER-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=dodger)
 
 <sub><i>Instant 60-FPS HTML5 Canvas 2D arcade hosted live on GitHub Pages with Web Audio synth SFX &amp; touch controls!</i></sub>
 
@@ -102,15 +106,15 @@
 
 <div align="center">
 
-[![Play 3D Tunnel](https://img.shields.io/badge/3D-SHADOWPULSE_TUNNEL-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=tunnel)
-[![Play 3D FPS](https://img.shields.io/badge/3D-CRIMSON_CITADEL_FPS-BE123C?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=fps)
-[![Play Curveball 3D](https://img.shields.io/badge/3D-CURVEBALL_PONG-9F1239?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=curveball)
-[![Play SkyRoads 3D](https://img.shields.io/badge/3D-SKYROADS_HOVER-D97706?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=skyroads)
+[![Play 3D Tunnel](https://img.shields.io/badge/3D-SHADOWPULSE_TUNNEL-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=tunnel)
+[![Play 3D FPS](https://img.shields.io/badge/3D-CRIMSON_CITADEL_FPS-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=fps)
+[![Play Curveball 3D](https://img.shields.io/badge/3D-CURVEBALL_PONG-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=curveball)
+[![Play SkyRoads 3D](https://img.shields.io/badge/3D-SKYROADS_HOVER-B45309?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=skyroads)
 <br/>
-[![Play Tower Stack 3D](https://img.shields.io/badge/3D-TOWER_STACK-B45309?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=stack)
-[![Play Cube Dodger 3D](https://img.shields.io/badge/3D-CUBE_DODGER-881337?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=cubefield)
-[![Play Breakout 3D](https://img.shields.io/badge/3D-BREAKOUT_DEPTH-7C3AED?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=breakout3d)
-[![Play Target Range 3D](https://img.shields.io/badge/3D-TARGET_RANGE-E11D48?style=for-the-badge&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=range3d)
+[![Play Tower Stack 3D](https://img.shields.io/badge/3D-TOWER_STACK-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=stack)
+[![Play Cube Dodger 3D](https://img.shields.io/badge/3D-CUBE_DODGER-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=cubefield)
+[![Play Breakout 3D](https://img.shields.io/badge/3D-BREAKOUT_DEPTH-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=breakout3d)
+[![Play Target Range 3D](https://img.shields.io/badge/3D-TARGET_RANGE-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html?game=range3d)
 
 <sub><i>Real-time 3D perspective engines (Warp Tunnel, Raycaster FPS, Curveball Pong, SkyRoads Hover, Isometric Tower Stack, Cube Dodger, 3D Breakout &amp; 3D Target Range) — zero external dependencies!</i></sub>
 
@@ -166,7 +170,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html" target="_blank">
-    <img src="https://img.shields.io/badge/DEV_TOOLBOX-LAUNCH_6_TOOLS-9F1239?style=for-the-badge&labelColor=2A0512" alt="Launch Dev Toolbox" />
+    <img src="https://img.shields.io/badge/DEV_TOOLBOX-LAUNCH_6_TOOLS-9F1239?style=for-the-badge&labelColor=18181B" alt="Launch Dev Toolbox" />
   </a>
 </p>
 
@@ -370,18 +374,18 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
 <div align="center">
 
 > **How to play here (GitHub Issue mode):** Click a cell → click **"Create"** on the pre-filled Issue → wait ~12s for GitHub Actions to auto-close it → refresh!  
-> ⚡ Want **0ms instant play** right now? **[![Launch Instant Matrix](https://img.shields.io/badge/PLAY_INSTANT_0MS-CRIMSON_MATRIX-E11D48?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)** or **[![Launch 3D Arcade](https://img.shields.io/badge/OR_TRY-3D_CYBER_ARCADE-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)**
+> ⚡ Want **0ms instant play** right now? **[![Launch Instant Matrix](https://img.shields.io/badge/PLAY_INSTANT_0MS-CRIMSON_MATRIX-9F1239?style=flat-square&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)** or **[![Launch 3D Arcade](https://img.shields.io/badge/OR_TRY-3D_CYBER_ARCADE-881337?style=flat-square&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)**
 
 <!-- ARENA_CONTROLS_START -->
 | | Col 1 | Col 2 | Col 3 |
 | :---: | :---: | :---: | :---: |
-| **Row 1** | [![Cell 1](https://img.shields.io/badge/PLAY-CELL_1-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A1&body=Playing+cell+%5B1%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 2](https://img.shields.io/badge/PLAY-CELL_2-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A2&body=Playing+cell+%5B2%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 3](https://img.shields.io/badge/PLAY-CELL_3-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A3&body=Playing+cell+%5B3%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
-| **Row 2** | [![Cell 4](https://img.shields.io/badge/PLAY-CELL_4-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A4&body=Playing+cell+%5B4%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 5](https://img.shields.io/badge/PLAY-CELL_5-881337?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A5&body=Playing+cell+%5B5%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 6](https://img.shields.io/badge/PLAY-CELL_6-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A6&body=Playing+cell+%5B6%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
-| **Row 3** | [![Cell 7](https://img.shields.io/badge/PLAY-CELL_7-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A7&body=Playing+cell+%5B7%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 8](https://img.shields.io/badge/PLAY-CELL_8-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A8&body=Playing+cell+%5B8%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 9](https://img.shields.io/badge/PLAY-CELL_9-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A9&body=Playing+cell+%5B9%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
+| **Row 1** | [![Cell 1](https://img.shields.io/badge/PLAY-CELL_1-4C0519?style=for-the-badge&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A1&body=Playing+cell+%5B1%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 2](https://img.shields.io/badge/PLAY-CELL_2-4C0519?style=for-the-badge&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A2&body=Playing+cell+%5B2%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 3](https://img.shields.io/badge/PLAY-CELL_3-4C0519?style=for-the-badge&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A3&body=Playing+cell+%5B3%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
+| **Row 2** | [![Cell 4](https://img.shields.io/badge/PLAY-CELL_4-4C0519?style=for-the-badge&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A4&body=Playing+cell+%5B4%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 5](https://img.shields.io/badge/PLAY-CELL_5-881337?style=for-the-badge&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A5&body=Playing+cell+%5B5%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 6](https://img.shields.io/badge/PLAY-CELL_6-4C0519?style=for-the-badge&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A6&body=Playing+cell+%5B6%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
+| **Row 3** | [![Cell 7](https://img.shields.io/badge/PLAY-CELL_7-4C0519?style=for-the-badge&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A7&body=Playing+cell+%5B7%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 8](https://img.shields.io/badge/PLAY-CELL_8-4C0519?style=for-the-badge&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A8&body=Playing+cell+%5B8%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 9](https://img.shields.io/badge/PLAY-CELL_9-4C0519?style=for-the-badge&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A9&body=Playing+cell+%5B9%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
 <!-- ARENA_CONTROLS_END -->
 
-[![Reset Arena](https://img.shields.io/badge/ARENA-START_FRESH_MATCH-9F1239?style=flat-square&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3ARESET&body=Resetting+the+Crimson+Matrix+Arena+for+a+fresh+match!)
-[![Instant 2D Arcade](https://img.shields.io/badge/OR_PLAY_INSTANTLY-2D_WEB_ARCADE-D97706?style=flat-square&labelColor=1F0812)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
+[![Reset Arena](https://img.shields.io/badge/ARENA-START_FRESH_MATCH-9F1239?style=flat-square&labelColor=18181B)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3ARESET&body=Resetting+the+Crimson+Matrix+Arena+for+a+fresh+match!)
+[![Instant 2D Arcade](https://img.shields.io/badge/OR_PLAY_INSTANTLY-2D_WEB_ARCADE-881337?style=flat-square&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
 
 </div>
 
@@ -526,24 +530,24 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
-<!-- GITHUB STATS (WINE-RED EDITION) -->
+<!-- GITHUB STATS (HIGH-CONTRAST WINE-RED EDITION) -->
 <a id="github-analytics"></a>
 ## 📊 GitHub Analytics
 <div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BijoyRoyxxx&rank_icon=github&custom_title=Bijoy%20Roy%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&bg_color=0E0508&title_color=FB7185&icon_color=F43F5E&text_color=FCE7F3&border_color=881337" alt="Bijoy Roy GitHub Stats"/>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BijoyRoyxxx&layout=compact&langs_count=6&bg_color=0E0508&title_color=FB7185&text_color=FCE7F3&border_color=881337" alt="Bijoy Roy Top Languages"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BijoyRoyxxx&rank_icon=github&custom_title=Bijoy%20Roy%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&bg_color=0B0A0D&title_color=FAFAFA&icon_color=FB7185&text_color=D4D4D8&border_color=3B232D" alt="Bijoy Roy GitHub Stats"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BijoyRoyxxx&layout=compact&langs_count=6&bg_color=0B0A0D&title_color=FAFAFA&text_color=D4D4D8&border_color=3B232D" alt="Bijoy Roy Top Languages"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=BijoyRoyxxx&hide_border=false&background=0E0508&border=881337&stroke=4C0519&ring=F43F5E&fire=FB7185&currStreakNum=FFF1F2&sideNums=FFF1F2&currStreakLabel=FDA4AF&sideLabels=FDA4AF&dates=E11D48" alt="Bijoy Roy GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=BijoyRoyxxx&hide_border=false&background=0B0A0D&border=3B232D&stroke=3B232D&ring=E11D48&fire=FB7185&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=E4E4E7&sideLabels=D4D4D8&dates=A1A1AA" alt="Bijoy Roy GitHub Streak"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph-dusky-tau.vercel.app/graph?username=BijoyRoyxxx&bg_color=0E0508&color=FDA4AF&line=E11D48&point=FDE68A&area=true&area_color=881337&border_color=881337" alt="Bijoy Roy Activity Graph"/>
+  <img src="https://github-readme-activity-graph-dusky-tau.vercel.app/graph?username=BijoyRoyxxx&bg_color=0B0A0D&color=D4D4D8&line=E11D48&point=FAFAFA&area=true&area_color=4C0519&border_color=3B232D" alt="Bijoy Roy Activity Graph"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BijoyRoyxxx/BijoyRoyxxx/output/github-contribution-grid-snake-dark.svg">
@@ -579,7 +583,10 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
     </td>
     <td align="center" width="96">
       <a href="https://x.com/BijoyRoy99352" target="_blank">
-        <img src="https://img.icons8.com/?size=100&id=phOKFKYpe00C&format=png&color=000000" width="48" height="48" alt="X" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/F4F4F5">
+          <img src="https://cdn.simpleicons.org/x/18181B" width="48" height="48" alt="X" />
+        </picture>
         <br /><b>X</b>
       </a>
     </td>
@@ -597,7 +604,10 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
     </td>
     <td align="center" width="96">
       <a href="https://www.codechef.com/users/broy12345joy" target="_blank">
-        <img src="https://cdn.simpleicons.org/codechef/FDE68A" width="48" height="48" alt="CodeChef" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/codechef/FDE68A">
+          <img src="https://cdn.simpleicons.org/codechef/5B4638" width="48" height="48" alt="CodeChef" />
+        </picture>
         <br /><b>CodeChef</b>
       </a>
     </td>
@@ -606,10 +616,10 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
 
 <p align="center">
   <a href="https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=COLLAB%3A+Let%27s+Build+Together&body=Hi%20Bijoy%2C%0A%0AI%27d%20love%20to%20collaborate%20on..." target="_blank">
-    <img src="https://img.shields.io/badge/1--CLICK_COLLABORATION-OPEN_INQUIRY-881337?style=for-the-badge&labelColor=2A0512" alt="1-Click Collaboration Inquiry" />
+    <img src="https://img.shields.io/badge/1--CLICK_COLLABORATION-OPEN_INQUIRY-881337?style=for-the-badge&labelColor=18181B" alt="1-Click Collaboration Inquiry" />
   </a>
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html" target="_blank">
-    <img src="https://img.shields.io/badge/OPEN_DEV_TOOLBOX-6_BROWSER_TOOLS-9F1239?style=for-the-badge&labelColor=2A0512" alt="Open Dev Toolbox" />
+    <img src="https://img.shields.io/badge/OPEN_DEV_TOOLBOX-6_BROWSER_TOOLS-9F1239?style=for-the-badge&labelColor=18181B" alt="Open Dev Toolbox" />
   </a>
 </p>
 

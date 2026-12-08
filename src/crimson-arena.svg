@@ -1,74 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" width="100%" fill="none">
   <defs>
     <linearGradient id="arenaBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0206"/>
-      <stop offset="50%" stop-color="#14050B"/>
-      <stop offset="100%" stop-color="#200711"/>
+      <stop offset="0%" stop-color="#0B0A0D"/>
+      <stop offset="55%" stop-color="#110F14"/>
+      <stop offset="100%" stop-color="#171115"/>
     </linearGradient>
     <linearGradient id="arenaBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.78"/>
-      <stop offset="50%" stop-color="#881337" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.68"/>
+      <stop offset="0%" stop-color="#522737"/>
+      <stop offset="50%" stop-color="#9F1239"/>
+      <stop offset="100%" stop-color="#3F232D"/>
     </linearGradient>
-    <filter id="arenaGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
-  <rect x="1" y="1" width="1098" height="388" rx="18" fill="url(#arenaBg)" stroke="url(#arenaBorder)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1098" height="388" rx="16" fill="url(#arenaBg)" stroke="url(#arenaBorder)" stroke-width="1.4"/>
 
   <!-- Header -->
-  <path d="M 1 19 A 18 18 0 0 1 19 1 H 1081 A 18 18 0 0 1 1099 19 V 54 H 1 Z" fill="#1C060F" fill-opacity="0.92"/>
-  <line x1="1" y1="54" x2="1099" y2="54" stroke="#4C0519" stroke-width="1"/>
-  <circle cx="28" cy="28" r="5" fill="#4ADE80" filter="url(#arenaGlow)">
-    <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+  <path d="M 1 17 A 16 16 0 0 1 17 1 H 1083 A 16 16 0 0 1 1099 17 V 54 H 1 Z" fill="#161318"/>
+  <line x1="1" y1="54" x2="1099" y2="54" stroke="#3B232D" stroke-width="1"/>
+  <circle cx="28" cy="28" r="4.5" fill="#4ADE80">
+    <animate attributeName="opacity" values="1;0.45;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="45" y="32" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.4" fill="#FFF1F2">
+  <text x="45" y="32" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#FAFAFA">
     CRIMSON MATRIX ARENA // PLAYABLE COMMUNITY DUEL
   </text>
-  <rect x="920" y="15" width="156" height="26" rx="13" fill="#4C0519" stroke="#4ADE80" stroke-opacity="0.6"/>
-  <text x="998" y="32" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80">LIVE TURN</text>
+  <rect x="920" y="15" width="156" height="26" rx="13" fill="#0F291E" stroke="#86EFAC" stroke-opacity="0.5"/>
+  <text x="998" y="32" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#86EFAC">LIVE TURN</text>
 
   <!-- Left: 3x3 Matrix Board -->
-  <rect x="28" y="70" width="352" height="302" rx="14" fill="#100308" stroke="#881337" stroke-width="1.2"/>
-  <rect x="48" y="86" width="96" height="84" rx="12" fill="#19060E" stroke="#9F1239" stroke-width="1.4"/><text x="96" y="134" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[1]</text><rect x="156" y="86" width="96" height="84" rx="12" fill="#19060E" stroke="#9F1239" stroke-width="1.4"/><text x="204" y="134" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[2]</text><rect x="264" y="86" width="96" height="84" rx="12" fill="#19060E" stroke="#9F1239" stroke-width="1.4"/><text x="312" y="134" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[3]</text><rect x="48" y="182" width="96" height="84" rx="12" fill="#19060E" stroke="#9F1239" stroke-width="1.4"/><text x="96" y="230" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[4]</text><rect x="156" y="182" width="96" height="84" rx="12" fill="#19060E" stroke="#9F1239" stroke-width="1.4"/><text x="204" y="230" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[5]</text><rect x="264" y="182" width="96" height="84" rx="12" fill="#19060E" stroke="#9F1239" stroke-width="1.4"/><text x="312" y="230" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[6]</text><rect x="48" y="278" width="96" height="84" rx="12" fill="#19060E" stroke="#9F1239" stroke-width="1.4"/><text x="96" y="326" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[7]</text><rect x="156" y="278" width="96" height="84" rx="12" fill="#19060E" stroke="#9F1239" stroke-width="1.4"/><text x="204" y="326" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[8]</text><rect x="264" y="278" width="96" height="84" rx="12" fill="#19060E" stroke="#9F1239" stroke-width="1.4"/><text x="312" y="326" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185" fill-opacity="0.72">[9]</text>
+  <rect x="28" y="70" width="352" height="302" rx="13" fill="#110F15" stroke="#3B232D" stroke-width="1.2"/>
+  <rect x="48" y="86" width="96" height="84" rx="11" fill="#18151B" stroke="#522737" stroke-width="1.3"/><text x="96" y="134" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#D4D4D8">[1]</text><rect x="156" y="86" width="96" height="84" rx="11" fill="#18151B" stroke="#522737" stroke-width="1.3"/><text x="204" y="134" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#D4D4D8">[2]</text><rect x="264" y="86" width="96" height="84" rx="11" fill="#18151B" stroke="#522737" stroke-width="1.3"/><text x="312" y="134" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#D4D4D8">[3]</text><rect x="48" y="182" width="96" height="84" rx="11" fill="#18151B" stroke="#522737" stroke-width="1.3"/><text x="96" y="230" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#D4D4D8">[4]</text><rect x="156" y="182" width="96" height="84" rx="11" fill="#18151B" stroke="#522737" stroke-width="1.3"/><text x="204" y="230" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#D4D4D8">[5]</text><rect x="264" y="182" width="96" height="84" rx="11" fill="#18151B" stroke="#522737" stroke-width="1.3"/><text x="312" y="230" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#D4D4D8">[6]</text><rect x="48" y="278" width="96" height="84" rx="11" fill="#18151B" stroke="#522737" stroke-width="1.3"/><text x="96" y="326" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#D4D4D8">[7]</text><rect x="156" y="278" width="96" height="84" rx="11" fill="#18151B" stroke="#522737" stroke-width="1.3"/><text x="204" y="326" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#D4D4D8">[8]</text><rect x="264" y="278" width="96" height="84" rx="11" fill="#18151B" stroke="#522737" stroke-width="1.3"/><text x="312" y="326" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#D4D4D8">[9]</text>
   
 
   <!-- Right: Live Scoreboard & Feed -->
-  <rect x="402" y="70" width="674" height="302" rx="14" fill="#100308" stroke="#881337" stroke-width="1.2"/>
+  <rect x="402" y="70" width="674" height="302" rx="13" fill="#110F15" stroke="#3B232D" stroke-width="1.2"/>
 
   <g transform="translate(424, 86)">
-    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#881337" stroke-width="1.1"/>
-    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDE68A">CHALLENGERS (X)</text>
-    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FFF1F2">0</text>
+    <rect width="146" height="68" rx="10" fill="#151217" stroke="#3B232D" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#A1A1AA">CHALLENGERS (X)</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FAFAFA">0</text>
   </g>
   <g transform="translate(586, 86)">
-    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#881337" stroke-width="1.1"/>
-    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FB7185">BIJOY AI (O)</text>
-    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FFF1F2">0</text>
+    <rect width="146" height="68" rx="10" fill="#151217" stroke="#3B232D" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FB7185">BIJOY AI (O)</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FAFAFA">0</text>
   </g>
   <g transform="translate(748, 86)">
-    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#4C0519" stroke-width="1.1"/>
-    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDA4AF">DRAWS</text>
-    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FECDD3">0</text>
+    <rect width="146" height="68" rx="10" fill="#151217" stroke="#3B232D" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#A1A1AA">DRAWS</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#E4E4E7">0</text>
   </g>
   <g transform="translate(910, 86)">
-    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#4C0519" stroke-width="1.1"/>
-    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDA4AF">MATCH ID</text>
+    <rect width="146" height="68" rx="10" fill="#151217" stroke="#3B232D" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#A1A1AA">MATCH ID</text>
     <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FDE68A">#2</text>
   </g>
 
-  <rect x="424" y="170" width="632" height="36" rx="8" fill="#1F0812" stroke="#BE123C" stroke-opacity="0.55"/>
-  <text x="440" y="192" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" fill="#FFF1F2">Match #2 reset by @BijoyRoyxxx — Your move!</text>
+  <rect x="424" y="170" width="632" height="36" rx="8" fill="#181319" stroke="#6B2A3E" stroke-width="1.1"/>
+  <text x="440" y="192" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" fill="#FAFAFA">Match #2 reset by @BijoyRoyxxx — Your move!</text>
 
-  <text x="424" y="229" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#FDA4AF">RECENT CHALLENGERS LOG</text>
-  <rect x="424" y="242" width="632" height="30" rx="7" fill="#18060D" stroke="#4C0519" stroke-width="1"/><text x="440" y="261" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FDE68A">@BijoyRoyxxx</text><text x="615" y="261" font-family="system-ui, sans-serif" font-size="11.5" fill="#FECDD3">Reset arena</text><text x="1040" y="261" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A87C87">2026-12-08 14:36</text><rect x="424" y="278" width="632" height="30" rx="7" fill="#18060D" stroke="#4C0519" stroke-width="1"/><text x="440" y="297" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FDE68A">@BijoyRoyxxx</text><text x="615" y="297" font-family="system-ui, sans-serif" font-size="11.5" fill="#FECDD3">X[1] → AI O[3]</text><text x="1040" y="297" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A87C87">2026-12-08 14:36</text>
+  <text x="424" y="229" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#A1A1AA">RECENT CHALLENGERS LOG</text>
+  <rect x="424" y="242" width="632" height="30" rx="7" fill="#151217" stroke="#3B232D" stroke-width="1"/><text x="440" y="261" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FDE68A">@BijoyRoyxxx</text><text x="615" y="261" font-family="system-ui, sans-serif" font-size="11.5" fill="#E4E4E7">Reset arena</text><text x="1040" y="261" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">2026-12-08 14:36</text><rect x="424" y="278" width="632" height="30" rx="7" fill="#151217" stroke="#3B232D" stroke-width="1"/><text x="440" y="297" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FDE68A">@BijoyRoyxxx</text><text x="615" y="297" font-family="system-ui, sans-serif" font-size="11.5" fill="#E4E4E7">X[1] → AI O[3]</text><text x="1040" y="297" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">2026-12-08 14:36</text>
 
-  <text x="424" y="360" font-family="system-ui, sans-serif" font-size="11.5" fill="#FECDD3">
+  <text x="424" y="360" font-family="system-ui, sans-serif" font-size="11.5" fill="#D4D4D8">
     Click cell [1–9] → Submit Issue → Wait ~10s &amp; refresh! (Or play 0ms instant 2D games in the Web Arcade)
   </text>
 </svg>

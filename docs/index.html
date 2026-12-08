@@ -6,25 +6,24 @@
 <title>Bijoy Roy • Wine-Red 2D Cyber Arcade (9 Games)</title>
 <style>
   :root {
-    --bg0: #080204;
-    --bg1: #13040A;
-    --border: #881337;
-    --wine: #BE123C;
+    --bg0: #09090B;
+    --bg1: #110F13;
+    --border: #3B232D;
+    --wine: #9F1239;
     --rose: #FB7185;
-    --soft: #FECDD3;
+    --soft: #D4D4D8;
     --gold: #FDE68A;
-    --text: #FFF1F2;
-    --muted: #A87C87;
+    --text: #FAFAFA;
+    --muted: #A1A1AA;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     min-height: 100vh;
     background:
-      radial-gradient(ellipse 920px 440px at 50% -10%, rgba(190, 18, 60, 0.28), transparent 70%),
-      radial-gradient(circle 420px at 90% 90%, rgba(253, 230, 138, 0.08), transparent 70%),
-      linear-gradient(155deg, var(--bg0) 0%, var(--bg1) 55%, #19050D 100%);
+      radial-gradient(ellipse 960px 380px at 50% -12%, rgba(159, 18, 57, 0.16), transparent 70%),
+      var(--bg0);
     color: var(--text);
-    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -33,72 +32,74 @@
   .shell { width: 100%; max-width: 1020px; display: flex; flex-direction: column; gap: 16px; }
   .topbar {
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
-    padding: 14px 20px; border-radius: 16px;
-    background: rgba(20, 5, 11, 0.92); border: 1px solid rgba(251, 113, 133, 0.35);
-    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+    padding: 14px 20px; border-radius: 14px;
+    background: var(--bg1); border: 1px solid var(--border);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
   }
   .brand { display: flex; align-items: center; gap: 12px; }
   .pulse-dot {
-    width: 11px; height: 11px; border-radius: 50%;
-    background: #FB7185; box-shadow: 0 0 12px #FB7185;
-    animation: pulse 1.6s infinite ease-in-out;
+    width: 10px; height: 10px; border-radius: 50%;
+    background: #FB7185;
+    animation: pulse 2s infinite ease-in-out;
   }
-  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
-  .brand h1 { font-size: 18px; font-weight: 800; letter-spacing: 0.8px; }
-  .brand span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--gold); }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.45; } }
+  .brand h1 { font-size: 17px; font-weight: 700; letter-spacing: 0.4px; color: var(--text); }
+  .brand span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--muted); }
   .nav-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .pill-btn, .pill-link {
-    text-decoration: none; color: var(--soft); background: #220712;
-    border: 1px solid rgba(136, 19, 55, 0.8); padding: 7px 13px; border-radius: 10px;
+    text-decoration: none; color: var(--soft); background: #1A161C;
+    border: 1px solid var(--border); padding: 7px 13px; border-radius: 9px;
     font-size: 12.5px; font-weight: 600; cursor: pointer; transition: all 0.15s ease;
   }
-  .pill-btn:hover, .pill-link:hover { border-color: var(--rose); background: #3B081B; color: #fff; }
+  .pill-btn:hover, .pill-link:hover { border-color: var(--wine); background: #27151D; color: #FFFFFF; }
   .pill-link.highlight {
-    background: linear-gradient(135deg, #881337, #4C0519);
-    border-color: var(--gold); color: var(--gold);
+    background: #881337;
+    border-color: #BE123C; color: #FFFFFF;
   }
+  .pill-link.highlight:hover { background: #9F1239; border-color: var(--rose); }
   .tabs {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
     gap: 9px;
   }
   .tab {
-    background: rgba(22, 5, 12, 0.88);
-    border: 1px solid rgba(136, 19, 55, 0.55);
-    border-radius: 12px; padding: 10px 12px; color: var(--soft);
-    cursor: pointer; text-align: left; transition: all 0.16s ease;
+    background: var(--bg1);
+    border: 1px solid var(--border);
+    border-radius: 11px; padding: 10px 12px; color: var(--soft);
+    cursor: pointer; text-align: left; transition: all 0.15s ease;
   }
-  .tab:hover { border-color: var(--rose); transform: translateY(-1px); }
+  .tab:hover { border-color: #6B2A3E; background: #19141B; }
   .tab.active {
-    background: linear-gradient(145deg, rgba(136, 19, 55, 0.58), rgba(34, 7, 18, 0.96));
-    border-color: var(--gold);
-    box-shadow: 0 0 20px rgba(225, 29, 72, 0.25);
+    background: #221118;
+    border-color: var(--wine);
+    box-shadow: inset 0 0 0 1px rgba(251, 113, 133, 0.35);
   }
-  .tab strong { display: block; font-size: 13px; color: #fff; margin-bottom: 2px; }
-  .tab small { font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; color: var(--rose); }
+  .tab strong { display: block; font-size: 13px; color: var(--text); margin-bottom: 2px; }
+  .tab small { font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; color: var(--muted); }
+  .tab.active small { color: var(--rose); }
   .stage-card {
-    border-radius: 18px; background: rgba(16, 4, 9, 0.94);
-    border: 1.5px solid rgba(225, 29, 72, 0.45);
-    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.65);
+    border-radius: 16px; background: #151216;
+    border: 1px solid var(--border);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
     padding: 16px; display: flex; flex-direction: column; gap: 12px;
   }
   .hud {
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
-    padding: 10px 14px; border-radius: 12px; background: #1C060F; border: 1px solid #4C0519;
-    font-family: ui-monospace, Consolas, monospace; font-size: 13px;
+    padding: 10px 14px; border-radius: 11px; background: #0E0D10; border: 1px solid var(--border);
+    font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: var(--soft);
   }
   .hud-stats { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
-  .hud-val { color: var(--gold); font-weight: 800; }
+  .hud-val { color: #FAFAFA; font-weight: 700; }
   .hud-actions { display: flex; gap: 8px; flex-wrap: wrap; }
   .btn-primary {
-    background: linear-gradient(135deg, #BE123C, #881337);
-    color: #FFF1F2; border: 1px solid var(--rose);
-    padding: 7px 14px; border-radius: 9px; font-weight: 700; font-size: 12.5px; cursor: pointer;
+    background: #9F1239;
+    color: #FFFFFF; border: 1px solid #BE123C;
+    padding: 7px 14px; border-radius: 9px; font-weight: 600; font-size: 12.5px; cursor: pointer;
   }
-  .btn-primary:hover { filter: brightness(1.15); }
+  .btn-primary:hover { background: #BE123C; }
   .canvas-wrap {
     position: relative; width: 100%; display: flex; justify-content: center;
-    background: #080204; border-radius: 14px; border: 1px solid #4C0519; overflow: hidden;
+    background: #0A090C; border-radius: 12px; border: 1px solid #382730; overflow: hidden;
   }
   canvas {
     width: 100%; max-width: 760px; height: auto; aspect-ratio: 760 / 460;
@@ -112,9 +113,9 @@
   @media (pointer: coarse), (max-width: 760px) { .dpad { display: flex; } }
   .dpad button {
     min-width: 44px; height: 38px; border-radius: 9px;
-    background: #270814; border: 1px solid #881337; color: var(--text); font-weight: 800; cursor: pointer;
+    background: #1B171D; border: 1px solid var(--border); color: var(--text); font-weight: 700; cursor: pointer;
   }
-  .dpad button:active { background: #BE123C; }
+  .dpad button:active { background: #9F1239; }
 </style>
 </head>
 <body>
@@ -241,16 +242,16 @@
   }
   function drawBackdrop() {
     const g = ctx.createLinearGradient(0, 0, W, H);
-    g.addColorStop(0, "#090205"); g.addColorStop(1, "#18050D");
+    g.addColorStop(0, "#0A090C"); g.addColorStop(1, "#141015");
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = "rgba(251, 113, 133, 0.14)";
-    for (let x = 24; x < W; x += 36) for (let y = 24; y < H; y += 36) ctx.fillRect(x, y, 2, 2);
+    ctx.fillStyle = "rgba(255, 255, 255, 0.06)";
+    for (let x = 24; x < W; x += 36) for (let y = 24; y < H; y += 36) ctx.fillRect(x, y, 1.5, 1.5);
   }
   function overlayEnd(title, sub) {
-    ctx.fillStyle = "rgba(10, 2, 5, 0.78)"; ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = "#FB7185"; ctx.font = "bold 34px system-ui"; ctx.textAlign = "center";
+    ctx.fillStyle = "rgba(9, 9, 11, 0.84)"; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#FAFAFA"; ctx.font = "bold 34px system-ui"; ctx.textAlign = "center";
     ctx.fillText(title, W / 2, H / 2 - 14);
-    ctx.fillStyle = "#FDE68A"; ctx.font = "16px monospace";
+    ctx.fillStyle = "#FB7185"; ctx.font = "16px monospace";
     ctx.fillText(sub, W / 2, H / 2 + 22);
   }
 
@@ -561,13 +562,13 @@
     step() {
       drawBackdrop();
       const ox = W / 2 - 196, oy = 32, sz = 90, gap = 10;
-      const palette = { 0: "#17050B", 2: "#2C0814", 4: "#4C0519", 8: "#881337", 16: "#9F1239", 32: "#BE123C", 64: "#E11D48", 128: "#F43F5E", 256: "#FB7185", 512: "#D97706", 1024: "#F59E0B", 2048: "#FDE68A" };
+      const palette = { 0: "#171419", 2: "#261820", 4: "#4C0519", 8: "#881337", 16: "#9F1239", 32: "#BE123C", 64: "#E11D48", 128: "#F43F5E", 256: "#FB7185", 512: "#D97706", 1024: "#F59E0B", 2048: "#FDE68A" };
       for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) {
         const v = this.grid[r][c], x = ox + c * (sz + gap), y = oy + r * (sz + gap);
-        ctx.fillStyle = palette[v] || "#FDE68A"; ctx.strokeStyle = v ? "#FB7185" : "#4C0519"; ctx.lineWidth = 1.6;
+        ctx.fillStyle = palette[v] || "#FDE68A"; ctx.strokeStyle = v ? "#FB7185" : "#382730"; ctx.lineWidth = 1.6;
         ctx.beginPath(); ctx.roundRect(x, y, sz, sz, 10); ctx.fill(); ctx.stroke();
         if (v) {
-          ctx.fillStyle = v >= 1024 ? "#17050B" : "#FFF1F2";
+          ctx.fillStyle = v >= 128 ? "#09090B" : "#FAFAFA";
           ctx.font = `bold ${v >= 1000 ? 24 : 30}px system-ui`; ctx.textAlign = "center";
           ctx.fillText(String(v), x + sz / 2, y + sz / 2 + 10);
         }
@@ -694,12 +695,12 @@
       const ox = W / 2 - 205, oy = 30, w = 94, h = 92, gap = 12;
       for (let i = 0; i < 16; i++) {
         const cx = ox + (i % 4) * (w + gap), cy = oy + Math.floor(i / 4) * (h + gap), c = this.cards[i];
-        ctx.fillStyle = c.done ? "#2C0B16" : (c.open ? "#4C0519" : "#18060D");
-        ctx.strokeStyle = c.done ? "#4ADE80" : (c.open ? "#FDE68A" : "#881337"); ctx.lineWidth = 2;
+        ctx.fillStyle = c.done ? "#261820" : (c.open ? "#4C0519" : "#171419");
+        ctx.strokeStyle = c.done ? "#4ADE80" : (c.open ? "#FDE68A" : "#6B2A3E"); ctx.lineWidth = 2;
         ctx.beginPath(); ctx.roundRect(cx, cy, w, h, 12); ctx.fill(); ctx.stroke();
         ctx.textAlign = "center";
         if (c.open || c.done) { ctx.font = "36px system-ui"; ctx.fillText(c.sym, cx + w / 2, cy + h / 2 + 12); }
-        else { ctx.fillStyle = "#881337"; ctx.font = "bold 20px monospace"; ctx.fillText("?", cx + w / 2, cy + h / 2 + 7); }
+        else { ctx.fillStyle = "#E4E4E7"; ctx.font = "bold 20px monospace"; ctx.fillText("?", cx + w / 2, cy + h / 2 + 7); }
       }
       stepParticles(); if (this.over) overlayEnd("MEMORY MATRIX CLEARED!", `MOVES: ${this.moves} • Click Board to Play Again`);
     }
