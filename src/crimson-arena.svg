@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" width="100%" fill="none">
+  <defs>
+    <linearGradient id="arenaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0206"/>
+      <stop offset="50%" stop-color="#14050B"/>
+      <stop offset="100%" stop-color="#200711"/>
+    </linearGradient>
+    <linearGradient id="arenaBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#881337" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.65"/>
+    </linearGradient>
+    <filter id="arenaGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1098" height="388" rx="18" fill="url(#arenaBg)" stroke="url(#arenaBorder)" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <path d="M 1 19 A 18 18 0 0 1 19 1 H 1081 A 18 18 0 0 1 1099 19 V 54 H 1 Z" fill="#1C060F" fill-opacity="0.92"/>
+  <line x1="1" y1="54" x2="1099" y2="54" stroke="#4C0519" stroke-width="1"/>
+  <circle cx="28" cy="28" r="5" fill="#4ADE80" filter="url(#arenaGlow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="45" y="32" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.4" fill="#FFF1F2">
+    CRIMSON MATRIX ARENA // PLAYABLE COMMUNITY DUEL
+  </text>
+  <rect x="920" y="15" width="156" height="26" rx="13" fill="#4C0519" stroke="#4ADE80" stroke-opacity="0.6"/>
+  <text x="998" y="32" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80">LIVE TURN</text>
+
+  <!-- Left: 3x3 Matrix Board -->
+  <rect x="28" y="70" width="352" height="302" rx="14" fill="#100308" stroke="#4C0519" stroke-width="1.2"/>
+  <rect x="48" y="86" width="96" height="84" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.3"/><text x="96" y="134" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#703647">[1]</text><rect x="156" y="86" width="96" height="84" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.3"/><text x="204" y="134" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#703647">[2]</text><rect x="264" y="86" width="96" height="84" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.3"/><text x="312" y="134" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#703647">[3]</text><rect x="48" y="182" width="96" height="84" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.3"/><text x="96" y="230" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#703647">[4]</text><rect x="156" y="182" width="96" height="84" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.3"/><text x="204" y="230" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#703647">[5]</text><rect x="264" y="182" width="96" height="84" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.3"/><text x="312" y="230" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#703647">[6]</text><rect x="48" y="278" width="96" height="84" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.3"/><text x="96" y="326" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#703647">[7]</text><rect x="156" y="278" width="96" height="84" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.3"/><text x="204" y="326" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#703647">[8]</text><rect x="264" y="278" width="96" height="84" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.3"/><text x="312" y="326" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" fill="#703647">[9]</text>
+  
+
+  <!-- Right: Live Scoreboard & Feed -->
+  <rect x="402" y="70" width="674" height="302" rx="14" fill="#100308" stroke="#4C0519" stroke-width="1.2"/>
+
+  <!-- 4 Score Tiles -->
+  <g transform="translate(424, 86)">
+    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#881337" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDE68A">CHALLENGERS (X)</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FFF1F2">0</text>
+  </g>
+  <g transform="translate(586, 86)">
+    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#881337" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FB7185">BIJOY AI (O)</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FFF1F2">0</text>
+  </g>
+  <g transform="translate(748, 86)">
+    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#4C0519" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDA4AF">DRAWS</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FECDD3">0</text>
+  </g>
+  <g transform="translate(910, 86)">
+    <rect width="146" height="68" rx="10" fill="#18060D" stroke="#4C0519" stroke-width="1.1"/>
+    <text x="14" y="23" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDA4AF">MATCH ID</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FDE68A">#1</text>
+  </g>
+
+  <!-- Live Status Strip -->
+  <rect x="424" y="170" width="632" height="36" rx="8" fill="#1F0812" stroke="#BE123C" stroke-opacity="0.5"/>
+  <text x="440" y="192" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" fill="#FFF1F2">Match #1 open — Click any cell [1–9] below to challenge BijoyAI!</text>
+
+  <!-- Recent Challengers Log -->
+  <text x="424" y="229" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#FDA4AF">RECENT CHALLENGERS LOG</text>
+  <rect x="424" y="246" width="632" height="36" rx="8" fill="#18060D" stroke="#4C0519" stroke-width="1"/><text x="740" y="268" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#A87C87">No moves yet in Match #1 — Be the first challenger to strike!</text>
+
+  <text x="424" y="360" font-family="system-ui, sans-serif" font-size="11.5" fill="#A87C87">
+    Click any cell [1–9] below this card to submit your move via a 1-click GitHub Issue — BijoyAI replies automatically!
+  </text>
+</svg>

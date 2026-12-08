@@ -1,30 +1,53 @@
-<!-- Animated SVG Hero Banner -->
+<!-- Animated Wine-Red Hero Banner -->
 <p align="center">
-  <img src="./src/hero-banner.svg" alt="Bijoy Roy Animated Header Banner" width="100%" />
+  <img src="./src/hero-banner.svg" alt="Bijoy Roy Wine-Red Animated Header Banner" width="100%" />
 </p>
 
-<!-- Live Typing Subtitle -->
+<!-- Live Wine-Red Typing Subtitle -->
 <p align="center">
-  <a href="https://github.com/BijoyRoyxxx">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%7C+TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+Node.js;AI+Systems+Builder+%7C+LangGraph+%E2%80%A2+FastAPI+%E2%80%A2+PyTorch+%E2%80%A2+pgvector;Engineering+Autonomous+Agents%2C+Trust+Intel+%26+Real-Time+Dashboards" alt="Typing SVG" />
+  <a href="https://shadowpulse.in.net">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=FB7185&center=true&vCenter=true&width=780&lines=Creator+of+ShadowPulse+%28shadowpulse.in.net%29+%E2%80%A2+API+Observability;Full+Stack+Developer+%7C+Next.js+%E2%80%A2+NestJS+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI;Building+Autonomous+AI+Agents%2C+Trust+Intel+%26+Live+Web+Systems" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- BADGES & QUICK NAVIGATION ROW -->
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=BijoyRoyxxx&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub Followers](https://img.shields.io/github/followers/BijoyRoyxxx?style=for-the-badge&color=orange&label=FOLLOWERS)
-![GitHub Stars](https://img.shields.io/github/stars/BijoyRoyxxx?style=for-the-badge&color=yellow&label=STARS)
+![Profile Views](https://komarev.com/ghpvc/?username=BijoyRoyxxx&color=9f1239&style=for-the-badge&label=PROFILE+VIEWS)
+![GitHub Followers](https://img.shields.io/github/followers/BijoyRoyxxx?style=for-the-badge&color=be123c&label=FOLLOWERS)
+![GitHub Stars](https://img.shields.io/github/stars/BijoyRoyxxx?style=for-the-badge&color=881337&label=STARS)
+[![ShadowPulse Live](https://img.shields.io/badge/SHADOWPULSE-LIVE_APP-881337?style=for-the-badge&labelColor=2A0512)](https://shadowpulse.in.net)
 
 <br/>
 
-[![Cockpit](https://img.shields.io/badge/⚡_Cockpit-0F172A?style=flat-square&logoColor=38BDF8)](#developer-cockpit)
-[![Telemetry](https://img.shields.io/badge/🧬_Live_Telemetry-0F172A?style=flat-square&logoColor=38BDF8)](#live-telemetry)
-[![Projects](https://img.shields.io/badge/🚀_Projects-0F172A?style=flat-square&logoColor=38BDF8)](#featured-projects)
-[![Skills](https://img.shields.io/badge/🛠️_Tech_Stack-0F172A?style=flat-square&logoColor=38BDF8)](#my-skills)
-[![Analytics](https://img.shields.io/badge/📊_Analytics-0F172A?style=flat-square&logoColor=38BDF8)](#github-analytics)
-[![Contact](https://img.shields.io/badge/📬_Connect-0F172A?style=flat-square&logoColor=38BDF8)](#contact-me)
+[![Flagship](https://img.shields.io/badge/ShadowPulse-2A0512?style=flat-square)](https://shadowpulse.in.net)
+[![Cockpit](https://img.shields.io/badge/Cockpit-2A0512?style=flat-square)](#developer-cockpit)
+[![Playables](https://img.shields.io/badge/Playables-4C0519?style=flat-square)](#interactive-playables)
+[![Arena](https://img.shields.io/badge/Crimson_Arena-4C0519?style=flat-square)](#crimson-matrix-arena)
+[![Telemetry](https://img.shields.io/badge/Telemetry_HUD-2A0512?style=flat-square)](#live-telemetry)
+[![Projects](https://img.shields.io/badge/Projects-2A0512?style=flat-square)](#featured-projects)
+[![Skills](https://img.shields.io/badge/Tech_Stack-2A0512?style=flat-square)](#my-skills)
+[![Analytics](https://img.shields.io/badge/Analytics-2A0512?style=flat-square)](#github-analytics)
+[![Contact](https://img.shields.io/badge/Connect-2A0512?style=flat-square)](#contact-me)
+
+</div>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- FLAGSHIP SPOTLIGHT: SHADOWPULSE -->
+<a id="flagship-shadowpulse"></a>
+## 🍷 Flagship Release: **SHADOWPULSE**
+
+<p align="center">
+  <a href="https://shadowpulse.in.net" target="_blank">
+    <img src="./src/shadowpulse-spotlight.svg" alt="ShadowPulse — API Change Observability Architecture" width="100%" />
+  </a>
+</p>
+
+<div align="center">
+
+[![Visit Live App](https://img.shields.io/badge/LAUNCH-SHADOWPULSE.IN.NET-881337?style=for-the-badge&labelColor=1F0812)](https://shadowpulse.in.net)
+[![ShadowPulse Repo](https://img.shields.io/badge/VIEW_REPOSITORY-SHADOWPULSE-4C0519?style=for-the-badge&logo=github&logoColor=FFF1F2&labelColor=14050B)](https://github.com/BijoyRoyxxx/SHADOWPULSE)
 
 </div>
 
@@ -38,10 +61,141 @@
   <img src="./src/developer-cockpit.svg" alt="Developer Terminal Profile and System Architecture Map" width="100%" />
 </p>
 
-- 🎓 **B.Tech CSE** student from **India**, focused on clean code, problem solving, and end-to-end engineering
-- 🔭 Building **multi-agent AI engineering tools**, **explainable trust intelligence**, and **real-time operational dashboards**
-- 🌱 Exploring **autonomous LLM agent loops**, **vector search (`pgvector`)**, and **containerized cloud deployments**
+- 🍷 **Creator of [ShadowPulse](https://shadowpulse.in.net)** — real-time API traffic mirroring, contract drift detection &amp; CI release gates
+- 🎓 **B.Tech CSE** student from **India**, focused on clean architecture, scalability, and end-to-end engineering
+- 🔭 Building **multi-agent AI engineering tools**, **trust intelligence engines**, and **high-throughput observability systems**
 - ⚡ Fun fact: **I think I am not Funny** 😄
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- INTERACTIVE PLAYABLE #1: IN-README ZERO-RELOAD MISSION -->
+<a id="interactive-playables"></a>
+## 🎮 Playable Zone — *Catch the API Drift!* (Play Right Here)
+
+> **Interactive Release-Gate Mission:** Production returned `200 OK`, but staging traffic has hidden regressions. Click your decision in each stage below — **no login or page reload required!**
+
+<details>
+<summary><b>🕹️ STAGE 1: Payload Contract Drift — <code>POST /api/v1/checkout</code> (Click to Play)</b></summary>
+<br/>
+
+```diff
+- Prod Response:    { "currency": "INR", "amount": 1999, "status": "ok" }
++ Staging Response: { "currency": "INR", "amount": 19.99, "status": "ok" }
+```
+
+**Choose your CI Gate action:**
+
+<details>
+<summary>🅰️ <b>Ship Release</b> (HTTP status is 200 OK)</summary>
+
+> ❌ **GATE BREACHED!** Downstream billing expected integer paise (`1999`), parsed `19.99` as `19`, and undercharged customers. **Try another choice!**
+
+</details>
+
+<details>
+<summary>🅱️ <b>Block Deployment</b> (Flag integer-cents → float breaking drift)</summary>
+
+> ✅ **CONTRACT DRIFT CAUGHT! (+100 XP)** — ShadowPulse flagged the schema type &amp; scale mismatch before a single real user hit checkout.
+>
+> <details>
+> <summary><b>🔓 UNLOCK STAGE 2: In-Flight PII Scrubbing Check</b></summary>
+> <br/>
+>
+> ```json
+> { "user_email": "bijoy@example.com", "card": "4111-1111-1111-1234", "auth": "Bearer eyJhbGci..." }
+> ```
+>
+> **How should the Proxy Gateway persist this replay?**
+>
+> <details>
+> <summary>🅰️ <b>Store raw JSON in PostgreSQL</b> for faster debugging</summary>
+>
+> > ❌ **COMPLIANCE VIOLATION!** Raw PAN &amp; Bearer tokens leaked into replay logs. **Try again!**
+>
+> </details>
+>
+> <details>
+> <summary>🅱️ <b>Run in-memory Luhn-16, Bearer &amp; email redaction + AES-GCM-256</b></summary>
+>
+> > ✅ **ZERO PII LEAKED! (+200 XP)** — Scrubbed in memory (`[REDACTED_CC]`, `[REDACTED_BEARER]`) and encrypted at rest under PostgreSQL RLS.
+> >
+> > <details>
+> > <summary><b>🔓 UNLOCK FINAL STAGE 3: Tail-Latency Regression</b></summary>
+> > <br/>
+> >
+> > ```text
+> > Prod p99 Latency:    42 ms   | Error Rate: 0.01%
+> > Staging p99 Latency: 890 ms  | Error Rate: 0.01%  (21.1x regression!)
+> > ```
+> >
+> > **Final CI Release Gate Verdict:**
+> >
+> > <details>
+> > <summary>🅰️ <b>Approve PR</b> (0 errors detected)</summary>
+> >
+> > > ❌ **LATENCY SLA BLOWN!** An unindexed N+1 query escaped to production. **Try the other verdict!**
+> >
+> > </details>
+> >
+> > <details>
+> > <summary>🅱️ <b>Trigger <code>shadowpulse-gate.js</code> Fail &amp; AI Root-Cause Diff</b></summary>
+> >
+> > > 🏆 **RELEASE GUARDIAN UNLOCKED! (3/3 CLEARED)**  
+> > > FastAPI AI Drift Engine pinpointed the regression, blocked the PR automatically, and protected production.  
+> > > 👉 **Experience the real platform live at [shadowpulse.in.net](https://shadowpulse.in.net)**!
+> >
+> > </details>
+> >
+> > </details>
+>
+> </details>
+>
+> </details>
+
+</details>
+
+<details>
+<summary>🅲️ <b>Ignore &amp; Merge</b> (Manual QA will catch it later)</summary>
+
+> ❌ **REGRESSION ESCAPED!** Silent contract drift slipped straight into production. **Try Option B!**
+
+</details>
+
+</details>
+
+<details>
+<summary><b>🔮 BONUS PLAYABLE: Dev Oracle &amp; Secret Crimson Terminal (Click to Unlock)</b></summary>
+<br/>
+
+- **Architecture Mantra:** *"Latency budgets and contract parity are features, not afterthoughts."*
+- **Favorite Stack Combo:** `Next.js 15` + `NestJS` + `FastAPI` + `PostgreSQL (pgvector + RLS)` + `Redis`
+- **Secret Challenge:** Beat **BijoyAI** in the **Crimson Matrix Arena** directly below — your GitHub `@username` gets etched live onto the board! 🍷
+
+</details>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- PLAYABLE #2: LIVE GITHUB ACTIONS CRIMSON MATRIX ARENA -->
+<a id="crimson-matrix-arena"></a>
+## 🕹️ Crimson Matrix Arena — *Challenge BijoyAI Live!*
+
+<p align="center">
+  <img src="./src/crimson-arena.svg" alt="Playable Crimson Matrix Arena Board" width="100%" />
+</p>
+
+<div align="center">
+
+**Click any cell to play `X` against BijoyAI (`O`) — GitHub Actions updates the SVG board automatically!**
+
+| | Col 1 | Col 2 | Col 3 |
+| :---: | :---: | :---: | :---: |
+| **Row 1** | [![Cell 1](https://img.shields.io/badge/PLAY-CELL_1-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A1&body=Playing+cell+%5B1%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 2](https://img.shields.io/badge/PLAY-CELL_2-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A2&body=Playing+cell+%5B2%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 3](https://img.shields.io/badge/PLAY-CELL_3-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A3&body=Playing+cell+%5B3%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
+| **Row 2** | [![Cell 4](https://img.shields.io/badge/PLAY-CELL_4-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A4&body=Playing+cell+%5B4%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 5](https://img.shields.io/badge/PLAY-CELL_5-881337?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A5&body=Playing+cell+%5B5%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 6](https://img.shields.io/badge/PLAY-CELL_6-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A6&body=Playing+cell+%5B6%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
+| **Row 3** | [![Cell 7](https://img.shields.io/badge/PLAY-CELL_7-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A7&body=Playing+cell+%5B7%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 8](https://img.shields.io/badge/PLAY-CELL_8-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A8&body=Playing+cell+%5B8%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) | [![Cell 9](https://img.shields.io/badge/PLAY-CELL_9-4C0519?style=for-the-badge&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3AMOVE%3A9&body=Playing+cell+%5B9%5D+in+Bijoy%27s+Crimson+Matrix+Arena!) |
+
+[![Reset Arena](https://img.shields.io/badge/ARENA-START_FRESH_MATCH-9F1239?style=flat-square&labelColor=1F0812)](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=ARENA%3ARESET&body=Resetting+the+Crimson+Matrix+Arena+for+a+fresh+match!)
+
+</div>
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
@@ -54,7 +208,7 @@
 </p>
 
 <p align="center">
-  <sub><i>Self-updating HUD generated directly from the GitHub API via <a href="./.github/workflows/telemetry.yml">GitHub Actions</a> — zero external stat-card downtime.</i></sub>
+  <sub><i>Self-updating Wine-Red HUD powered by <a href="./.github/workflows/telemetry.yml">GitHub Actions</a> — synced directly from the GitHub API.</i></sub>
 </p>
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
@@ -65,17 +219,19 @@
 
 | Project | Summary | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **🍷 ShadowPulse** *(Flagship)* | Production API traffic mirroring, real-time contract &amp; latency drift detection, PII scrubbing &amp; automated CI/CD release gates | `Next.js 15` `NestJS` `FastAPI` `PostgreSQL` `Redis` | [GitHub](https://github.com/BijoyRoyxxx/SHADOWPULSE) • [![Live](https://img.shields.io/badge/Live_Site-881337?style=flat-square)](https://shadowpulse.in.net) |
 | **AutoMend** | Autonomous multi-agent bug hunter &amp; auto-PR engine with Tree-sitter AST indexing, Docker sandboxes &amp; SSE streaming | `Python` `LangGraph` `FastAPI` `Next.js` `Docker` | [GitHub](https://github.com/BijoyRoyxxx/AutoMend) |
 | **CYBERNEXUS** | Passive, explainable website &amp; message trust intelligence combining heuristics, DNS/TLS checks, ML &amp; LLM explanations | `Python` `TypeScript` `React` `FastAPI` `Solidity` | [GitHub](https://github.com/BijoyRoyxxx/CYBERNEXUS) |
-| **RESQNET** | Multilingual (EN/BN/HI) disaster-report &amp; emergency coordination portal with Leaflet maps &amp; local Gemma/Ollama extraction | `TypeScript` `React` `Python` `FastAPI` `PostgreSQL` | [GitHub](https://github.com/BijoyRoyxxx/RESQNET) • [![Live](https://img.shields.io/badge/Live_App-0B7869?style=flat-square&logo=render&logoColor=white)](https://resqnet-7w72.onrender.com/) |
+| **RESQNET** | Multilingual (EN/BN/HI) disaster-report &amp; emergency coordination portal with Leaflet maps &amp; local Gemma/Ollama extraction | `TypeScript` `React` `Python` `FastAPI` `PostgreSQL` | [GitHub](https://github.com/BijoyRoyxxx/RESQNET) • [![Live](https://img.shields.io/badge/Live_App-9F1239?style=flat-square&logo=render&logoColor=white)](https://resqnet-7w72.onrender.com/) |
 | **TenderPulse AI** | Automated B2B tender, RFP &amp; grant matcher using `nomic-embed-text-v1.5`, Supabase `pgvector` &amp; LLM bid briefs | `Python` `PyTorch` `FastAPI` `Supabase` | [GitHub](https://github.com/BijoyRoyxxx/tenderpulseAI) |
-| **GEO-SHIELD** | Real-time mine subsidence monitoring, Isolation Forest anomaly detection &amp; TimesFM forecasting early-warning dashboard | `Python` `FastAPI` `JavaScript` `Scikit-learn` | [GitHub](https://github.com/BijoyRoyxxx/AI-enabled-Low-Cost-Real-Time-Mine-Subsidence-Monitoring-Prediction-and-Early-Warning-System-) • [![Live](https://img.shields.io/badge/Live_App-000000?style=flat-square&logo=vercel&logoColor=white)](https://ai-enabled-low-cost-real-time-mine.vercel.app/) |
-| **Email Dashboard** | Full-stack email campaign &amp; contact management dashboard with automated mail workflows | `JavaScript` `React` `Python` | [GitHub](https://github.com/BijoyRoyxxx/Professional-Email-Dashboard) • [![Live](https://img.shields.io/badge/Live_App-000000?style=flat-square&logo=vercel&logoColor=white)](https://professional-email-dashboard.vercel.app/) |
+| **GEO-SHIELD** | Real-time mine subsidence monitoring, Isolation Forest anomaly detection &amp; TimesFM forecasting early-warning dashboard | `Python` `FastAPI` `JavaScript` `Scikit-learn` | [GitHub](https://github.com/BijoyRoyxxx/AI-enabled-Low-Cost-Real-Time-Mine-Subsidence-Monitoring-Prediction-and-Early-Warning-System-) • [![Live](https://img.shields.io/badge/Live_App-881337?style=flat-square&logo=vercel&logoColor=white)](https://ai-enabled-low-cost-real-time-mine.vercel.app/) |
+| **Email Dashboard** | Full-stack email campaign &amp; contact management dashboard with automated mail workflows | `JavaScript` `React` `Python` | [GitHub](https://github.com/BijoyRoyxxx/Professional-Email-Dashboard) • [![Live](https://img.shields.io/badge/Live_App-881337?style=flat-square&logo=vercel&logoColor=white)](https://professional-email-dashboard.vercel.app/) |
 
 <details>
 <summary><b>🔍 Click to Inspect System Architectures &amp; Engineering Highlights</b></summary>
 <br/>
 
+- **ShadowPulse (`shadowpulse.in.net`)**: Mirrors live production traffic synchronously through a **NestJS Reverse Proxy Gateway** into **BullMQ + Redis** replay queues while keeping client response latency unaffected, runs in-memory Luhn-16/Bearer/email PII redaction, encrypts stored diffs with **AES-GCM-256** under **PostgreSQL 16 + pgvector + Row-Level Security (RLS)**, classifies semantic drift via a **FastAPI AI service**, streams telemetry over WebSockets to **Next.js 15 Studio**, and gates pull requests via `shadowpulse-gate.js`.
 - **AutoMend**: Runs a cyclic LangGraph state machine (`Planner → Reproducer → Coder → Verifier`) over Tree-sitter ASTs, verifies patches inside network-isolated Docker sandboxes (`512m` RAM cap, `30s` timeout), streams live progress via SSE to Next.js, and opens GitHub PRs automatically.
 - **CYBERNEXUS**: Decoupled Vite/React + FastAPI trust engine combining URL heuristics, DNS/HTTP/TLS &amp; certificate transparency checks, external reputation APIs, ML message classification, and blockchain audit components (`Solidity`).
 - **RESQNET**: Multi-portal emergency coordination system (User / Admin / Department desks) with Leaflet geolocation, OpenStreetMap nearby responder lookup, schema-validated Gemma/Ollama JSON extraction with deterministic fallback, and optional CPU Faster-Whisper transcription.
@@ -108,20 +264,22 @@
 ### Frameworks &amp; Libraries <img src="https://img.icons8.com/?size=100&id=DvUq7gVLNGVC&format=png&color=000000" alt="Framework" width="30" height="30" />
 <table>
   <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React"/><br/><sub><b>React</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js"/><br/><sub><b>Next.js</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="48" height="48" alt="Vite"/><br/><sub><b>Vite</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React"/><br/><sub><b>React</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="48" height="48" alt="NestJS"/><br/><sub><b>NestJS</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" height="48" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" height="48" alt="Express"/><br/><sub><b>Express</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" height="48" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
-    <td align="center" width="96"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="48" height="48" alt="Streamlit"/><br/><sub><b>Streamlit</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="48" height="48" alt="Vite"/><br/><sub><b>Vite</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="48" height="48" alt="Prisma"/><br/><sub><b>Prisma</b></sub></td>
   </tr>
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="48" height="48" alt="PyTorch"/><br/><sub><b>PyTorch</b></sub></td>
     <td align="center" width="96"><img src="https://icon.icepanel.io/Technology/svg/scikit-learn.svg" width="48" height="48" alt="Scikit-learn"/><br/><sub><b>Scikit-learn</b></sub></td>
     <td align="center" width="96"><img src="https://devicons.io/devicons/icons/numpy.svg" width="48" height="48" alt="NumPy"/><br/><sub><b>NumPy</b></sub></td>
     <td align="center" width="96"><img src="https://devicons.io/devicons/icons/pandas-icon.svg" width="48" height="48" alt="Pandas"/><br/><sub><b>Pandas</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="48" height="48" alt="Streamlit"/><br/><sub><b>Streamlit</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" height="48" alt="Supabase"/><br/><sub><b>Supabase</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48" alt="MongoDB"/><br/><sub><b>MongoDB</b></sub></td>
@@ -168,24 +326,24 @@
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
-<!-- GITHUB STATS -->
+<!-- GITHUB STATS (WINE-RED EDITION) -->
 <a id="github-analytics"></a>
 ## 📊 GitHub Analytics
 <div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BijoyRoyxxx&rank_icon=github&custom_title=Bijoy%20Roy%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=yeblu" alt="Bijoy Roy GitHub Stats"/>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BijoyRoyxxx&layout=compact&langs_count=6&theme=yeblu" alt="Bijoy Roy Top Languages"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BijoyRoyxxx&rank_icon=github&custom_title=Bijoy%20Roy%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&bg_color=0E0508&title_color=FB7185&icon_color=F43F5E&text_color=FCE7F3&border_color=881337" alt="Bijoy Roy GitHub Stats"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BijoyRoyxxx&layout=compact&langs_count=6&bg_color=0E0508&title_color=FB7185&text_color=FCE7F3&border_color=881337" alt="Bijoy Roy Top Languages"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=BijoyRoyxxx&theme=radical&hide_border=true&background=0D1117&ring=FF6E96&fire=FF6E96&currStreakLabel=FF6E96" alt="Bijoy Roy GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=BijoyRoyxxx&hide_border=false&background=0E0508&border=881337&stroke=4C0519&ring=F43F5E&fire=FB7185&currStreakNum=FFF1F2&sideNums=FFF1F2&currStreakLabel=FDA4AF&sideLabels=FDA4AF&dates=E11D48" alt="Bijoy Roy GitHub Streak"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph-dusky-tau.vercel.app/graph?username=BijoyRoyxxx&theme=react-dark&hide_border=true&bg_color=0D1117&color=FFD700&line=2563EB&point=FFD700" alt="Bijoy Roy Activity Graph"/>
+  <img src="https://github-readme-activity-graph-dusky-tau.vercel.app/graph?username=BijoyRoyxxx&bg_color=0E0508&color=FDA4AF&line=E11D48&point=FDE68A&area=true&area_color=881337&border_color=881337" alt="Bijoy Roy Activity Graph"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BijoyRoyxxx/BijoyRoyxxx/output/github-contribution-grid-snake-dark.svg">
@@ -193,6 +351,12 @@
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/BijoyRoyxxx/BijoyRoyxxx/output/github-contribution-grid-snake.svg">
 </picture>
 </div>
+
+<br/>
+
+<p align="center">
+  <img src="./src/crimson-equalizer.svg" alt="Crimson Pulse Equalizer" width="100%" />
+</p>
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
@@ -233,7 +397,7 @@
     </td>
     <td align="center" width="96">
       <a href="https://www.codechef.com/users/broy12345joy" target="_blank">
-        <img src="https://cdn.simpleicons.org/codechef/D97706" width="48" height="48" alt="CodeChef" />
+        <img src="https://cdn.simpleicons.org/codechef/FDE68A" width="48" height="48" alt="CodeChef" />
         <br /><b>CodeChef</b>
       </a>
     </td>
@@ -242,7 +406,7 @@
 
 <br/>
 
-<!-- ANIMATED CYBER WAVE FOOTER -->
+<!-- ANIMATED WINE-RED WAVE FOOTER -->
 <p align="center">
-  <img src="./src/footer-wave.svg" alt="Bijoy Roy Animated Wave Footer" width="100%" />
+  <img src="./src/footer-wave.svg" alt="Bijoy Roy Wine-Red Animated Wave Footer" width="100%" />
 </p>

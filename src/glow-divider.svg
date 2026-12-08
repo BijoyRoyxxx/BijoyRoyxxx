@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="100%" fill="none">
   <defs>
     <linearGradient id="rail" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#1E293B" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.85"/>
-      <stop offset="80%" stop-color="#1E293B" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0E0408" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#4C0519" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#BE123C" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#4C0519" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0E0408" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
-      <stop offset="80%" stop-color="#FACC15" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FB7185" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#FDE68A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
     </linearGradient>
     <filter id="glow" x="-20%" y="-200%" width="140%" height="500%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
@@ -23,9 +23,9 @@
   </defs>
   <rect x="40" y="8" width="1120" height="2" rx="1" fill="url(#rail)"/>
   <rect x="-180" y="7.5" width="180" height="3" rx="1.5" fill="url(#pulse)" filter="url(#glow)">
-    <animate attributeName="x" values="-180;1220" dur="3.8s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="-180;1220" dur="3.6s" repeatCount="indefinite"/>
   </rect>
-  <circle cx="600" cy="9" r="3.2" fill="#FACC15" filter="url(#glow)">
-    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
+  <circle cx="600" cy="9" r="3.2" fill="#FDE68A" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.1s" repeatCount="indefinite"/>
   </circle>
 </svg>

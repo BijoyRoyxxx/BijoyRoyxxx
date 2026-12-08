@@ -1,43 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 380" width="100%" fill="none">
   <defs>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="35%" stop-color="#38BDF8"/>
-      <stop offset="65%" stop-color="#1E293B"/>
-      <stop offset="100%" stop-color="#FACC15"/>
+      <stop offset="0%" stop-color="#881337"/>
+      <stop offset="35%" stop-color="#E11D48"/>
+      <stop offset="65%" stop-color="#4C0519"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
     </linearGradient>
 
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="50%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#09152B"/>
+      <stop offset="0%" stop-color="#090205"/>
+      <stop offset="50%" stop-color="#110409"/>
+      <stop offset="100%" stop-color="#1E0610"/>
     </linearGradient>
 
-    <radialGradient id="centerGlow" cx="50%" cy="48%" r="46%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
-      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    <radialGradient id="centerGlow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#BE123C" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#881337" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D0307" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="goldGlow" cx="85%" cy="75%" r="32%">
-      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    <radialGradient id="goldGlow" cx="84%" cy="76%" r="34%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D0307" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="70%" stop-color="#E2E8F0"/>
-      <stop offset="100%" stop-color="#93C5FD"/>
+      <stop offset="0%" stop-color="#FFF1F2"/>
+      <stop offset="68%" stop-color="#FECDD3"/>
+      <stop offset="100%" stop-color="#FB7185"/>
     </linearGradient>
 
     <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
     </linearGradient>
 
     <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.15" fill="#94A3B8" fill-opacity="0.16"/>
+      <circle cx="2" cy="2" r="1.15" fill="#FB7185" fill-opacity="0.15"/>
     </pattern>
 
     <clipPath id="cardClip">
@@ -45,7 +45,7 @@
     </clipPath>
 
     <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.65"/>
     </filter>
     <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
@@ -56,113 +56,112 @@
     </filter>
   </defs>
 
-  <!-- Outer Glowing Frame -->
+  <!-- Outer Wine-Red & Champagne-Gold Border -->
   <rect x="0" y="0" width="1400" height="380" rx="22" fill="url(#borderGrad)"/>
 
   <g clip-path="url(#cardClip)">
-    <!-- Background -->
     <rect x="3" y="3" width="1394" height="374" rx="20" fill="url(#bgGrad)"/>
     <rect x="3" y="3" width="1394" height="374" fill="url(#dotGrid)"/>
     <rect x="3" y="3" width="1394" height="374" fill="url(#centerGlow)">
-      <animate attributeName="opacity" values="0.82;1;0.82" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="5s" repeatCount="indefinite"/>
     </rect>
     <rect x="3" y="3" width="1394" height="374" fill="url(#goldGlow)"/>
 
-    <!-- Subtle animated scanning beam along top edge -->
-    <rect x="-300" y="3" width="320" height="3" fill="url(#sweepGrad)">
-      <animate attributeName="x" values="-320;1420" dur="5.5s" repeatCount="indefinite"/>
+    <!-- Animated Laser Scan -->
+    <rect x="-320" y="3" width="320" height="3" fill="url(#sweepGrad)">
+      <animate attributeName="x" values="-320;1420" dur="5.2s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Left Circuit Traces with Animated Data Pulses -->
-    <path id="traceL1" d="M 3 86 H 178 L 218 126 H 352" stroke="#2563EB" stroke-width="1.5" stroke-opacity="0.4"/>
-    <circle cx="352" cy="126" r="4" fill="#38BDF8" fill-opacity="0.8"/>
-    <circle r="3.5" fill="#38BDF8" filter="url(#neonGlow)">
-      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 3 86 H 178 L 218 126 H 352"/>
+    <!-- Left Wine-Red Circuit Traces -->
+    <path d="M 3 86 H 178 L 218 126 H 352" stroke="#9F1239" stroke-width="1.5" stroke-opacity="0.55"/>
+    <circle cx="352" cy="126" r="4" fill="#FB7185" fill-opacity="0.85"/>
+    <circle r="3.5" fill="#FB7185" filter="url(#neonGlow)">
+      <animateMotion dur="3.5s" repeatCount="indefinite" path="M 3 86 H 178 L 218 126 H 352"/>
     </circle>
 
-    <path id="traceL2" d="M 3 298 H 150 L 194 254 H 330" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.32"/>
-    <circle cx="330" cy="254" r="4" fill="#2563EB" fill-opacity="0.8"/>
-    <circle r="3" fill="#60A5FA" filter="url(#neonGlow)">
-      <animateMotion dur="4.4s" begin="1.2s" repeatCount="indefinite" path="M 3 298 H 150 L 194 254 H 330"/>
+    <path d="M 3 298 H 150 L 194 254 H 330" stroke="#E11D48" stroke-width="1.5" stroke-opacity="0.4"/>
+    <circle cx="330" cy="254" r="4" fill="#E11D48" fill-opacity="0.85"/>
+    <circle r="3" fill="#FDA4AF" filter="url(#neonGlow)">
+      <animateMotion dur="4.2s" begin="1.1s" repeatCount="indefinite" path="M 3 298 H 150 L 194 254 H 330"/>
     </circle>
 
-    <!-- Right Circuit Traces with Animated Data Pulses -->
-    <path id="traceR1" d="M 1397 92 H 1210 L 1168 134 H 1045" stroke="#FACC15" stroke-width="1.5" stroke-opacity="0.35"/>
-    <circle cx="1045" cy="134" r="4" fill="#FACC15" fill-opacity="0.8"/>
-    <circle r="3.5" fill="#FACC15" filter="url(#neonGlow)">
-      <animateMotion dur="4s" begin="0.5s" repeatCount="indefinite" path="M 1397 92 H 1210 L 1168 134 H 1045"/>
+    <!-- Right Circuit Traces -->
+    <path d="M 1397 92 H 1210 L 1168 134 H 1045" stroke="#FDE68A" stroke-width="1.5" stroke-opacity="0.4"/>
+    <circle cx="1045" cy="134" r="4" fill="#FDE68A" fill-opacity="0.85"/>
+    <circle r="3.5" fill="#FDE68A" filter="url(#neonGlow)">
+      <animateMotion dur="3.8s" begin="0.5s" repeatCount="indefinite" path="M 1397 92 H 1210 L 1168 134 H 1045"/>
     </circle>
 
-    <path id="traceR2" d="M 1397 290 H 1225 L 1182 248 H 1062" stroke="#2563EB" stroke-width="1.5" stroke-opacity="0.4"/>
-    <circle cx="1062" cy="248" r="4" fill="#38BDF8" fill-opacity="0.8"/>
-    <circle r="3" fill="#38BDF8" filter="url(#neonGlow)">
-      <animateMotion dur="3.8s" begin="2s" repeatCount="indefinite" path="M 1397 290 H 1225 L 1182 248 H 1062"/>
+    <path d="M 1397 290 H 1225 L 1182 248 H 1062" stroke="#9F1239" stroke-width="1.5" stroke-opacity="0.55"/>
+    <circle cx="1062" cy="248" r="4" fill="#FB7185" fill-opacity="0.85"/>
+    <circle r="3" fill="#FB7185" filter="url(#neonGlow)">
+      <animateMotion dur="3.6s" begin="1.9s" repeatCount="indefinite" path="M 1397 290 H 1225 L 1182 248 H 1062"/>
     </circle>
 
     <!-- Left Floating Terminal Card -->
     <g transform="translate(88, 126)" filter="url(#softShadow)">
       <animateTransform attributeName="transform" type="translate" values="88,126; 88,120; 88,126" dur="6s" repeatCount="indefinite" additive="replace"/>
       <g transform="rotate(-7 68 64)">
-        <rect x="0" y="0" width="136" height="128" rx="18" fill="#131B2B" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1.5"/>
-        <circle cx="22" cy="20" r="5" fill="#FF5F56"/>
-        <circle cx="39" cy="20" r="5" fill="#FFBD2E"/>
-        <circle cx="56" cy="20" r="5" fill="#27C93F"/>
-        <text x="20" y="79" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="44" font-weight="800" fill="#F8FAFC">&gt;</text>
-        <text x="50" y="79" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="44" font-weight="800" fill="#38BDF8">
+        <rect x="0" y="0" width="136" height="128" rx="18" fill="#18070E" stroke="#9F1239" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="22" cy="20" r="5" fill="#F43F5E"/>
+        <circle cx="39" cy="20" r="5" fill="#FDE68A"/>
+        <circle cx="56" cy="20" r="5" fill="#4ADE80"/>
+        <text x="20" y="79" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="44" font-weight="800" fill="#FFF1F2">&gt;</text>
+        <text x="50" y="79" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="44" font-weight="800" fill="#FB7185">
           _
           <animate attributeName="opacity" values="1;0.15;1" dur="1.1s" repeatCount="indefinite"/>
         </text>
-        <text x="20" y="109" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11" fill="#64748B">fullstack.dev</text>
+        <text x="20" y="109" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11" fill="#A87C87">fullstack.dev</text>
       </g>
     </g>
 
-    <!-- Right Floating Code Card -->
+    <!-- Right Floating ShadowPulse Card -->
     <g transform="translate(1176, 126)" filter="url(#softShadow)">
       <animateTransform attributeName="transform" type="translate" values="1176,126; 1176,132; 1176,126" dur="6s" repeatCount="indefinite" additive="replace"/>
       <g transform="rotate(7 68 64)">
-        <rect x="0" y="0" width="136" height="128" rx="18" fill="#131B2B" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1.5"/>
-        <circle cx="22" cy="20" r="5" fill="#FF5F56"/>
-        <circle cx="39" cy="20" r="5" fill="#FFBD2E"/>
-        <circle cx="56" cy="20" r="5" fill="#27C93F"/>
-        <text x="68" y="78" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="36" font-weight="800" fill="#FACC15">&lt;/&gt;</text>
-        <text x="20" y="109" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11" fill="#64748B">ai-systems.py</text>
+        <rect x="0" y="0" width="136" height="128" rx="18" fill="#18070E" stroke="#9F1239" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="22" cy="20" r="5" fill="#F43F5E"/>
+        <circle cx="39" cy="20" r="5" fill="#FDE68A"/>
+        <circle cx="56" cy="20" r="5" fill="#4ADE80"/>
+        <text x="68" y="78" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="36" font-weight="800" fill="#FDE68A">&lt;/&gt;</text>
+        <text x="68" y="109" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#FDA4AF">shadowpulse</text>
       </g>
     </g>
 
     <!-- Center Welcome Pill -->
     <g transform="translate(700, 74)">
-      <rect x="-175" y="-17" width="350" height="34" rx="17" fill="#2563EB" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2"/>
-      <circle cx="-150" cy="0" r="4.5" fill="#22C55E" filter="url(#neonGlow)">
-        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      <rect x="-188" y="-17" width="376" height="34" rx="17" fill="#881337" fill-opacity="0.32" stroke="#FB7185" stroke-opacity="0.48" stroke-width="1.2"/>
+      <circle cx="-162" cy="0" r="4.5" fill="#FB7185" filter="url(#neonGlow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.7s" repeatCount="indefinite"/>
       </circle>
-      <text x="8" y="5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2" fill="#7DD3FC">WELCOME TO MY GITHUB PROFILE</text>
+      <text x="8" y="5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.1" fill="#FECDD3">WELCOME TO MY GITHUB PROFILE</text>
     </g>
 
     <!-- Main Name -->
     <text x="700" y="182" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="4" fill="url(#titleGrad)">BIJOY ROY</text>
 
     <!-- Subtitle -->
-    <text x="700" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="500" fill="#CBD5E1">
-      Full Stack Developer <tspan fill="#FACC15" font-weight="700">•</tspan> AI &amp; Systems Builder
+    <text x="700" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="500" fill="#FCE7F3">
+      Full Stack Developer <tspan fill="#FDE68A" font-weight="700">•</tspan> AI &amp; Systems Builder
     </text>
 
-    <!-- Stack Pills -->
+    <!-- Symmetric Wine-Red Stack Pills -->
     <g transform="translate(700, 286)">
-      <g transform="translate(-237, 0)">
-        <rect x="-114" y="-16" width="228" height="32" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#94A3B8" stroke-opacity="0.24"/>
-        <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#94A3B8">TypeScript / React / Next.js</text>
+      <g transform="translate(-262, 0)">
+        <rect x="-94" y="-16" width="188" height="32" rx="8" fill="#1F0812" fill-opacity="0.92" stroke="#BE123C" stroke-opacity="0.6"/>
+        <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#FDE68A">ShadowPulse Creator</text>
       </g>
-      <g transform="translate(-19, 0)">
-        <rect x="-88" y="-16" width="176" height="32" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#94A3B8" stroke-opacity="0.24"/>
-        <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#94A3B8">Python / FastAPI</text>
+      <g transform="translate(-44, 0)">
+        <rect x="-108" y="-16" width="216" height="32" rx="8" fill="#1F0812" fill-opacity="0.92" stroke="#881337" stroke-opacity="0.55"/>
+        <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#FECDD3">Next.js / NestJS / TS</text>
       </g>
-      <g transform="translate(167, 0)">
-        <rect x="-82" y="-16" width="164" height="32" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#94A3B8" stroke-opacity="0.24"/>
-        <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#94A3B8">AI Agents &amp; ML</text>
+      <g transform="translate(166, 0)">
+        <rect x="-86" y="-16" width="172" height="32" rx="8" fill="#1F0812" fill-opacity="0.92" stroke="#881337" stroke-opacity="0.55"/>
+        <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#FECDD3">Python / FastAPI</text>
       </g>
-      <g transform="translate(308, 0)">
-        <rect x="-43" y="-16" width="86" height="32" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#94A3B8" stroke-opacity="0.24"/>
-        <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#FACC15">India</text>
+      <g transform="translate(310, 0)">
+        <rect x="-42" y="-16" width="84" height="32" rx="8" fill="#1F0812" fill-opacity="0.92" stroke="#881337" stroke-opacity="0.55"/>
+        <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#FB7185">India</text>
       </g>
     </g>
   </g>

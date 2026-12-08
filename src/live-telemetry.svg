@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" width="100%" fill="none">
   <defs>
     <linearGradient id="hudBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080C15"/>
-      <stop offset="55%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#0A1628"/>
+      <stop offset="0%" stop-color="#0A0205"/>
+      <stop offset="55%" stop-color="#120409"/>
+      <stop offset="100%" stop-color="#1D0610"/>
     </linearGradient>
     <linearGradient id="hudBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#FACC15" stop-opacity="0.5"/>
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#881337" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.55"/>
     </linearGradient>
     <clipPath id="barClip">
       <rect x="42" y="220" width="472" height="12" rx="6"/>
     </clipPath>
     <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <filter id="pulseGlow" x="-40%" y="-40%" width="180%" height="180%">
@@ -30,67 +30,67 @@
   <rect x="1" y="1" width="1098" height="388" rx="18" fill="url(#hudBg)" stroke="url(#hudBorder)" stroke-width="1.5"/>
 
   <!-- Header Strip -->
-  <path d="M 1 19 A 18 18 0 0 1 19 1 H 1081 A 18 18 0 0 1 1099 19 V 50 H 1 Z" fill="#111827" fill-opacity="0.85"/>
-  <line x1="1" y1="50" x2="1099" y2="50" stroke="#1E293B" stroke-width="1"/>
-  <circle cx="26" cy="26" r="5" fill="#22C55E" filter="url(#pulseGlow)">
+  <path d="M 1 19 A 18 18 0 0 1 19 1 H 1081 A 18 18 0 0 1 1099 19 V 50 H 1 Z" fill="#1B060E" fill-opacity="0.9"/>
+  <line x1="1" y1="50" x2="1099" y2="50" stroke="#4C0519" stroke-width="1"/>
+  <circle cx="26" cy="26" r="5" fill="#FB7185" filter="url(#pulseGlow)">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.7s" repeatCount="indefinite"/>
   </circle>
-  <text x="42" y="30" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">BIJOYROYXXX // LIVE GITHUB TELEMETRY HUD</text>
-  <text x="1076" y="30" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#64748B">AUTO-SYNCED: <tspan fill="#7DD3FC">2026-12-08 13:57 UTC</tspan></text>
+  <text x="42" y="30" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#FFF1F2">BIJOYROYXXX // LIVE GITHUB TELEMETRY HUD</text>
+  <text x="1076" y="30" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#A87C87">AUTO-SYNCED: <tspan fill="#FDE68A">2026-12-08 14:11 UTC</tspan></text>
 
   <!-- 4 KPI Cards -->
   <g transform="translate(22, 68)">
-    <rect width="248" height="74" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-    <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1" fill="#94A3B8">PUBLIC REPOSITORIES</text>
-    <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#38BDF8">12</text>
+    <rect width="248" height="74" rx="12" fill="#16050C" stroke="#4C0519" stroke-width="1.2"/>
+    <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1" fill="#FDA4AF">PUBLIC REPOSITORIES</text>
+    <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FB7185">12</text>
     <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#4ADE80">ACTIVE</text>
   </g>
   <g transform="translate(290, 68)">
-    <rect width="248" height="74" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-    <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1" fill="#94A3B8">STARS EARNED</text>
-    <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FACC15">5</text>
-    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FDE047">★ REPOS</text>
+    <rect width="248" height="74" rx="12" fill="#16050C" stroke="#4C0519" stroke-width="1.2"/>
+    <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1" fill="#FDA4AF">STARS EARNED</text>
+    <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FDE68A">5</text>
+    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FDE68A">★ REPOS</text>
   </g>
   <g transform="translate(558, 68)">
-    <rect width="248" height="74" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-    <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1" fill="#94A3B8">LANGUAGES DETECTED</text>
-    <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#C084FC">13</text>
-    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#D8B4FE">POLYGLOT</text>
+    <rect width="248" height="74" rx="12" fill="#16050C" stroke="#4C0519" stroke-width="1.2"/>
+    <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1" fill="#FDA4AF">LANGUAGES DETECTED</text>
+    <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#F43F5E">13</text>
+    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FECDD3">POLYGLOT</text>
   </g>
   <g transform="translate(826, 68)">
-    <rect width="252" height="74" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-    <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1" fill="#94A3B8">LIVE WEB DEPLOYMENTS</text>
+    <rect width="252" height="74" rx="12" fill="#16050C" stroke="#881337" stroke-width="1.2"/>
+    <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1" fill="#FDA4AF">REPO HOMEPAGES</text>
     <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#4ADE80">2</text>
-    <text x="234" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#7DD3FC">VERCEL / RENDER</text>
+    <text x="234" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDE68A">+ shadowpulse.in.net</text>
   </g>
 
   <!-- Left Panel: Code DNA -->
-  <rect x="22" y="158" width="516" height="178" rx="12" fill="#0B111D" stroke="#1E293B" stroke-width="1.2"/>
-  <text x="42" y="185" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#E2E8F0">CODE DNA // ALL REPOSITORIES</text>
-  <text x="514" y="185" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#64748B">3,112 KB INDEXED</text>
+  <rect x="22" y="158" width="516" height="178" rx="12" fill="#13050A" stroke="#4C0519" stroke-width="1.2"/>
+  <text x="42" y="185" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#FFF1F2">CODE DNA // PUBLIC REPOSITORIES</text>
+  <text x="514" y="185" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A87C87">3,112 KB INDEXED</text>
 
   <g clip-path="url(#barClip)">
-    <rect x="42.00" y="220" width="195.67" height="12" fill="#38BDF8"/><rect x="237.67" y="220" width="148.05" height="12" fill="#F97316"/><rect x="385.72" y="220" width="75.25" height="12" fill="#3B82F6"/><rect x="460.98" y="220" width="23.50" height="12" fill="#FACC15"/><rect x="484.47" y="220" width="15.45" height="12" fill="#A855F7"/><rect x="499.93" y="220" width="6.00" height="12" fill="#FB7185"/><rect x="505.92" y="220" width="8.08" height="12" fill="#475569"/>
+    <rect x="42.00" y="220" width="195.67" height="12" fill="#FB7185"/><rect x="237.67" y="220" width="148.05" height="12" fill="#F59E0B"/><rect x="385.72" y="220" width="75.25" height="12" fill="#E11D48"/><rect x="460.98" y="220" width="23.50" height="12" fill="#FDE68A"/><rect x="484.47" y="220" width="15.45" height="12" fill="#C084FC"/><rect x="499.93" y="220" width="6.00" height="12" fill="#FDA4AF"/><rect x="505.92" y="220" width="8.08" height="12" fill="#6D3B4B"/>
     <rect x="-120" y="220" width="120" height="12" fill="url(#shimmer)">
       <animate attributeName="x" values="-120;560" dur="3.4s" repeatCount="indefinite"/>
     </rect>
   </g>
-  <circle cx="47" cy="254" r="4.5" fill="#38BDF8"/><text x="58" y="258" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#E2E8F0">Python</text><text x="262" y="258" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#94A3B8">41.5%</text><circle cx="289" cy="254" r="4.5" fill="#F97316"/><text x="300" y="258" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#E2E8F0">Jupyter Notebook</text><text x="504" y="258" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#94A3B8">31.4%</text><circle cx="47" cy="278" r="4.5" fill="#3B82F6"/><text x="58" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#E2E8F0">TypeScript</text><text x="262" y="282" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#94A3B8">15.9%</text><circle cx="289" cy="278" r="4.5" fill="#FACC15"/><text x="300" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#E2E8F0">JavaScript</text><text x="504" y="282" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#94A3B8">5.0%</text><circle cx="47" cy="302" r="4.5" fill="#A855F7"/><text x="58" y="306" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#E2E8F0">CSS</text><text x="262" y="306" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#94A3B8">3.3%</text><circle cx="289" cy="302" r="4.5" fill="#FB7185"/><text x="300" y="306" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#E2E8F0">HTML</text><text x="504" y="306" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#94A3B8">1.3%</text><circle cx="47" cy="326" r="4.5" fill="#475569"/><text x="58" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#E2E8F0">Other</text><text x="262" y="330" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#94A3B8">1.7%</text>
+  <circle cx="47" cy="254" r="4.5" fill="#FB7185"/><text x="58" y="258" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#FECDD3">Python</text><text x="262" y="258" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#FDA4AF">41.5%</text><circle cx="289" cy="254" r="4.5" fill="#F59E0B"/><text x="300" y="258" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#FECDD3">Jupyter Notebook</text><text x="504" y="258" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#FDA4AF">31.4%</text><circle cx="47" cy="278" r="4.5" fill="#E11D48"/><text x="58" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#FECDD3">TypeScript</text><text x="262" y="282" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#FDA4AF">15.9%</text><circle cx="289" cy="278" r="4.5" fill="#FDE68A"/><text x="300" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#FECDD3">JavaScript</text><text x="504" y="282" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#FDA4AF">5.0%</text><circle cx="47" cy="302" r="4.5" fill="#C084FC"/><text x="58" y="306" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#FECDD3">CSS</text><text x="262" y="306" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#FDA4AF">3.3%</text><circle cx="289" cy="302" r="4.5" fill="#FDA4AF"/><text x="300" y="306" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#FECDD3">HTML</text><text x="504" y="306" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#FDA4AF">1.3%</text><circle cx="47" cy="326" r="4.5" fill="#6D3B4B"/><text x="58" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#FECDD3">Other</text><text x="262" y="330" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#FDA4AF">1.7%</text>
 
   <!-- Right Panel: Recently Shipped -->
-  <rect x="550" y="158" width="528" height="178" rx="12" fill="#0B111D" stroke="#1E293B" stroke-width="1.2"/>
-  <text x="568" y="181" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#E2E8F0">RECENTLY SHIPPED SYSTEMS</text>
-  <text x="1058" y="181" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#64748B">LAST PUSHED</text>
-  <rect x="564" y="184" width="494" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><circle cx="580" cy="198" r="4" fill="#38BDF8"/><text x="592" y="202" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">tenderpulseAI</text><text x="872" y="202" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">Python</text><text x="955" y="202" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FACC15">★ 0</text><text x="1044" y="202" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#64748B">2026-12-04</text><rect x="564" y="218" width="494" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><circle cx="580" cy="232" r="4" fill="#38BDF8"/><text x="592" y="236" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">AutoMend</text><text x="872" y="236" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">Python</text><text x="955" y="236" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FACC15">★ 0</text><text x="1044" y="236" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#64748B">2026-11-29</text><rect x="564" y="252" width="494" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><circle cx="580" cy="266" r="4" fill="#FACC15"/><text x="592" y="270" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">Professional-Email-Dash…</text><text x="872" y="270" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">JavaScript</text><text x="955" y="270" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FACC15">★ 0</text><text x="1044" y="270" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#64748B">2026-11-16</text><rect x="564" y="286" width="494" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><circle cx="580" cy="300" r="4" fill="#38BDF8"/><text x="592" y="304" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">CYBERNEXUS</text><text x="872" y="304" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">Python</text><text x="955" y="304" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FACC15">★ 0</text><text x="1044" y="304" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#64748B">2026-11-14</text>
+  <rect x="550" y="158" width="528" height="178" rx="12" fill="#13050A" stroke="#4C0519" stroke-width="1.2"/>
+  <text x="568" y="181" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#FFF1F2">RECENTLY PUSHED PUBLIC REPOS</text>
+  <text x="1058" y="181" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A87C87">LAST PUSHED</text>
+  <rect x="564" y="184" width="494" height="28" rx="7" fill="#18060D" stroke="#4C0519" stroke-width="1"/><circle cx="580" cy="198" r="4" fill="#FB7185"/><text x="592" y="202" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FFF1F2">tenderpulseAI</text><text x="872" y="202" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#FDA4AF">Python</text><text x="955" y="202" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FDE68A">★ 0</text><text x="1044" y="202" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A87C87">2026-12-04</text><rect x="564" y="218" width="494" height="28" rx="7" fill="#18060D" stroke="#4C0519" stroke-width="1"/><circle cx="580" cy="232" r="4" fill="#FB7185"/><text x="592" y="236" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FFF1F2">AutoMend</text><text x="872" y="236" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#FDA4AF">Python</text><text x="955" y="236" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FDE68A">★ 0</text><text x="1044" y="236" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A87C87">2026-11-29</text><rect x="564" y="252" width="494" height="28" rx="7" fill="#18060D" stroke="#4C0519" stroke-width="1"/><circle cx="580" cy="266" r="4" fill="#FDE68A"/><text x="592" y="270" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FFF1F2">Professional-Email-Dash…</text><text x="872" y="270" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#FDA4AF">JavaScript</text><text x="955" y="270" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FDE68A">★ 0</text><text x="1044" y="270" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A87C87">2026-11-16</text><rect x="564" y="286" width="494" height="28" rx="7" fill="#18060D" stroke="#4C0519" stroke-width="1"/><circle cx="580" cy="300" r="4" fill="#FB7185"/><text x="592" y="304" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FFF1F2">CYBERNEXUS</text><text x="872" y="304" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#FDA4AF">Python</text><text x="955" y="304" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FDE68A">★ 0</text><text x="1044" y="304" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A87C87">2026-11-14</text>
 
   <!-- Bottom Pulse & Engineering Milestones -->
   <g transform="translate(22, 348)">
-    <rect width="1056" height="28" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-    <path d="M 14 14 H 54 L 62 6 L 70 22 L 78 9 L 86 19 L 94 14 H 140" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 14 14 H 54 L 62 6 L 70 22 L 78 9 L 86 19 L 94 14 H 140" stroke="#FACC15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="28 140" filter="url(#pulseGlow)">
+    <rect width="1056" height="28" rx="8" fill="#16050C" stroke="#4C0519" stroke-width="1"/>
+    <path d="M 14 14 H 54 L 62 6 L 70 22 L 78 9 L 86 19 L 94 14 H 140" stroke="#9F1239" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 14 14 H 54 L 62 6 L 70 22 L 78 9 L 86 19 L 94 14 H 140" stroke="#FDE68A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="28 140" filter="url(#pulseGlow)">
       <animate attributeName="stroke-dashoffset" values="168;0" dur="2.2s" repeatCount="indefinite"/>
     </path>
-    <text x="156" y="18" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#94A3B8">MILESTONES:</text>
-    <text x="248" y="18" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#7DD3FC">Multi-Agent AI  •  Full-Stack TS/React  •  FastAPI + WebSockets  •  RAG / pgvector  •  C/C++ Systems</text>
+    <text x="156" y="18" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDA4AF">FLAGSHIP:</text>
+    <text x="234" y="18" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FECDD3">ShadowPulse (shadowpulse.in.net)  •  Multi-Agent AI  •  Full-Stack TS/React  •  FastAPI + pgvector</text>
   </g>
 </svg>

@@ -1,0 +1,22 @@
+{
+  "board": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "match_id": 1,
+  "challenger_wins": 0,
+  "ai_wins": 0,
+  "draws": 0,
+  "total_moves": 0,
+  "status": "active",
+  "winning_line": [],
+  "last_event": "Match #1 open \u2014 Click any cell [1\u20139] below to challenge BijoyAI!",
+  "history": []
+}
