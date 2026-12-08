@@ -1,8 +1,8 @@
 {
   "board": [
+    "X",
     "",
-    "",
-    "",
+    "O",
     "",
     "",
     "",
@@ -14,9 +14,15 @@
   "challenger_wins": 0,
   "ai_wins": 0,
   "draws": 0,
-  "total_moves": 0,
+  "total_moves": 2,
   "status": "active",
   "winning_line": [],
-  "last_event": "Match #1 open \u2014 Click any cell [1\u20139] below to challenge BijoyAI!",
-  "history": []
+  "last_event": "@BijoyRoyxxx played [1] \u2022 BijoyAI played [3] \u2014 Your move!",
+  "history": [
+    {
+      "player": "@BijoyRoyxxx",
+      "action": "X[1] \u2192 AI O[3]",
+      "time": "2026-12-08 14:36 UTC"
+    }
+  ]
 }
