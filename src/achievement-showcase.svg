@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 182" width="100%" fill="none">
+  <defs>
+    <linearGradient id="achBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0A0D"/>
+      <stop offset="55%" stop-color="#110F14"/>
+      <stop offset="100%" stop-color="#171115"/>
+    </linearGradient>
+    <linearGradient id="achBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B232D"/>
+      <stop offset="50%" stop-color="#9F1239"/>
+      <stop offset="100%" stop-color="#3F232D"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1098" height="180" rx="16" fill="url(#achBg)" stroke="url(#achBorder)" stroke-width="1.4"/>
+  <path d="M 1 17 A 16 16 0 0 1 17 1 H 1083 A 16 16 0 0 1 1099 17 V 46 H 1 Z" fill="#161318"/>
+  <line x1="1" y1="46" x2="1099" y2="46" stroke="#3B232D" stroke-width="1"/>
+  <text x="26" y="28" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.1" fill="#FAFAFA">
+    INTERACTIVE ECOSYSTEM // DEPLOYED EXPERIENCES &amp; ENGINEERING ARTIFACTS
+  </text>
+
+  <!-- Milestone 1 -->
+  <g transform="translate(24, 62)">
+    <rect width="250" height="102" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="240" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="32" cy="36" r="14" fill="#2A111A" stroke="#FB7185" stroke-width="1.4"/>
+    <path d="M 27 36 L 31 40 L 38 32" stroke="#FB7185" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="58" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">ShadowPulse Live</text>
+    <text x="58" y="51" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">shadowpulse.in.net</text>
+    <text x="18" y="84" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#D4D4D8">API Mirror • CI Drift Gate</text>
+  </g>
+
+  <!-- Milestone 2 -->
+  <g transform="translate(291, 62)">
+    <rect width="250" height="102" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="240" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="32" cy="36" r="14" fill="#2E1C07" stroke="#FDE68A" stroke-width="1.4"/>
+    <text x="32" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#FDE68A">17</text>
+    <text x="58" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">2D + 3D Web Arcade</text>
+    <text x="58" y="51" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">60-FPS HiDPI Canvas</text>
+    <text x="18" y="84" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#D4D4D8">9 2D Games + 8 3D Games</text>
+  </g>
+
+  <!-- Milestone 3 -->
+  <g transform="translate(558, 62)">
+    <rect width="250" height="102" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="240" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="32" cy="36" r="14" fill="#0F291E" stroke="#4ADE80" stroke-width="1.4"/>
+    <text x="32" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#86EFAC">6</text>
+    <text x="58" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">Dev Utility Toolbox</text>
+    <text x="58" y="51" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">100% Browser Private</text>
+    <text x="18" y="84" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#D4D4D8">JSON Diff • JWT • SHA-256</text>
+  </g>
+
+  <!-- Milestone 4 -->
+  <g transform="translate(825, 62)">
+    <rect width="251" height="102" rx="11" fill="#151217" stroke="#522737" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="241" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="32" cy="36" r="14" fill="#2A111A" stroke="#FB7185" stroke-width="1.4">
+      <animate attributeName="r" values="13;15;13" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#FAFAFA">100</text>
+    <text x="58" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">Motion &amp; Shader Lab</text>
+    <text x="58" y="51" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">Interactive Showcase</text>
+    <text x="18" y="84" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#D4D4D8">Shaders • FX • Audio • Tools</text>
+  </g>
+</svg>

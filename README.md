@@ -24,6 +24,7 @@
 [![2D Arcade Live](https://img.shields.io/badge/2D_ARCADE-PLAY_9_GAMES-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
 [![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_8_GAMES-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 [![Dev Toolbox](https://img.shields.io/badge/DEV_TOOLBOX-6_UTILITIES-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
+[![Motion Lab](https://img.shields.io/badge/MOTION_LAB-100+_MODULES-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
 
 <br/>
 
@@ -31,6 +32,7 @@
 [![2D Arcade](https://img.shields.io/badge/2D_Web_Arcade-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
 [![3D Arcade](https://img.shields.io/badge/3D_Web_Arcade-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 [![Toolbox](https://img.shields.io/badge/Dev_Toolbox-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
+[![FX Lab](https://img.shields.io/badge/100+_FX_Lab-881337?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
 [![Cockpit](https://img.shields.io/badge/Cockpit-27272A?style=flat-square)](#developer-cockpit)
 [![Capabilities](https://img.shields.io/badge/Capabilities-27272A?style=flat-square)](#engineering-capabilities)
 [![Playables](https://img.shields.io/badge/In--README_Games-27272A?style=flat-square)](#interactive-playables)
@@ -40,9 +42,14 @@
 [![Projects](https://img.shields.io/badge/Projects-27272A?style=flat-square)](#featured-projects)
 [![Skills](https://img.shields.io/badge/Tech_Stack-27272A?style=flat-square)](#my-skills)
 [![Analytics](https://img.shields.io/badge/Analytics-27272A?style=flat-square)](#github-analytics)
+[![Milestones](https://img.shields.io/badge/Milestones-27272A?style=flat-square)](#ecosystem-milestones)
 [![Contact](https://img.shields.io/badge/Connect-27272A?style=flat-square)](#contact-me)
 
 </div>
+
+<p align="center">
+  <img src="./src/engineering-ticker.svg" alt="Live Shipping Highlights Ticker" width="100%" />
+</p>
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
@@ -182,6 +189,32 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
 | **🛡️ SHA-256 &amp; Base64** | Computes WebCrypto `SHA-256` digests and encodes/decodes UTF-8 Base64 strings | [Open Hash Tool](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=hash) |
 | **🏷️ Wine-Red Badge Maker** | Generates matching Burgundy/Wine-Red `shields.io` badges &amp; Markdown with clipboard copy | [Open Badge Maker](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=badge) |
 | **⏱️ Epoch &amp; Cron Helper** | Bidirectional Unix `s`/`ms` ↔ UTC, ISO &amp; IST converter + GitHub Actions cron reference | [Open Time Helper](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=time) |
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- 100+ MOTION GRAPHICS, SHADERS & MICRO-APPS LAB -->
+<a id="motion-lab"></a>
+## 🧪 100+ Motion Graphics, Shaders &amp; Interactive Lab
+
+<p align="center">
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html" target="_blank">
+    <img src="./src/motion-lab-banner.svg" alt="100+ Motion Graphics, Shaders and Micro-Apps Lab" width="100%" />
+  </a>
+</p>
+
+<div align="center">
+
+[![Launch 100+ Lab](https://img.shields.io/badge/MOTION_LAB-EXPLORE_ALL_100-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
+[![20 Shaders](https://img.shields.io/badge/20_LIVE-SHADERS-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=shader)
+[![20 Motion FX](https://img.shields.io/badge/20_CSS_SVG-MOTION_FX-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=motion)
+<br/>
+[![20 Snippets](https://img.shields.io/badge/20_PROD-CODE_SNIPPETS-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=snippet)
+[![20 Web Audio](https://img.shields.io/badge/20_WEB_AUDIO-SYNTHS-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=audio)
+[![20 Micro Tools](https://img.shields.io/badge/20_INTERACTIVE-MICRO_TOOLS-3F3F46?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=widget)
+
+<sub><i>Searchable 100-module playground featuring real-time HiDPI shaders (4D Tesseract, Torus, Boids, Fourier), copyable CSS/SVG animations, stack presets, procedural Web Audio SFX &amp; live dev calculators!</i></sub>
+
+</div>
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
@@ -562,6 +595,14 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
   <img src="./src/crimson-equalizer.svg" alt="Crimson Pulse Equalizer" width="100%" />
 </p>
 
+<!-- ECOSYSTEM MILESTONES -->
+<a id="ecosystem-milestones"></a>
+### 🏆 Ecosystem Highlights
+
+<p align="center">
+  <img src="./src/achievement-showcase.svg" alt="Interactive Ecosystem Highlights" width="100%" />
+</p>
+
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
 <!-- CONTACT ME -->
@@ -620,6 +661,9 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
   </a>
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html" target="_blank">
     <img src="https://img.shields.io/badge/OPEN_DEV_TOOLBOX-6_BROWSER_TOOLS-9F1239?style=for-the-badge&labelColor=18181B" alt="Open Dev Toolbox" />
+  </a>
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html" target="_blank">
+    <img src="https://img.shields.io/badge/OPEN_MOTION_LAB-100+_FX_%26_SHADERS-BE123C?style=for-the-badge&labelColor=18181B" alt="Open 100+ Motion Lab" />
   </a>
 </p>
 

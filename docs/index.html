@@ -132,6 +132,7 @@
       <button class="pill-btn" id="soundBtn">🔊 SFX: ON</button>
       <a class="pill-link highlight" href="./3d.html">🧊 3D Arcade (8 Games)</a>
       <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
+      <a class="pill-link" href="./lab.html">🧪 100+ FX Lab</a>
       <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
       <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank">💻 GitHub</a>
     </div>
@@ -232,6 +233,7 @@
 
   let particles = [];
   function spawnParticles(x, y, color, count = 14) {
+    if (count >= 10) particles.push({ x, y, r: 5, vr: 3.2, life: 1, color, ring: true });
     for (let i = 0; i < count; i++) {
       const a = Math.random() * Math.PI * 2, sp = 1.2 + Math.random() * 4.5;
       particles.push({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, life: 1, color, r: 2 + Math.random() * 3 });
@@ -239,7 +241,15 @@
   }
   function stepParticles() {
     for (let i = particles.length - 1; i >= 0; i--) {
-      const p = particles[i]; p.x += p.vx; p.y += p.vy; p.life -= 0.03;
+      const p = particles[i];
+      if (p.ring) {
+        p.r += p.vr; p.life -= 0.055;
+        if (p.life <= 0) { particles.splice(i, 1); continue; }
+        ctx.globalAlpha = p.life * 0.7; ctx.strokeStyle = p.color; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.stroke();
+        continue;
+      }
+      p.x += p.vx; p.y += p.vy; p.life -= 0.03;
       if (p.life <= 0) { particles.splice(i, 1); continue; }
       ctx.globalAlpha = p.life; ctx.fillStyle = p.color;
       ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();

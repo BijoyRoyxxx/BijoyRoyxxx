@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bijoy Roy • 100+ Motion Graphics, Shaders &amp; Interactive Lab</title>
+<style>
+  :root {
+    --bg0: #09090B;
+    --bg1: #110F13;
+    --panel: #151217;
+    --border: #3B232D;
+    --wine: #9F1239;
+    --wine-hi: #BE123C;
+    --rose: #FB7185;
+    --soft: #D4D4D8;
+    --gold: #FDE68A;
+    --text: #FAFAFA;
+    --muted: #A1A1AA;
+    --ok: #86EFAC;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse 980px 420px at 50% -10%, rgba(159, 18, 57, 0.18), transparent 70%),
+      var(--bg0);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 20px 16px 48px;
+  }
+  .shell { width: 100%; max-width: 1120px; display: flex; flex-direction: column; gap: 16px; }
+  .topbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 14px 20px; border-radius: 14px;
+    background: var(--bg1); border: 1px solid var(--border);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .pulse-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--rose); animation: dotPulse 1.8s infinite ease-in-out; }
+  @keyframes dotPulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.3); opacity: 0.55; } }
+  .brand h1 { font-size: 17px; font-weight: 700; letter-spacing: 0.4px; }
+  .brand span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--muted); }
+  .nav-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pill-link {
+    text-decoration: none; color: var(--soft); background: #1A161C;
+    border: 1px solid var(--border); padding: 7px 13px; border-radius: 9px;
+    font-size: 12.5px; font-weight: 600; transition: all 0.15s ease;
+  }
+  .pill-link:hover { border-color: var(--wine); background: #27151D; color: #FFFFFF; }
+  .controls-bar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+  }
+  .cats { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cat-btn {
+    background: var(--bg1); border: 1px solid var(--border); color: var(--soft);
+    border-radius: 9px; padding: 8px 14px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .cat-btn:hover { border-color: #6B2A3E; color: #FFFFFF; }
+  .cat-btn.active { background: #881337; border-color: var(--wine-hi); color: #FFFFFF; }
+  .search-box {
+    background: #0B0A0D; border: 1px solid var(--border); color: var(--text);
+    border-radius: 9px; padding: 8px 13px; font-size: 12.5px; flex: 1 1 320px; min-width: 260px; max-width: 100%; outline: none;
+    font-family: ui-monospace, Consolas, monospace;
+  }
+  .search-box:focus { border-color: var(--rose); }
+  .hero-stage {
+    border-radius: 16px; background: var(--panel); border: 1px solid var(--border);
+    padding: 16px; display: flex; flex-direction: column; gap: 12px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
+  }
+  .stage-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+    font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; color: var(--soft);
+  }
+  .stage-head strong { color: #FAFAFA; font-size: 14px; }
+  .canvas-box {
+    position: relative; width: 100%; border-radius: 12px; overflow: hidden;
+    background: #09090B; border: 1px solid #382730;
+  }
+  canvas#fxStage { width: 100%; height: auto; aspect-ratio: 1080 / 320; display: block; cursor: crosshair; }
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(256px, 1fr)); gap: 12px;
+  }
+  .item-card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 13px;
+    padding: 14px; display: flex; flex-direction: column; gap: 10px;
+    transition: border-color 0.16s ease, transform 0.16s ease;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  }
+  .item-card:hover { border-color: #7A233D; transform: translateY(-1px); }
+  .item-card.selected { border-color: var(--rose); background: #1D1217; }
+  .item-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .item-num {
+    font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 700;
+    color: var(--rose); background: #26141C; padding: 2px 7px; border-radius: 6px; border: 1px solid #4C1D2E;
+  }
+  .item-tag { font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; color: var(--muted); }
+  .item-title { font-size: 14px; font-weight: 700; color: var(--text); }
+  .item-desc { font-size: 12px; color: var(--soft); line-height: 1.45; }
+  .act-btn {
+    margin-top: auto; background: #1D1820; color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+    transition: all 0.14s ease; text-align: center;
+  }
+  .act-btn:hover { background: #881337; border-color: var(--wine-hi); color: #FFFFFF; }
+  .act-btn.primary { background: #9F1239; border-color: #BE123C; color: #FFFFFF; }
+  .demo-box {
+    height: 62px; border-radius: 9px; background: #0B0A0D; border: 1px solid #2D2228;
+    display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;
+  }
+  /* Live CSS / SVG Micro-Animation Primitives (#21-#40) */
+  .d-skel { width: 78%; height: 14px; border-radius: 6px; background: linear-gradient(90deg,#1F1B22 25%,#3D222E 50%,#1F1B22 75%); background-size: 200% 100%; animation: sh 1.6s infinite; }
+  @keyframes sh { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
+  .d-tilt { width: 62%; height: 34px; border-radius: 8px; background: linear-gradient(135deg,#25141C,#151217); border: 1px solid #881337; box-shadow: inset 0 1px rgba(255,255,255,.18); animation: tilt 3s infinite ease-in-out; }
+  @keyframes tilt { 0%,100%{transform:perspective(200px) rotateY(-10deg)} 50%{transform:perspective(200px) rotateY(10deg)} }
+  .d-gyro { width: 34px; height: 34px; border-radius: 50%; border: 3px solid #3B232D; border-top-color: #FB7185; border-right-color: #FDE68A; animation: spin 1.1s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .d-blob { width: 42px; height: 42px; background: linear-gradient(135deg,#9F1239,#FB7185); animation: blob 4s infinite ease-in-out; }
+  @keyframes blob { 0%,100%{border-radius:60% 40% 55% 45%/55% 60% 40% 45%} 50%{border-radius:40% 60% 45% 55%/45% 40% 60% 55%} }
+  .d-sweep { padding: 6px 14px; border-radius: 7px; background: #881337; color: #FFF; font-size: 11px; font-weight: 700; position: relative; overflow: hidden; }
+  .d-sweep::after { content:""; position:absolute; top:0; left:-70%; width:50%; height:100%; background:linear-gradient(90deg,transparent,rgba(255,255,255,0.4),transparent); animation: sw 2s infinite; }
+  @keyframes sw { to { left: 130%; } }
+  .d-pill { width: 96px; height: 24px; border-radius: 12px; background: #19151B; border: 1px solid #4C1D2E; padding: 3px; display: flex; }
+  .d-pill i { width: 44px; height: 16px; border-radius: 9px; background: #FB7185; display: block; animation: slideP 2s infinite alternate ease-in-out; }
+  @keyframes slideP { from{transform:translateX(0)} to{transform:translateX(44px)} }
+  .d-eq { display: flex; gap: 4px; align-items: flex-end; height: 32px; }
+  .d-eq b { width: 5px; background: #FB7185; border-radius: 3px; animation: eqb 0.9s infinite alternate ease-in-out; }
+  .d-eq b:nth-child(2){animation-delay:.15s;background:#FDE68A} .d-eq b:nth-child(3){animation-delay:.3s} .d-eq b:nth-child(4){animation-delay:.45s;background:#E11D48} .d-eq b:nth-child(5){animation-delay:.2s}
+  @keyframes eqb { from{height:8px} to{height:30px} }
+  .d-beacon { width: 12px; height: 12px; border-radius: 50%; background: #4ADE80; position: relative; }
+  .d-beacon::after { content:""; position:absolute; inset:-6px; border-radius:50%; border: 2px solid #4ADE80; animation: ping 1.5s infinite ease-out; }
+  @keyframes ping { 0%{transform:scale(.6);opacity:1} 100%{transform:scale(2.1);opacity:0} }
+  .d-conic { width: 70%; height: 34px; border-radius: 8px; padding: 1.5px; background: conic-gradient(from 0deg,#9F1239,#FDE68A,#3B232D,#9F1239); display:flex; align-items:center; justify-content:center; }
+  .d-conic span { width:100%; height:100%; background:#141217; border-radius:7px; display:flex; align-items:center; justify-content:center; font-size:11px; color:#E4E4E7; font-family:monospace; }
+  .d-dash { width: 76%; height: 6px; border-radius: 3px; background: #261D23; overflow: hidden; }
+  .d-dash i { display:block; width:45%; height:100%; background:linear-gradient(90deg,#9F1239,#FB7185,#FDE68A); animation: dp 1.8s infinite linear; }
+  @keyframes dp { from{transform:translateX(-110%)} to{transform:translateX(240%)} }
+  .mini-out {
+    background: #0B0A0D; border: 1px solid #2D2228; border-radius: 8px; padding: 8px 10px;
+    font-family: ui-monospace, Consolas, monospace; font-size: 11px; color: var(--soft);
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .mini-in {
+    background: #141217; border: 1px solid #3B232D; color: var(--text); border-radius: 6px;
+    padding: 5px 8px; font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; width: 100%; outline: none;
+  }
+  .mini-in:focus { border-color: var(--rose); }
+  .toast {
+    position: fixed; bottom: 20px; right: 20px; background: #881337; color: #FFFFFF;
+    border: 1px solid #FB7185; padding: 10px 16px; border-radius: 10px; font-size: 12.5px;
+    font-weight: 600; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; z-index: 99;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="pulse-dot"></div>
+      <div>
+        <h1>BIJOY ROY // 100+ MOTION GRAPHICS &amp; INTERACTIVE LAB</h1>
+        <span>20 SHADERS • 20 CSS/SVG FX • 20 STACK SNIPPETS • 20 WEB AUDIO • 20 MICRO-TOOLS</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a class="pill-link" href="./index.html">🕹️ 2D Arcade</a>
+      <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
+      <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
+      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
+      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank">💻 GitHub</a>
+    </div>
+  </header>
+
+  <!-- LIVE 60-FPS SHADER & PARTICLE STAGE -->
+  <section class="hero-stage">
+    <div class="stage-head">
+      <div>LIVE STAGE: <strong id="stageTitle">#01 Orbital Warp Grid</strong> <span id="stageSub" style="color:#A1A1AA;">— Interactive 60 FPS HiDPI Shader Stage (Move mouse over canvas)</span></div>
+      <div style="display:flex;gap:8px;">
+        <button class="cat-btn" id="btnPrevFx">◀ Prev FX</button>
+        <button class="cat-btn active" id="btnNextFx">Next FX ▶</button>
+      </div>
+    </div>
+    <div class="canvas-box">
+      <canvas id="fxStage" width="1080" height="320"></canvas>
+    </div>
+  </section>
+
+  <!-- FILTER & SEARCH BAR -->
+  <div class="controls-bar">
+    <div class="cats">
+      <button class="cat-btn active" data-cat="all">All 100 Modules</button>
+      <button class="cat-btn" data-cat="shader">🎨 20 Live Shaders</button>
+      <button class="cat-btn" data-cat="motion">✨ 20 CSS/SVG FX</button>
+      <button class="cat-btn" data-cat="snippet">⚡ 20 Code Presets</button>
+      <button class="cat-btn" data-cat="audio">🔊 20 Audio Synths</button>
+      <button class="cat-btn" data-cat="widget">🧰 20 Micro-Tools</button>
+    </div>
+    <input class="search-box" id="searchBox" type="text" placeholder="Search 100 modules (fft, uuid, rls)..." />
+  </div>
+
+  <main class="grid" id="labGrid"></main>
+</div>
+<div class="toast" id="toast">Copied to clipboard!</div>
+
+<script>
+(() => {
+  const canvas = document.getElementById("fxStage");
+  const ctx = canvas.getContext("2d");
+  const W = 1080, H = 320;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+  canvas.width = Math.round(W * dpr);
+  canvas.height = Math.round(H * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+  let mx = W / 2, my = H / 2, t = 0, activeShader = 0;
+  canvas.addEventListener("mousemove", e => {
+    const r = canvas.getBoundingClientRect();
+    mx = (e.clientX - r.left) * (W / r.width);
+    my = (e.clientY - r.top) * (H / r.height);
+  });
+
+  const toastEl = document.getElementById("toast");
+  function showToast(msg) {
+    toastEl.textContent = msg; toastEl.classList.add("show");
+    clearTimeout(showToast.tm); showToast.tm = setTimeout(() => toastEl.classList.remove("show"), 1800);
+  }
+  async function copyText(txt, label) {
+    try { await navigator.clipboard.writeText(txt); showToast(`Copied ${label}`); }
+    catch { showToast(`Ready: ${label}`); }
+  }
+
+  // ==================== 20 REAL-TIME 60-FPS SHADER ENGINES (#01-#20) ====================
+  const SHADERS = [
+    ["Orbital Warp Grid", "Perspective 3D coordinate mesh modulated by pointer gravity"],
+    ["Crimson Matrix Rain", "Procedural multi-layer digital glyph columns"],
+    ["Harmonic Lissajous Knot", "Phase-shifted parametric rose-gold waveforms"],
+    ["Magnetic Particle Swarm", "80 inertia particles orbiting pointer vector field"],
+    ["Wireframe 3D Torus", "Real-time dual-axis 3D donut vertex projection"],
+    ["Reaction Pulse Rings", "Concentric harmonic ripples from cursor epicenter"],
+    ["Simplex Flow Field", "110 directional curl vectors streaming across obsidian"],
+    ["Rotating 4D Hypercube", "Projected 4D tesseract edges spinning in W-X/Y planes"],
+    ["Gravity N-Body Orbit", "Dual wine-red & champagne suns with orbiting satellites"],
+    ["Fractal Starburst Tree", "Recursive trigonometric canopy swaying smoothly"],
+    ["Perspective Wave Terrain", "Rolling 3D sine-cosine wireframe mountain ridge"],
+    ["Crystal Lattice Nodes", "Proximity-connected constellation network mesh"],
+    ["Phyllotaxis Golden Spiral", "220 Fibonacci golden-angle luminous florets"],
+    ["Catmull Elastic Ribbon", "Spring-damped multi-node spline following pointer"],
+    ["Wave Interference Pattern", "Dual-source phase cancellation circular waves"],
+    ["ATC Radar Sweep", "Rotating 360-degree pulse beam with fading blips"],
+    ["Fourier Epicycle Trace", "Nested rotating gears tracing smooth curve"],
+    ["Hexagonal Hive Ripple", "Honeycomb geometry pulsing with wave distance"],
+    ["Plasma Arc Discharge", "Segmented procedural fractal bolts between poles"],
+    ["Vector Boids Flock", "65 autonomous steering agents avoiding boundaries"]
+  ];
+
+  const swarm = Array.from({ length: 85 }, (_, i) => ({ x: (i * 97) % W, y: (i * 53) % H, vx: 0, vy: 0 }));
+  const drops = Array.from({ length: 54 }, (_, i) => ({ x: i * 20 + 8, y: (i * 41) % H, sp: 1.8 + (i % 5) * 0.6 }));
+  const rope = Array.from({ length: 24 }, () => ({ x: W / 2, y: H / 2 }));
+  const fTrace = [];
+
+  function drawShader(id) {
+    ctx.fillStyle = "rgba(9, 9, 11, 0.28)";
+    if (id !== 1 && id !== 6 && id !== 13 && id !== 16) ctx.fillRect(0, 0, W, H), ctx.fillStyle = "#09090B", ctx.fillRect(0, 0, W, H);
+    else ctx.fillRect(0, 0, W, H);
+
+    ctx.lineCap = "round"; ctx.lineJoin = "round";
+    if (id === 0) {
+      for (let i = 0; i < 16; i++) {
+        const z = ((i * 2 + t * 4) % 32) / 32; const s = z * z;
+        const w = W * s, h = H * s, x = (mx - W / 2) * (1 - s) + W / 2 - w / 2, y = (my - H / 2) * (1 - s) + H / 2 - h / 2;
+        ctx.strokeStyle = i % 2 === 0 ? `rgba(251,113,133,${0.15 + s * 0.7})` : `rgba(159,18,57,${0.2 + s * 0.7})`;
+        ctx.lineWidth = 1 + s * 1.5; ctx.strokeRect(x, y, w, h);
+      }
+    } else if (id === 1) {
+      ctx.font = "12px monospace";
+      drops.forEach((d, i) => {
+        ctx.fillStyle = i % 7 === 0 ? "#FDE68A" : "#FB7185";
+        ctx.fillText("01ABCDEF9"[Math.floor(t * 20 + i) % 9], d.x, d.y);
+        d.y += d.sp; if (d.y > H) d.y = 0;
+      });
+    } else if (id === 2) {
+      ctx.beginPath();
+      for (let a = 0; a <= Math.PI * 2; a += 0.02) {
+        const x = W / 2 + Math.sin(a * 3 + t) * 420 * (0.7 + (mx / W) * 0.4);
+        const y = H / 2 + Math.sin(a * 4 + t * 0.8) * 125;
+        a === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = "#FB7185"; ctx.lineWidth = 2.2; ctx.stroke();
+    } else if (id === 3) {
+      swarm.forEach((p, i) => {
+        const dx = mx - p.x, dy = my - p.y, d = Math.hypot(dx, dy) || 1;
+        p.vx = (p.vx + (dx / d) * 0.45 - dy / d * 0.14) * 0.96;
+        p.vy = (p.vy + (dy / d) * 0.45 + dx / d * 0.14) * 0.96;
+        p.x = (p.x + p.vx + W) % W; p.y = (p.y + p.vy + H) % H;
+        ctx.fillStyle = i % 4 === 0 ? "#FDE68A" : "#FB7185";
+        ctx.beginPath(); ctx.arc(p.x, p.y, 2.2, 0, Math.PI * 2); ctx.fill();
+      });
+    } else if (id === 4) {
+      for (let u = 0; u < 20; u++) for (let v = 0; v < 12; v++) {
+        const th = (u / 20) * Math.PI * 2, ph = (v / 12) * Math.PI * 2;
+        const R = 82, r = 34;
+        const x0 = (R + r * Math.cos(ph)) * Math.cos(th), y0 = (R + r * Math.cos(ph)) * Math.sin(th), z0 = r * Math.sin(ph);
+        const rx = x0 * Math.cos(t) - z0 * Math.sin(t), rz = x0 * Math.sin(t) + z0 * Math.cos(t);
+        const ry = y0 * Math.cos(t * 0.7) - rz * Math.sin(t * 0.7);
+        const sc = 360 / (280 + rz + y0 * 0.3);
+        ctx.fillStyle = (u + v) % 3 === 0 ? "#FDE68A" : "#FB7185";
+        ctx.beginPath(); ctx.arc(W / 2 + rx * sc * 1.4, H / 2 + ry * sc * 0.9, 2.2 * sc, 0, Math.PI * 2); ctx.fill();
+      }
+    } else if (id === 5) {
+      for (let i = 0; i < 14; i++) {
+        const rad = ((t * 90 + i * 32) % 440);
+        ctx.strokeStyle = `rgba(251, 113, 133, ${Math.max(0, 1 - rad / 440)})`;
+        ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(mx, my, rad, 0, Math.PI * 2); ctx.stroke();
+      }
+    } else if (id === 6) {
+      swarm.forEach((p, i) => {
+        const ang = Math.sin(p.x * 0.008 + t) * Math.cos(p.y * 0.012 - t) * Math.PI * 2;
+        p.x = (p.x + Math.cos(ang) * 2.4 + W) % W; p.y = (p.y + Math.sin(ang) * 2.4 + H) % H;
+        ctx.fillStyle = i % 5 === 0 ? "#FDE68A" : "#E11D48";
+        ctx.fillRect(p.x, p.y, 2.4, 2.4);
+      });
+    } else if (id === 7) {
+      const verts = [];
+      for (let i = 0; i < 16; i++) {
+        let [x, y, z, w] = [(i&1?1:-1), (i&2?1:-1), (i&4?1:-1), (i&8?1:-1)];
+        const c = Math.cos(t * 0.9), s = Math.sin(t * 0.9);
+        [x, w] = [x * c - w * s, x * s + w * c];
+        [y, z] = [y * c - z * s, y * s + z * c];
+        const d4 = 1 / (2.5 - w), d3 = 260 / (3.2 - z * d4);
+        verts.push([W / 2 + x * d4 * d3 * 1.4, H / 2 + y * d4 * d3]);
+      }
+      ctx.strokeStyle = "#FB7185"; ctx.lineWidth = 1.6;
+      for (let i = 0; i < 16; i++) for (let j = i + 1; j < 16; j++) if (((i ^ j) & ((i ^ j) - 1)) === 0) {
+        ctx.beginPath(); ctx.moveTo(verts[i][0], verts[i][1]); ctx.lineTo(verts[j][0], verts[j][1]); ctx.stroke();
+      }
+    } else if (id === 8) {
+      const s1x = W / 2 - 110 * Math.cos(t), s1y = H / 2 - 40 * Math.sin(t);
+      const s2x = W / 2 + 110 * Math.cos(t), s2y = H / 2 + 40 * Math.sin(t);
+      ctx.fillStyle = "#FB7185"; ctx.beginPath(); ctx.arc(s1x, s1y, 12, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#FDE68A"; ctx.beginPath(); ctx.arc(s2x, s2y, 10, 0, Math.PI * 2); ctx.fill();
+      for (let k = 0; k < 24; k++) {
+        const px = W / 2 + Math.cos(t * (1 + k * 0.08) + k) * (80 + k * 14);
+        const py = H / 2 + Math.sin(t * (1 + k * 0.08) + k) * (35 + k * 4.5);
+        ctx.fillStyle = "#E4E4E7"; ctx.beginPath(); ctx.arc(px, py, 2.2, 0, Math.PI * 2); ctx.fill();
+      }
+    } else if (id === 9) {
+      const sway = (mx - W / 2) * 0.0007;
+      const br = (x, y, len, a, d) => {
+        if (!d) return;
+        const x2 = x + Math.cos(a) * len, y2 = y + Math.sin(a) * len;
+        ctx.strokeStyle = d > 3 ? "#FB7185" : "#FDE68A"; ctx.lineWidth = d * 0.7;
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x2, y2); ctx.stroke();
+        br(x2, y2, len * 0.73, a - 0.36 + Math.sin(t) * 0.08 + sway, d - 1);
+        br(x2, y2, len * 0.73, a + 0.36 + Math.cos(t) * 0.08 + sway, d - 1);
+      };
+      br(W / 2, H - 18, 66, -Math.PI / 2, 7);
+    } else if (id === 10) {
+      for (let z = 0; z < 12; z++) {
+        ctx.beginPath();
+        for (let x = 0; x <= W; x += 24) {
+          const y = 115 + z * 16 + Math.sin(x * 0.014 + t + z * 0.4) * 18;
+          x === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+        }
+        ctx.strokeStyle = `rgba(251, 113, 133, ${0.15 + z / 14})`; ctx.lineWidth = 1.5; ctx.stroke();
+      }
+    } else if (id === 11) {
+      const pts = swarm.slice(0, 36);
+      pts.forEach((p, i) => { p.x = (p.x + Math.cos(i + t) * 0.9 + W) % W; p.y = (p.y + Math.sin(i * 1.3 + t) * 0.7 + H) % H; });
+      for (let i = 0; i < pts.length; i++) {
+        for (let j = i + 1; j < pts.length; j++) {
+          const d = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
+          if (d < 135) { ctx.strokeStyle = `rgba(251,113,133,${1 - d / 135})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.stroke(); }
+        }
+        ctx.fillStyle = "#FDE68A"; ctx.beginPath(); ctx.arc(pts[i].x, pts[i].y, 2.5, 0, Math.PI * 2); ctx.fill();
+      }
+    } else if (id === 12) {
+      for (let i = 0; i < 210; i++) {
+        const a = i * 2.39996 + t * 0.25, r = Math.sqrt(i) * 9.5;
+        ctx.fillStyle = i % 3 === 0 ? "#FDE68A" : "#FB7185";
+        ctx.beginPath(); ctx.arc(W / 2 + Math.cos(a) * r * 1.5, H / 2 + Math.sin(a) * r * 0.9, 2.4, 0, Math.PI * 2); ctx.fill();
+      }
+    } else if (id === 13) {
+      rope[0].x += (mx - rope[0].x) * 0.28; rope[0].y += (my - rope[0].y) * 0.28;
+      for (let i = 1; i < rope.length; i++) { rope[i].x += (rope[i - 1].x - rope[i].x) * 0.36; rope[i].y += (rope[i - 1].y - rope[i].y) * 0.36; }
+      ctx.beginPath(); rope.forEach((p, i) => i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y));
+      ctx.strokeStyle = "#FB7185"; ctx.lineWidth = 5; ctx.stroke();
+      ctx.strokeStyle = "#FDE68A"; ctx.lineWidth = 1.6; ctx.stroke();
+    } else if (id === 14) {
+      for (let r = 12; r < 480; r += 26) {
+        ctx.strokeStyle = `rgba(251, 113, 133, ${0.45 * (1 - r / 480)})`; ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.arc(W * 0.35, H / 2, (r + t * 40) % 480, 0, Math.PI * 2); ctx.stroke();
+        ctx.strokeStyle = `rgba(253, 230, 138, ${0.38 * (1 - r / 480)})`;
+        ctx.beginPath(); ctx.arc(mx, my, (r + t * 40) % 480, 0, Math.PI * 2); ctx.stroke();
+      }
+    } else if (id === 15) {
+      [55, 105, 145].forEach(r => { ctx.strokeStyle = "#3B232D"; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(W / 2, H / 2, r, 0, Math.PI * 2); ctx.stroke(); });
+      ctx.strokeStyle = "#4ADE80"; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(W / 2, H / 2); ctx.lineTo(W / 2 + Math.cos(t * 2) * 145, H / 2 + Math.sin(t * 2) * 145); ctx.stroke();
+      ctx.fillStyle = "#FB7185"; ctx.beginPath(); ctx.arc(W / 2 + 85, H / 2 - 48, 4, 0, Math.PI * 2); ctx.fill();
+    } else if (id === 16) {
+      let x = W * 0.34, y = H / 2;
+      for (let i = 0; i < 4; i++) {
+        const n = i * 2 + 1, r = 54 * (4 / (n * Math.PI));
+        ctx.strokeStyle = "#3B232D"; ctx.lineWidth = 1.1; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.stroke();
+        const nx = x + r * Math.cos(n * t * 1.4), ny = y + r * Math.sin(n * t * 1.4);
+        ctx.strokeStyle = "#D4D4D8"; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(nx, ny); ctx.stroke();
+        x = nx; y = ny;
+      }
+      fTrace.unshift(y); if (fTrace.length > 260) fTrace.pop();
+      ctx.strokeStyle = "#FDE68A"; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(W * 0.56, y); ctx.stroke();
+      ctx.strokeStyle = "#FB7185"; ctx.lineWidth = 2; ctx.beginPath(); fTrace.forEach((yy, idx) => idx === 0 ? ctx.moveTo(W * 0.56 + idx * 1.6, yy) : ctx.lineTo(W * 0.56 + idx * 1.6, yy)); ctx.stroke();
+    } else if (id === 17) {
+      for (let gx = 40; gx < W; gx += 52) for (let gy = 30; gy < H; gy += 45) {
+        const d = Math.hypot(gx - mx, gy - my), a = Math.sin(d * 0.03 - t * 3) * 0.5 + 0.5;
+        ctx.strokeStyle = `rgba(251, 113, 133, ${0.15 + a * 0.7})`; ctx.lineWidth = 1 + a;
+        ctx.strokeRect(gx - 12, gy - 12, 24, 24);
+      }
+    } else if (id === 18) {
+      ctx.beginPath(); ctx.moveTo(60, H / 2);
+      for (let x = 90; x < W - 60; x += 28) ctx.lineTo(x, H / 2 + (Math.sin(x * 0.05 + t * 8) * 32) + (Math.random() - 0.5) * 42);
+      ctx.lineTo(W - 60, H / 2); ctx.strokeStyle = "#FB7185"; ctx.lineWidth = 2.6; ctx.stroke();
+      ctx.strokeStyle = "#FAFAFA"; ctx.lineWidth = 1; ctx.stroke();
+    } else {
+      swarm.slice(0, 50).forEach((p, i) => {
+        if (!p.vx && !p.vy) { p.vx = Math.cos(i) * 2.5; p.vy = Math.sin(i) * 2.5; }
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 10 || p.x > W - 10) p.vx *= -1; if (p.y < 10 || p.y > H - 10) p.vy *= -1;
+        const a = Math.atan2(p.vy, p.vx);
+        ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(a);
+        ctx.fillStyle = i % 5 === 0 ? "#FDE68A" : "#FB7185";
+        ctx.beginPath(); ctx.moveTo(8, 0); ctx.lineTo(-5, -4); ctx.lineTo(-5, 4); ctx.closePath(); ctx.fill(); ctx.restore();
+      });
+    }
+  }
+
+  function setShader(i) {
+    activeShader = ((i % SHADERS.length) + SHADERS.length) % SHADERS.length;
+    document.getElementById("stageTitle").textContent = `#${String(activeShader + 1).padStart(2, "0")} ${SHADERS[activeShader][0]}`;
+    document.getElementById("stageSub").textContent = "— " + SHADERS[activeShader][1];
+    document.querySelectorAll(".item-card[data-shader]").forEach(el => el.classList.toggle("selected", Number(el.dataset.shader) === activeShader));
+  }
+  document.getElementById("btnPrevFx").onclick = () => setShader(activeShader - 1);
+  document.getElementById("btnNextFx").onclick = () => setShader(activeShader + 1);
+
+  // ==================== BUILD ALL 100 MODULES ====================
+  const MOTION_FX = [
+    ["Skeleton Shimmer", "d-skel", ".skel{background:linear-gradient(90deg,#1F1B22 25%,#3D222E 50%,#1F1B22 75%);background-size:200% 100%;animation:s 1.6s infinite}"],
+    ["3D Magnetic Tilt", "d-tilt", ".tilt{transform:perspective(200px) rotateY(10deg);transition:transform .3s ease}"],
+    ["Dual Gyro Spinner", "d-gyro", ".spin{border:3px solid #3B232D;border-top-color:#FB7185;border-radius:50%;animation:r 1s linear infinite}"],
+    ["Organic Morph Blob", "d-blob", "@keyframes b{0%,100%{border-radius:60% 40% 55% 45%}50%{border-radius:40% 60% 45% 55%}}"],
+    ["Specular Glass Sweep", "d-sweep", ".btn::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);animation:sw 2s infinite}"],
+    ["Toggle Pill Detent", "d-pill", ".knob{transition:transform .22s cubic-bezier(.4,0,.2,1)}"],
+    ["5-Band Audio Equalizer", "d-eq", "@keyframes eq{from{height:8px}to{height:30px}}"],
+    ["Status Halo Ping", "d-beacon", "@keyframes p{0%{transform:scale(.6);opacity:1}100%{transform:scale(2);opacity:0}}"],
+    ["Conic Perimeter Glow", "d-conic", ".box{background:conic-gradient(#9F1239,#FDE68A,#3B232D,#9F1239);padding:1.5px}"],
+    ["Kinetic Progress Sweep", "d-dash", "@keyframes bar{from{transform:translateX(-110%)}to{transform:translateX(240%)}}"],
+    ["Breathing Heartbeat", "d-beacon", "animation: beat 1.4s ease-in-out infinite;"],
+    ["Hover Elevate Rim", "d-tilt", "box-shadow: inset 0 1px 0 rgba(255,255,255,.15), 0 8px 24px rgba(0,0,0,.45);"],
+    ["Staggered Card Fade", "d-skel", "animation: enter .35s ease backwards; animation-delay: calc(var(--i) * 40ms);"],
+    ["Neon Scan Divider", "d-dash", "background: linear-gradient(90deg, transparent, #FB7185, transparent);"],
+    ["Dual-Ring Orbit", "d-gyro", "border-top-color:#FB7185; border-bottom-color:#86EFAC;"],
+    ["Focus Outline Pop", "d-conic", "outline: 2px solid #FB7185; outline-offset: 2px;"],
+    ["Smooth Accordion Slide", "d-pill", "grid-template-rows: 0fr -> 1fr; transition: grid-template-rows .25s ease;"],
+    ["Telemetry Pulse Wave", "d-eq", "stroke-dasharray: 28 140; animation: dash 2.2s linear infinite;"],
+    ["Floating Card Drift", "d-blob", "@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}"],
+    ["Interactive Button Press", "d-sweep", "button:active { transform: translateY(1px) scale(0.98); }"]
+  ];
+
+  const SNIPPETS = [
+    ["Next.js 15 Edge Header", "Response headers with strict CSP & latency timer", "export const runtime = 'edge';"],
+    ["FastAPI CORS + Lifespan", "Production FastAPI async pool startup", "@asynccontextmanager\nasync def lifespan(app): yield"],
+    ["NestJS Traffic Mirror Interceptor", "Fire-and-forget shadow replay hook", "req.pipe(shadowQueue).catch(() => null);"],
+    ["Postgres RLS Tenant Policy", "Row-level tenant isolation SQL", "CREATE POLICY p ON logs USING (org_id = current_setting('app.org'));"],
+    ["Docker Multi-Stage Node", "Minimal Distroless Node 22 build", "FROM node:22-alpine AS runner"],
+    ["Docker Python UV Image", "Fast deterministic Python builds", "COPY --from=ghcr.io/astral-sh/uv:latest /uv /bin/"],
+    ["GitHub Actions Concurrency Guard", "Prevent parallel CI push races", "concurrency:\n  group: ${{ github.workflow }}\n  cancel-in-progress: false"],
+    ["Redis Sliding Window Limit", "ZSET atomic rate limiter script", "ZREMRANGEBYSCORE key 0 (now-window)"],
+    ["BullMQ Backoff Worker", "Exponential retry queue options", "{ attempts: 5, backoff: { type: 'exponential', delay: 1500 } }"],
+    ["Prisma Serialized Retry", "Clean P2034 deadlock retry wrapper", "if (err.code === 'P2034') return retry();"],
+    ["HMAC SHA-256 Verify", "Timing-safe webhook signature check", "crypto.timingSafeEqual(Buffer.from(sig), Buffer.from(mac))"],
+    ["Argon2id Strong Config", "OWASP memory-hard password hashing", "argon2.hash(pw, { memoryCost: 65536, timeCost: 3 })"],
+    ["Luhn-16 PII Redactor", "In-memory card number regex scrub", "txt.replace(/\\b(?:4\\d{12}(?:\\d{3})?|5[1-5]\\d{14})\\b/g, '[REDACTED]')"],
+    ["Tree-sitter AST Query", "Extract function defs fast", "tree.rootNode.descendantsOfType('function_declaration')"],
+    ["Zod Strict Env Parser", "Fail-fast runtime configuration", "z.object({ DATABASE_URL: z.string().url() }).parse(process.env)"],
+    ["Pydantic v2 Settings", "Typed environment validation", "class Settings(BaseSettings):\n  model_config = SettingsConfigDict(env_file='.env')"],
+    ["Tailwind Hairline Specular", "Human-crafted dark panel border", "border border-[#3B232D] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]"],
+    ["Nginx SSE Streaming", "Disable proxy buffering for AI streams", "proxy_buffering off;\nproxy_cache off;\nchunked_transfer_encoding on;"],
+    ["GitHub API Bearer Fetch", "Typed REST client header preset", "{ Accept: 'application/vnd.github+json', Authorization: `Bearer ${t}` }"],
+    ["Pre-Push Commit Hook", "Verify clean build before pushing", "npm run lint && pytest -q"]
+  ];
+
+  let ac = null;
+  function playTone(idx) {
+    if (!ac) ac = new (window.AudioContext || window.webkitAudioContext)();
+    const now = ac.currentTime;
+    const o = ac.createOscillator(), g = ac.createGain();
+    const types = ["sine", "triangle", "sawtooth", "square"];
+    o.type = types[idx % 4];
+    const base = 180 + (idx * 55) % 880;
+    o.frequency.setValueAtTime(base, now);
+    o.frequency.exponentialRampToValueAtTime(idx % 2 === 0 ? base * 1.45 : Math.max(80, base * 0.55), now + 0.16);
+    g.gain.setValueAtTime(0.08, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+    o.connect(g); g.connect(ac.destination); o.start(now); o.stop(now + 0.19);
+    showToast(`Played Synth #${61 + idx}`);
+  }
+  const SOUNDS = [
+    "Laser Zap", "Power-Up Arp", "Tactile Click", "CI Gate Pass", "Contract Drift Alert",
+    "Sub Bass Drop", "Shield Deflect", "Mechanical Key", "Warp Jump", "Victory Triad",
+    "Radar Ping", "Bitcrush Spark", "Crimson Drone", "Gold Orb Chime", "Timer Tick",
+    "Memory Pair Match", "Crash Impulse", "Glass Bell", "Toast Pop", "Synth Hi-Hat"
+  ];
+
+  const wcagLum = hex => {
+    const h = hex.trim().replace(/^#/, "");
+    const p = h.length === 3 ? h.split("").map(c => c + c).join("") : h.padEnd(6, "0").slice(0, 6);
+    const ch = [0, 2, 4].map(i => {
+      const c = (parseInt(p.slice(i, i + 2), 16) || 0) / 255;
+      return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+    });
+    return 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2];
+  };
+  const WIDGETS = [
+    ["Contrast Checker", "Enter fg,bg hex (#FAFAFA,#151217)", v => {
+      const [a = "#FAFAFA", b = "#151217"] = (v || "#FAFAFA,#151217").split(",");
+      const l1 = wcagLum(a), l2 = wcagLum(b), r = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+      return `${r.toFixed(2)}:1 ${r >= 7 ? "AAA Pass" : r >= 4.5 ? "AA Pass" : "Low Contrast"}`;
+    }],
+    ["Rem to Px Solver", "Enter rem (e.g. 1.25)", v => `${(parseFloat(v) || 1) * 16} px`],
+    ["CSS Grid Calc", "Enter columns count", v => `repeat(${Math.max(1, parseInt(v) || 3)}, minmax(0, 1fr))`],
+    ["UUID v4 Generator", "Cryptographically random UUID", () => crypto.randomUUID()],
+    ["Entropy Password Gen", "18-char cryptographic token", () => Array.from(crypto.getRandomValues(new Uint8Array(12)), b => b.toString(36)).join("").slice(0, 18)],
+    ["Slugifier", "Enter article title", v => (v || "shadowpulse-api-gate").toLowerCase().trim().replace(/[^a-z0-9]+/g, "-")],
+    ["Latency Budgeter", "Enter target RPS", v => `${(1000 / Math.max(1, parseInt(v) || 50)).toFixed(2)} ms/req max`],
+    ["Aspect Ratio 16:9", "Enter width px", v => `${v || 1280} x ${Math.round((parseFloat(v) || 1280) * 9 / 16)}`],
+    ["Bytes Formatter", "Enter KB value", v => `${((parseFloat(v) || 3130) / 1024).toFixed(2)} MB`],
+    ["HTTP Status Ref", "Enter code (e.g. 308)", v => ({ "200": "OK", "308": "Permanent Redirect", "404": "Not Found", "503": "Sleeping / Unavailable" }[v] || "Standard HTTP Status")],
+    ["IST Offset Calc", "UTC hour (0-23) to IST", v => `IST ${((parseInt(v) || 0) + 5) % 24}:30`],
+    ["Bezier Preset", "Crisp UI easing curve", () => "cubic-bezier(0.22, 1, 0.36, 1)"],
+    ["Wine Gradient CSS", "Copy Obsidian-Wine CSS", () => "linear-gradient(135deg, #09090B 0%, #1F1017 100%)"],
+    ["Markdown Table Row", "Enter columns count", v => "| " + Array(Math.max(2, parseInt(v) || 3)).fill("Cell").join(" | ") + " |"],
+    ["URL Safe Encoder", "Enter string", v => encodeURIComponent(v || "ShadowPulse Live")],
+    ["Hex to RGB", "Enter 6-char hex (#9F1239)", v => { const s=(v||"9F1239").replace("#",""); return `rgb(${parseInt(s.slice(0,2),16)||159}, ${parseInt(s.slice(2,4),16)||18}, ${parseInt(s.slice(4,6),16)||57})`; }],
+    ["Epoch Now (s)", "Unix timestamp seconds", () => String(Math.floor(Date.now() / 1000))],
+    ["Word & Char Counter", "Type text snippet", v => `${(v||"Bijoy").trim().split(/\s+/).length} words • ${(v||"Bijoy").length} chars`],
+    ["Commit Message Gen", "Enter feature scope", v => `feat(${(v||"ui").trim()}): enhance contrast & motion`],
+    ["Focus 25m Stamp", "Target finish time (+25 min)", () => new Date(Date.now() + 1500000).toLocaleTimeString()]
+  ];
+
+  const ALL = [];
+  SHADERS.forEach(([t, d], i) => ALL.push({ id: i + 1, cat: "shader", tag: "CANVAS 60FPS", title: t, desc: d, idx: i }));
+  MOTION_FX.forEach(([t, cls, code], i) => ALL.push({ id: 21 + i, cat: "motion", tag: "CSS/SVG FX", title: t, desc: "Live animated primitive", cls, code }));
+  SNIPPETS.forEach(([t, d, code], i) => ALL.push({ id: 41 + i, cat: "snippet", tag: "PROD STACK", title: t, desc: d, code }));
+  SOUNDS.forEach((t, i) => ALL.push({ id: 61 + i, cat: "audio", tag: "WEB AUDIO", title: t, desc: "Zero-asset procedural synth SFX", idx: i }));
+  WIDGETS.forEach(([t, d, fn], i) => ALL.push({ id: 81 + i, cat: "widget", tag: "MICRO-TOOL", title: t, desc: d, fn }));
+
+  let curCat = new URLSearchParams(location.search).get("cat") || "all";
+  if (!["all", "shader", "motion", "snippet", "audio", "widget"].includes(curCat)) curCat = "all";
+
+  const grid = document.getElementById("labGrid");
+  const searchBox = document.getElementById("searchBox");
+
+  function renderGrid() {
+    const q = searchBox.value.trim().toLowerCase();
+    const list = ALL.filter(it => (curCat === "all" || it.cat === curCat) && (!q || it.title.toLowerCase().includes(q) || it.desc.toLowerCase().includes(q) || it.tag.toLowerCase().includes(q)));
+    grid.innerHTML = "";
+    list.forEach(it => {
+      const card = document.createElement("article");
+      card.className = "item-card" + (it.cat === "shader" && it.idx === activeShader ? " selected" : "");
+      if (it.cat === "shader") card.dataset.shader = String(it.idx);
+
+      let extraHtml = "";
+      if (it.cat === "motion") {
+        extraHtml = `<div class="demo-box"><div class="${it.cls}">${it.cls==="d-eq"?"<b></b><b></b><b></b><b></b><b></b>":it.cls==="d-pill"||it.cls==="d-dash"?"<i></i>":it.cls==="d-sweep"?"LAUNCH":it.cls==="d-conic"?"<span>SPECULAR</span>":""}</div></div>`;
+      } else if (it.cat === "snippet") {
+        extraHtml = `<div class="mini-out" style="color:#E4E4E7;">${it.code.replace(/</g,"&lt;")}</div>`;
+      } else if (it.cat === "widget") {
+        extraHtml = `<div class="mini-out"><input class="mini-in" data-win="${it.id}" placeholder="${it.desc}" /><span data-wout="${it.id}" style="color:#86EFAC;">${it.fn("")}</span></div>`;
+      }
+
+      card.innerHTML = `
+        <div class="item-top"><span class="item-num">#${String(it.id).padStart(3,"0")}</span><span class="item-tag">${it.tag}</span></div>
+        <div class="item-title">${it.title}</div>
+        <div class="item-desc">${it.desc}</div>
+        ${extraHtml}
+        <button class="act-btn ${it.cat==="shader"?"primary":""}">${it.cat==="shader"?"▶ Run on Live Stage":it.cat==="audio"?"🔊 Play Sound":"📋 Copy / Evaluate"}</button>
+      `;
+
+      const btn = card.querySelector("button.act-btn");
+      if (it.cat === "shader") btn.onclick = () => { setShader(it.idx); canvas.scrollIntoView({ behavior: "smooth", block: "center" }); };
+      else if (it.cat === "motion" || it.cat === "snippet") btn.onclick = () => copyText(it.code, `#${it.id} ${it.title}`);
+      else if (it.cat === "audio") btn.onclick = () => playTone(it.idx);
+      else if (it.cat === "widget") {
+        const inp = card.querySelector(`[data-win="${it.id}"]`), out = card.querySelector(`[data-wout="${it.id}"]`);
+        const runW = () => { out.textContent = it.fn(inp.value); };
+        inp.addEventListener("input", runW);
+        btn.onclick = () => { runW(); copyText(out.textContent, it.title); };
+      }
+      grid.appendChild(card);
+    });
+  }
+
+  document.querySelectorAll(".cat-btn[data-cat]").forEach(b => {
+    b.classList.toggle("active", b.dataset.cat === curCat);
+    b.onclick = () => {
+      curCat = b.dataset.cat;
+      document.querySelectorAll(".cat-btn[data-cat]").forEach(x => x.classList.toggle("active", x === b));
+      renderGrid();
+    };
+  });
+  searchBox.addEventListener("input", renderGrid);
+
+  setShader(0);
+  renderGrid();
+  function frame() { t += 0.018; drawShader(activeShader); requestAnimationFrame(frame); }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
