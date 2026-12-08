@@ -19,16 +19,20 @@
 [![ShadowPulse Live](https://img.shields.io/badge/SHADOWPULSE-LIVE_APP-881337?style=for-the-badge&labelColor=2A0512)](https://shadowpulse.in.net)
 [![2D Arcade Live](https://img.shields.io/badge/2D_ARCADE-PLAY_9_GAMES-BE123C?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
 [![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_8_GAMES-E11D48?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
+[![Dev Toolbox](https://img.shields.io/badge/DEV_TOOLBOX-6_UTILITIES-9F1239?style=for-the-badge&labelColor=2A0512)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
 
 <br/>
 
 [![Flagship](https://img.shields.io/badge/ShadowPulse-881337?style=flat-square)](https://shadowpulse.in.net)
 [![2D Arcade](https://img.shields.io/badge/2D_Web_Arcade-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
 [![3D Arcade](https://img.shields.io/badge/3D_Web_Arcade-E11D48?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
+[![Toolbox](https://img.shields.io/badge/Dev_Toolbox-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
 [![Cockpit](https://img.shields.io/badge/Cockpit-4C0519?style=flat-square)](#developer-cockpit)
+[![Capabilities](https://img.shields.io/badge/Capabilities-4C0519?style=flat-square)](#engineering-capabilities)
 [![Playables](https://img.shields.io/badge/In--README_Games-4C0519?style=flat-square)](#interactive-playables)
 [![Arena](https://img.shields.io/badge/Crimson_Arena-4C0519?style=flat-square)](#crimson-matrix-arena)
 [![Telemetry](https://img.shields.io/badge/Telemetry_HUD-2A0512?style=flat-square)](#live-telemetry)
+[![Uptime](https://img.shields.io/badge/Live_Uptime-2A0512?style=flat-square)](#live-uptime)
 [![Projects](https://img.shields.io/badge/Projects-2A0512?style=flat-square)](#featured-projects)
 [![Skills](https://img.shields.io/badge/Tech_Stack-2A0512?style=flat-square)](#my-skills)
 [![Analytics](https://img.shields.io/badge/Analytics-2A0512?style=flat-square)](#github-analytics)
@@ -126,6 +130,54 @@
 - 🎓 **B.Tech CSE** student from **India**, focused on clean architecture, scalability, and end-to-end engineering
 - 🔭 Building **multi-agent AI engineering tools**, **trust intelligence engines**, and **high-throughput observability systems**
 - ⚡ Fun fact: **I think I am not Funny** 😄
+
+<details>
+<summary><b>⚡ Quick-Clone CLI &amp; Collaboration Guide (Click for Ready Commands)</b></summary>
+<br/>
+
+```bash
+# Clone featured repositories in one command
+git clone https://github.com/BijoyRoyxxx/SHADOWPULSE.git      # API traffic mirroring & contract drift gate
+git clone https://github.com/BijoyRoyxxx/AutoMend.git         # Autonomous multi-agent bug hunter & PR engine
+git clone https://github.com/BijoyRoyxxx/CYBERNEXUS.git       # Website & message trust intelligence
+git clone https://github.com/BijoyRoyxxx/RESQNET.git          # Multilingual emergency coordination portal
+git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B tender & RFP matcher
+```
+
+- **Working Together:** Open a [1-Click Collaboration Inquiry](https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=COLLAB%3A+Let%27s+Build+Together) or email [`broy12345joy@gmail.com`](mailto:broy12345joy@gmail.com) for **full-stack builds, AI agent workflows, internships, or code reviews**.
+
+</details>
+
+<!-- ENGINEERING CAPABILITIES MATRIX -->
+<a id="engineering-capabilities"></a>
+### 🛠️ What I Build — Engineering Capabilities
+
+<p align="center">
+  <img src="./src/engineering-matrix.svg" alt="Engineering Capabilities and Production Stack" width="100%" />
+</p>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- WINE-RED DEVELOPER UTILITY TOOLBOX -->
+<a id="dev-toolbox"></a>
+## 🧰 Wine-Red Developer Utility Toolbox — *6 Zero-Install Browser Utilities*
+
+> **Runs 100% client-side in your browser — payloads, JWTs, secrets, and regex tests never leave your device.**
+
+<p align="center">
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html" target="_blank">
+    <img src="https://img.shields.io/badge/DEV_TOOLBOX-LAUNCH_6_TOOLS-9F1239?style=for-the-badge&labelColor=2A0512" alt="Launch Dev Toolbox" />
+  </a>
+</p>
+
+| Utility | What It Does | Direct Launch |
+| :--- | :--- | :--- |
+| **⚡ JSON &amp; Contract Diff** | Pretty-prints, minifies &amp; highlights nested key/value/type schema drift (ShadowPulse-style) | [Open Diff Tool](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=json) |
+| **🔐 JWT Token Inspector** | Decodes JWT Header &amp; Payload locally and validates `exp` timestamp expiration | [Open JWT Decoder](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=jwt) |
+| **🔎 Regex &amp; PII Tester** | Live match index inspector + `[REDACTED]` PII scrubber preset (email &amp; card patterns) | [Open Regex Tester](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=regex) |
+| **🛡️ SHA-256 &amp; Base64** | Computes WebCrypto `SHA-256` digests and encodes/decodes UTF-8 Base64 strings | [Open Hash Tool](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=hash) |
+| **🏷️ Wine-Red Badge Maker** | Generates matching Burgundy/Wine-Red `shields.io` badges &amp; Markdown with clipboard copy | [Open Badge Maker](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=badge) |
+| **⏱️ Epoch &amp; Cron Helper** | Bidirectional Unix `s`/`ms` ↔ UTC, ISO &amp; IST converter + GitHub Actions cron reference | [Open Time Helper](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=time) |
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
@@ -347,6 +399,18 @@
   <sub><i>Self-updating Wine-Red HUD powered by <a href="./.github/workflows/telemetry.yml">GitHub Actions</a> — synced directly from the GitHub API.</i></sub>
 </p>
 
+<!-- LIVE DEPLOYMENT HEALTH & LATENCY MONITOR -->
+<a id="live-uptime"></a>
+### 🟢 Live Deployment Health &amp; Latency Monitor
+
+<p align="center">
+  <img src="./src/uptime-monitor.svg" alt="Live Deployment Health and Latency Monitor" width="100%" />
+</p>
+
+<p align="center">
+  <sub><i>Automated HTTP health &amp; response-latency checks across live deployments, refreshed every 6 hours by <a href="./.github/workflows/telemetry.yml">GitHub Actions</a>.</i></sub>
+</p>
+
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
 <!-- COLORFUL FEATURED PROJECTS -->
@@ -539,6 +603,15 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=COLLAB%3A+Let%27s+Build+Together&body=Hi%20Bijoy%2C%0A%0AI%27d%20love%20to%20collaborate%20on..." target="_blank">
+    <img src="https://img.shields.io/badge/1--CLICK_COLLABORATION-OPEN_INQUIRY-881337?style=for-the-badge&labelColor=2A0512" alt="1-Click Collaboration Inquiry" />
+  </a>
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html" target="_blank">
+    <img src="https://img.shields.io/badge/OPEN_DEV_TOOLBOX-6_BROWSER_TOOLS-9F1239?style=for-the-badge&labelColor=2A0512" alt="Open Dev Toolbox" />
+  </a>
+</p>
 
 <br/>
 

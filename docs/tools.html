@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bijoy Roy • Wine-Red Developer Utility Toolbox</title>
+<style>
+  :root {
+    --bg0: #080204;
+    --bg1: #13040A;
+    --panel: #18060D;
+    --border: #881337;
+    --wine: #BE123C;
+    --rose: #FB7185;
+    --soft: #FECDD3;
+    --gold: #FDE68A;
+    --text: #FFF1F2;
+    --muted: #A87C87;
+    --ok: #4ADE80;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse 900px 420px at 50% -10%, rgba(190, 18, 60, 0.28), transparent 70%),
+      linear-gradient(155deg, var(--bg0) 0%, var(--bg1) 55%, #19050D 100%);
+    color: var(--text);
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 20px 16px 40px;
+  }
+  .shell { width: 100%; max-width: 1040px; display: flex; flex-direction: column; gap: 16px; }
+  .topbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 14px 20px; border-radius: 16px;
+    background: rgba(20, 5, 11, 0.92); border: 1px solid rgba(251, 113, 133, 0.35);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .pulse-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 12px var(--ok); }
+  .brand h1 { font-size: 18px; font-weight: 800; letter-spacing: 0.7px; }
+  .brand span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--gold); }
+  .nav-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pill-link {
+    text-decoration: none; color: var(--soft); background: #220712;
+    border: 1px solid rgba(136, 19, 55, 0.8); padding: 7px 13px; border-radius: 10px;
+    font-size: 12.5px; font-weight: 600; transition: all 0.15s ease;
+  }
+  .pill-link:hover { border-color: var(--rose); background: #3B081B; color: #fff; }
+  .tabs {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 9px;
+  }
+  .tab {
+    background: rgba(22, 5, 12, 0.9); border: 1px solid rgba(136, 19, 55, 0.55);
+    border-radius: 12px; padding: 10px 12px; color: var(--soft); cursor: pointer; text-align: left;
+  }
+  .tab:hover { border-color: var(--rose); }
+  .tab.active {
+    background: linear-gradient(145deg, rgba(136, 19, 55, 0.55), rgba(34, 7, 18, 0.96));
+    border-color: var(--gold);
+  }
+  .tab strong { display: block; font-size: 13px; color: #fff; margin-bottom: 2px; }
+  .tab small { font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; color: var(--rose); }
+  .card {
+    border-radius: 18px; background: rgba(16, 4, 9, 0.95);
+    border: 1.5px solid rgba(225, 29, 72, 0.45);
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.65);
+    padding: 20px; display: none; flex-direction: column; gap: 14px;
+  }
+  .card.active { display: flex; }
+  .card h2 { font-size: 17px; color: var(--gold); font-family: ui-monospace, Consolas, monospace; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 720px) { .grid-2 { grid-template-columns: 1fr; } }
+  textarea, input[type="text"], input[type="number"], select {
+    width: 100%; background: #0C0306; color: var(--text); border: 1px solid #4C0519;
+    border-radius: 10px; padding: 10px 12px; font-family: ui-monospace, Consolas, monospace; font-size: 12.5px;
+    outline: none;
+  }
+  textarea:focus, input:focus { border-color: var(--rose); }
+  textarea { min-height: 170px; resize: vertical; line-height: 1.5; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button.act {
+    background: linear-gradient(135deg, #BE123C, #881337); color: #FFF1F2;
+    border: 1px solid var(--rose); padding: 8px 14px; border-radius: 9px;
+    font-weight: 700; font-size: 12.5px; cursor: pointer;
+  }
+  button.sec {
+    background: #220712; color: var(--soft); border: 1px solid #881337;
+    padding: 8px 14px; border-radius: 9px; font-weight: 600; font-size: 12.5px; cursor: pointer;
+  }
+  button.act:hover { filter: brightness(1.15); }
+  button.sec:hover { border-color: var(--rose); color: #fff; }
+  .out-box {
+    background: #0A0205; border: 1px solid #4C0519; border-radius: 10px; padding: 12px;
+    font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; line-height: 1.55;
+    white-space: pre-wrap; word-break: break-word; min-height: 64px; color: var(--soft);
+  }
+  .diff-add { color: #4ADE80; }
+  .diff-rem { color: #FB7185; }
+  .diff-chg { color: #FDE68A; }
+  label { display: block; font-size: 11.5px; color: var(--muted); margin-bottom: 5px; font-family: ui-monospace, Consolas, monospace; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="pulse-dot"></div>
+      <div>
+        <h1>BIJOY ROY // DEV UTILITY TOOLBOX</h1>
+        <span>100% CLIENT-SIDE • PRIVATE • WINE-RED EDITION</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a class="pill-link" href="./index.html">🕹️ 2D Arcade</a>
+      <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
+      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
+      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank">💻 GitHub</a>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tool="json"><strong>⚡ JSON &amp; Contract Diff</strong><small>SHADOWPULSE-STYLE DIFF</small></button>
+    <button class="tab" data-tool="jwt"><strong>🔐 JWT Token Inspector</strong><small>HEADER • PAYLOAD • EXP</small></button>
+    <button class="tab" data-tool="regex"><strong>🔎 Regex &amp; PII Tester</strong><small>LIVE MATCH HIGHLIGHT</small></button>
+    <button class="tab" data-tool="hash"><strong>🛡️ SHA-256 &amp; Base64</strong><small>WEBCRYPTO ENCODER</small></button>
+    <button class="tab" data-tool="badge"><strong>🏷️ Wine-Red Badge Maker</strong><small>SHIELDS.IO MARKDOWN</small></button>
+    <button class="tab" data-tool="time"><strong>⏱️ Epoch &amp; Cron Helper</strong><small>UTC / IST / CRON</small></button>
+  </nav>
+
+  <!-- 1. JSON & CONTRACT DIFF -->
+  <section class="card active" id="tool-json">
+    <h2>⚡ JSON Formatter &amp; API Contract Drift Diff</h2>
+    <div class="grid-2">
+      <div>
+        <label>PRODUCTION PAYLOAD (JSON A)</label>
+        <textarea id="jsonA">{
+  "service": "ShadowPulse",
+  "status": "ok",
+  "amount": 1999,
+  "currency": "INR",
+  "latency_ms": 42
+}</textarea>
+      </div>
+      <div>
+        <label>STAGING PAYLOAD (JSON B)</label>
+        <textarea id="jsonB">{
+  "service": "ShadowPulse",
+  "status": "ok",
+  "amount": 19.99,
+  "currency": "INR",
+  "region": "ap-south-1"
+}</textarea>
+      </div>
+    </div>
+    <div class="btn-row">
+      <button class="act" id="btnDiff">🔍 Detect Contract Drift</button>
+      <button class="sec" id="btnFmt">✨ Format Both</button>
+      <button class="sec" id="btnMin">📦 Minify JSON A</button>
+    </div>
+    <div class="out-box" id="jsonOut">Click "Detect Contract Drift" to inspect key, value, and type differences.</div>
+  </section>
+
+  <!-- 2. JWT INSPECTOR -->
+  <section class="card" id="tool-jwt">
+    <h2>🔐 Client-Side JWT Token Decoder</h2>
+    <label>PASTE JWT (NEVER LEAVES YOUR BROWSER)</label>
+    <textarea id="jwtIn" style="min-height:90px;">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJCaWpveVJveXh4eCIsInJvbGUiOiJGdWxsU3RhY2tBSV9EZXZlbG9wZXIiLCJmbGFnc2hpcCI6IlNoYWRvd1B1bHNlIiwiaWF0IjoxNzk2NzAwMDAwLCJleHAiOjE4OTY3MDAwMDB9.signature_placeholder</textarea>
+    <div class="btn-row"><button class="act" id="btnJwt">🔓 Decode JWT</button></div>
+    <div class="out-box" id="jwtOut"></div>
+  </section>
+
+  <!-- 3. REGEX & PII TESTER -->
+  <section class="card" id="tool-regex">
+    <h2>🔎 Regex &amp; PII Redaction Tester</h2>
+    <div class="grid-2">
+      <div><label>REGEX PATTERN</label><input type="text" id="rxPat" value="\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b|\b4[0-9]{12}(?:[0-9]{3})?\b" /></div>
+      <div><label>FLAGS</label><input type="text" id="rxFlags" value="g" /></div>
+    </div>
+    <label>SAMPLE PAYLOAD TEXT</label>
+    <textarea id="rxText" style="min-height:110px;">Contact broy12345joy@gmail.com or test card 4111111111111111 via ShadowPulse API gateway.</textarea>
+    <div class="btn-row">
+      <button class="act" id="btnRx">🔎 Test Matches</button>
+      <button class="sec" id="btnScrub">🛡️ Mask Matches ([REDACTED])</button>
+    </div>
+    <div class="out-box" id="rxOut"></div>
+  </section>
+
+  <!-- 4. SHA-256 & BASE64 -->
+  <section class="card" id="tool-hash">
+    <h2>🛡️ WebCrypto SHA-256 Hash &amp; Base64 Encoder</h2>
+    <label>INPUT STRING</label>
+    <textarea id="hashIn" style="min-height:100px;">ShadowPulse — Mirror live traffic. Catch contract drift.</textarea>
+    <div class="btn-row">
+      <button class="act" id="btnHash">🔐 Compute SHA-256 + Base64</button>
+      <button class="sec" id="btnB64Dec">📥 Decode Base64 Input</button>
+    </div>
+    <div class="out-box" id="hashOut"></div>
+  </section>
+
+  <!-- 5. BADGE MAKER -->
+  <section class="card" id="tool-badge">
+    <h2>🏷️ Wine-Red GitHub Badge Generator</h2>
+    <div class="grid-2">
+      <div><label>LEFT LABEL</label><input type="text" id="bLabel" value="SHADOWPULSE" /></div>
+      <div><label>RIGHT MESSAGE</label><input type="text" id="bMsg" value="LIVE_APP" /></div>
+      <div><label>ACCENT COLOR (HEX)</label><input type="text" id="bCol" value="881337" /></div>
+      <div><label>LINK URL</label><input type="text" id="bUrl" value="https://shadowpulse.in.net" /></div>
+    </div>
+    <div class="btn-row">
+      <button class="act" id="btnBadge">🏷️ Generate Badge &amp; Copy Markdown</button>
+    </div>
+    <div id="badgePreview" style="padding:10px;background:#0A0205;border-radius:10px;border:1px solid #4C0519;"></div>
+    <div class="out-box" id="badgeOut"></div>
+  </section>
+
+  <!-- 6. EPOCH & CRON -->
+  <section class="card" id="tool-time">
+    <h2>⏱️ Unix Epoch ↔ UTC / IST Converter &amp; Cron Cheat Sheet</h2>
+    <div class="grid-2">
+      <div><label>UNIX TIMESTAMP (SECONDS OR MS)</label><input type="text" id="tsIn" /></div>
+      <div style="display:flex;align-items:flex-end;"><button class="act" id="btnTsNow">⏱️ Load Current Timestamp</button></div>
+    </div>
+    <div class="btn-row"><button class="act" id="btnTsConv">🔄 Convert Timestamp</button></div>
+    <div class="out-box" id="tsOut"></div>
+    <div class="out-box">COMMON GITHUB ACTIONS CRON SCHEDULES:
+• "0 */6 * * *"  → Every 6 hours (Used by Bijoy's Live Telemetry HUD)
+• "0 0 * * *"    → Daily at 00:00 UTC / 05:30 IST (Snake Animation)
+• "*/15 * * * *" → Every 15 minutes
+• "0 9 * * 1"    → Every Monday at 09:00 UTC</div>
+  </section>
+</div>
+
+<script>
+(() => {
+  function activateTool(name) {
+    const target = document.querySelector(`.tab[data-tool="${name}"]`);
+    if (!target) return;
+    document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === target));
+    document.querySelectorAll(".card").forEach(c => c.classList.toggle("active", c.id === "tool-" + name));
+  }
+  document.querySelectorAll(".tab").forEach(tab => {
+    tab.onclick = () => activateTool(tab.dataset.tool);
+  });
+  const reqTool = new URLSearchParams(location.search).get("tool");
+  if (reqTool) activateTool(reqTool);
+
+  // 1. JSON & Contract Diff
+  const jsonA = document.getElementById("jsonA"), jsonB = document.getElementById("jsonB"), jsonOut = document.getElementById("jsonOut");
+  function diffObjs(a, b, prefix = "") {
+    const res = [];
+    const keys = new Set([...Object.keys(a || {}), ...Object.keys(b || {})]);
+    for (const k of keys) {
+      const p = prefix ? `${prefix}.${k}` : k;
+      if (!(k in a)) res.push(`<span class="diff-add">+ ADDED:   ${p} = ${JSON.stringify(b[k])} (${typeof b[k]})</span>`);
+      else if (!(k in b)) res.push(`<span class="diff-rem">- REMOVED: ${p} (was ${JSON.stringify(a[k])})</span>`);
+      else if (typeof a[k] === "object" && a[k] && typeof b[k] === "object" && b[k] && !Array.isArray(a[k]) && !Array.isArray(b[k])) {
+        res.push(...diffObjs(a[k], b[k], p));
+      } else if (JSON.stringify(a[k]) !== JSON.stringify(b[k])) {
+        const typeNote = typeof a[k] !== typeof b[k] || (Number.isInteger(a[k]) !== Number.isInteger(b[k])) ? " [BREAKING SCHEMA/NUMBER DRIFT]" : "";
+        res.push(`<span class="diff-chg">~ DRIFT:   ${p}: ${JSON.stringify(a[k])} → ${JSON.stringify(b[k])}${typeNote}</span>`);
+      }
+    }
+    return res;
+  }
+  document.getElementById("btnDiff").onclick = () => {
+    try {
+      const a = JSON.parse(jsonA.value), b = JSON.parse(jsonB.value);
+      const d = diffObjs(a, b);
+      jsonOut.innerHTML = d.length ? d.join("\n") : '<span class="diff-add">✅ 0 Contract Drift — Payloads match identically!</span>';
+    } catch (e) { jsonOut.textContent = "❌ JSON Parse Error: " + e.message; }
+  };
+  document.getElementById("btnFmt").onclick = () => {
+    try { jsonA.value = JSON.stringify(JSON.parse(jsonA.value), null, 2); jsonB.value = JSON.stringify(JSON.parse(jsonB.value), null, 2); jsonOut.textContent = "✅ Formatted both JSON payloads."; }
+    catch (e) { jsonOut.textContent = "❌ JSON Error: " + e.message; }
+  };
+  document.getElementById("btnMin").onclick = () => {
+    try { jsonOut.textContent = JSON.stringify(JSON.parse(jsonA.value)); } catch (e) { jsonOut.textContent = "❌ JSON Error: " + e.message; }
+  };
+  document.getElementById("btnDiff").click();
+
+  // 2. JWT Decoder
+  function b64UrlDecode(str) {
+    const pad = str.replace(/-/g, "+").replace(/_/g, "/");
+    return decodeURIComponent(atob(pad).split("").map(c => "%" + ("00" + c.charCodeAt(0).toString(16)).slice(-2)).join(""));
+  }
+  function decodeJwt() {
+    try {
+      const parts = document.getElementById("jwtIn").value.trim().split(".");
+      if (parts.length < 2) throw new Error("JWT must have at least Header and Payload segments.");
+      const header = JSON.parse(b64UrlDecode(parts[0]));
+      const payload = JSON.parse(b64UrlDecode(parts[1]));
+      let expNote = "No 'exp' claim present.";
+      if (payload.exp) {
+        const ms = payload.exp * 1000, diff = ms - Date.now();
+        expNote = diff > 0 ? `✅ Valid until ${new Date(ms).toISOString()} (${Math.floor(diff / 86400000)}d remaining)` : `❌ EXPIRED at ${new Date(ms).toISOString()}`;
+      }
+      document.getElementById("jwtOut").textContent = `HEADER:\n${JSON.stringify(header, null, 2)}\n\nPAYLOAD:\n${JSON.stringify(payload, null, 2)}\n\nEXPIRY CHECK:\n${expNote}`;
+    } catch (e) { document.getElementById("jwtOut").textContent = "❌ Invalid JWT: " + e.message; }
+  }
+  document.getElementById("btnJwt").onclick = decodeJwt;
+  decodeJwt();
+
+  // 3. Regex Tester
+  const rxPat = document.getElementById("rxPat"), rxFlags = document.getElementById("rxFlags"), rxText = document.getElementById("rxText"), rxOut = document.getElementById("rxOut");
+  document.getElementById("btnRx").onclick = () => {
+    try {
+      const re = new RegExp(rxPat.value, rxFlags.value);
+      const matches = [...rxText.value.matchAll(re.global ? re : new RegExp(rxPat.value, rxFlags.value + "g"))];
+      rxOut.textContent = matches.length ? `✅ Found ${matches.length} match(es):\n` + matches.map((m, i) => `  [${i + 1}] "${m[0]}" at index ${m.index}`).join("\n") : "No matches found.";
+    } catch (e) { rxOut.textContent = "❌ Regex Error: " + e.message; }
+  };
+  document.getElementById("btnScrub").onclick = () => {
+    try { const re = new RegExp(rxPat.value, rxFlags.value); rxOut.textContent = "🛡️ SCRUBBED OUTPUT:\n" + rxText.value.replace(re, "[REDACTED]"); }
+    catch (e) { rxOut.textContent = "❌ Regex Error: " + e.message; }
+  };
+  document.getElementById("btnRx").click();
+
+  // 4. SHA-256 & Base64
+  const hashIn = document.getElementById("hashIn"), hashOut = document.getElementById("hashOut");
+  async function computeHashes() {
+    const txt = hashIn.value;
+    const buf = new TextEncoder().encode(txt);
+    const dig = await crypto.subtle.digest("SHA-256", buf);
+    const hex = [...new Uint8Array(dig)].map(b => b.toString(16).padStart(2, "0")).join("");
+    const b64 = btoa(String.fromCharCode(...buf));
+    hashOut.textContent = `SHA-256:\n${hex}\n\nBASE64:\n${b64}`;
+  }
+  document.getElementById("btnHash").onclick = computeHashes;
+  document.getElementById("btnB64Dec").onclick = () => {
+    try { hashOut.textContent = "DECODED UTF-8:\n" + new TextDecoder().decode(Uint8Array.from(atob(hashIn.value.trim()), c => c.charCodeAt(0))); }
+    catch (e) { hashOut.textContent = "❌ Base64 Decode Error: " + e.message; }
+  };
+  computeHashes();
+
+  // 5. Badge Maker
+  function renderBadge() {
+    const l = encodeURIComponent(document.getElementById("bLabel").value.trim().replace(/\s+/g, "_"));
+    const m = encodeURIComponent(document.getElementById("bMsg").value.trim().replace(/\s+/g, "_"));
+    const c = document.getElementById("bCol").value.trim().replace("#", "") || "881337";
+    const u = document.getElementById("bUrl").value.trim() || "https://github.com/BijoyRoyxxx";
+    const img = `https://img.shields.io/badge/${l}-${m}-${c}?style=for-the-badge&labelColor=2A0512`;
+    const md = `[![${l}](${img})](${u})`;
+    document.getElementById("badgePreview").innerHTML = `<img src="${img}" alt="Badge Preview"/>`;
+    document.getElementById("badgeOut").textContent = md;
+    return md;
+  }
+  document.getElementById("btnBadge").onclick = async () => {
+    const md = renderBadge();
+    try { await navigator.clipboard.writeText(md); document.getElementById("badgeOut").textContent = md + "\n\n✅ Copied to clipboard!"; } catch {}
+  };
+  renderBadge();
+
+  // 6. Epoch & Cron
+  const tsIn = document.getElementById("tsIn"), tsOut = document.getElementById("tsOut");
+  function convTs() {
+    const raw = Number(tsIn.value.trim());
+    if (Number.isNaN(raw)) { tsOut.textContent = "❌ Enter a numeric Unix timestamp."; return; }
+    const ms = raw > 1e11 ? raw : raw * 1000;
+    const d = new Date(ms);
+    const ist = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "full", timeStyle: "long" }).format(d);
+    tsOut.textContent = `UTC: ${d.toUTCString()}\nISO: ${d.toISOString()}\nIST: ${ist}`;
+  }
+  document.getElementById("btnTsNow").onclick = () => { tsIn.value = String(Math.floor(Date.now() / 1000)); convTs(); };
+  document.getElementById("btnTsConv").onclick = convTs;
+  document.getElementById("btnTsNow").click();
+})();
+</script>
+</body>
+</html>

@@ -5,6 +5,8 @@ from __future__ import annotations
 import html
 import json
 import os
+import time
+import urllib.error
 import urllib.request
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -12,6 +14,16 @@ from pathlib import Path
 
 OWNER = os.environ.get("GITHUB_OWNER", "BijoyRoyxxx")
 OUT_PATH = Path(__file__).resolve().parent.parent / "src" / "live-telemetry.svg"
+UPTIME_OUT_PATH = Path(__file__).resolve().parent.parent / "src" / "uptime-monitor.svg"
+
+LIVE_ENDPOINTS: list[tuple[str, str, str]] = [
+    ("ShadowPulse", "https://shadowpulse.in.net", "Flagship API Observability"),
+    ("2D / 3D Cyber Arcade", "https://bijoyroyxxx.github.io/BijoyRoyxxx/", "17 Live Canvas Games"),
+    ("Dev Utility Toolbox", "https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html", "6 Client-Side Tools"),
+    ("GEO-SHIELD", "https://ai-enabled-low-cost-real-time-mine.vercel.app/", "Mine Subsidence AI"),
+    ("Email Dashboard", "https://professional-email-dashboard.vercel.app/", "Campaign Mail Suite"),
+    ("RESQNET", "https://resqnet-7w72.onrender.com/", "Disaster Coordination"),
+]
 
 LANG_COLORS: dict[str, str] = {
     "Python": "#FB7185",
@@ -233,6 +245,84 @@ def main() -> None:
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(svg, encoding="utf-8")
     print(f"Wrote {OUT_PATH} ({public_repos_count} repos, {total_stars} stars, {lang_count} langs)")
+    render_uptime_svg(synced_at)
+
+
+def probe_url(url: str) -> tuple[int, int]:
+    """Probe a live URL and return (http_status, latency_ms)."""
+    req = urllib.request.Request(url, headers={"User-Agent": f"{OWNER}-uptime-probe"})
+    t0 = time.perf_counter()
+    try:
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            ms = int((time.perf_counter() - t0) * 1000)
+            return int(resp.status), ms
+    except urllib.error.HTTPError as err:
+        ms = int((time.perf_counter() - t0) * 1000)
+        return int(err.code), ms
+    except Exception:
+        ms = int((time.perf_counter() - t0) * 1000)
+        return 0, ms
+
+
+def render_uptime_svg(synced_at: str) -> None:
+    cards = []
+    online_count = 0
+    for idx, (name, url, subtitle) in enumerate(LIVE_ENDPOINTS):
+        code, ms = probe_url(url)
+        col = idx % 3
+        row = idx // 3
+        x = 24 + col * 356
+        y = 70 + row * 92
+        if 200 <= code < 400:
+            online_count += 1
+            badge_bg, badge_fg, badge_txt = "#064E3B", "#4ADE80", f"{code} OK • {ms}ms"
+            dot_col = "#4ADE80"
+        elif code == 503:
+            badge_bg, badge_fg, badge_txt = "#451A03", "#FDE68A", f"SLEEP 503 • {ms}ms"
+            dot_col = "#FDE68A"
+        else:
+            badge_bg, badge_fg, badge_txt = "#4C0519", "#FB7185", f"STATUS {code or 'ERR'}"
+            dot_col = "#FB7185"
+
+        cards.append(
+            f'<g transform="translate({x}, {y})">'
+            f'<rect width="340" height="76" rx="11" fill="#15050B" stroke="#4C0519" stroke-width="1.2"/>'
+            f'<circle cx="18" cy="24" r="4.5" fill="{dot_col}"/>'
+            f'<text x="31" y="28" font-family="system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#FFF1F2">{html.escape(name)}</text>'
+            f'<text x="18" y="54" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A87C87">{html.escape(subtitle)}</text>'
+            f'<rect x="206" y="13" width="122" height="22" rx="11" fill="{badge_bg}" stroke="{badge_fg}" stroke-opacity="0.45"/>'
+            f'<text x="267" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="{badge_fg}">{badge_txt}</text>'
+            f"</g>"
+        )
+
+    uptime_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 264" width="100%" fill="none">
+  <defs>
+    <linearGradient id="upBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0205"/>
+      <stop offset="55%" stop-color="#13040A"/>
+      <stop offset="100%" stop-color="#1E0610"/>
+    </linearGradient>
+    <linearGradient id="upBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#881337" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1098" height="262" rx="18" fill="url(#upBg)" stroke="url(#upBorder)" stroke-width="1.5"/>
+  <path d="M 1 19 A 18 18 0 0 1 19 1 H 1081 A 18 18 0 0 1 1099 19 V 50 H 1 Z" fill="#1B060E" fill-opacity="0.92"/>
+  <line x1="1" y1="50" x2="1099" y2="50" stroke="#4C0519" stroke-width="1"/>
+  <circle cx="26" cy="26" r="5" fill="#4ADE80">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="30" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.3" fill="#FFF1F2">
+    LIVE DEPLOYMENT HEALTH &amp; LATENCY MONITOR ({online_count}/{len(LIVE_ENDPOINTS)} ONLINE)
+  </text>
+  <text x="1076" y="30" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#A87C87">PROBED: <tspan fill="#FDE68A">{synced_at}</tspan></text>
+  {''.join(cards)}
+</svg>
+"""
+    UPTIME_OUT_PATH.write_text(uptime_svg, encoding="utf-8")
+    print(f"Wrote {UPTIME_OUT_PATH} ({online_count}/{len(LIVE_ENDPOINTS)} online)")
 
 
 if __name__ == "__main__":

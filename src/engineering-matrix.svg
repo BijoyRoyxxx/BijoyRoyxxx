@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 248" width="100%" fill="none">
+  <defs>
+    <linearGradient id="capBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0205"/>
+      <stop offset="50%" stop-color="#14050B"/>
+      <stop offset="100%" stop-color="#1E0710"/>
+    </linearGradient>
+    <linearGradient id="capBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#881337" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1098" height="246" rx="18" fill="url(#capBg)" stroke="url(#capBorder)" stroke-width="1.5"/>
+  <path d="M 1 19 A 18 18 0 0 1 19 1 H 1081 A 18 18 0 0 1 1099 19 V 48 H 1 Z" fill="#1C060F" fill-opacity="0.92"/>
+  <line x1="1" y1="48" x2="1099" y2="48" stroke="#4C0519" stroke-width="1"/>
+  <text x="26" y="29" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.2" fill="#FFF1F2">
+    WHAT I BUILD // ENGINEERING CAPABILITIES &amp; PRODUCTION STACK
+  </text>
+  <rect x="852" y="13" width="224" height="24" rx="12" fill="#064E3B" stroke="#4ADE80" stroke-opacity="0.5"/>
+  <text x="964" y="29" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#4ADE80">OPEN TO INTERNSHIPS &amp; COLLAB</text>
+
+  <g transform="translate(24, 66)">
+    <rect width="250" height="160" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.2"/>
+    <text x="16" y="28" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185">01 // FULL-STACK WEB</text>
+    <text x="16" y="54" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#FFF1F2">Next.js 15 &amp; React</text>
+    <text x="16" y="80" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• TypeScript &amp; Tailwind UI</text>
+    <text x="16" y="102" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• Real-time SSE &amp; WebSockets</text>
+    <text x="16" y="124" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• Leaflet &amp; Plotly Telemetry</text>
+    <text x="16" y="146" font-family="ui-monospace, monospace" font-size="11" fill="#FDE68A">Vercel • Vite • Playwright</text>
+  </g>
+
+  <g transform="translate(291, 66)">
+    <rect width="250" height="160" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.2"/>
+    <text x="16" y="28" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">02 // BACKEND APIS</text>
+    <text x="16" y="54" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#FFF1F2">NestJS &amp; FastAPI</text>
+    <text x="16" y="80" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• Traffic Mirroring Gateways</text>
+    <text x="16" y="102" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• BullMQ &amp; Redis Pub/Sub</text>
+    <text x="16" y="124" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• HMAC Payment Webhooks</text>
+    <text x="16" y="146" font-family="ui-monospace, monospace" font-size="11" fill="#FB7185">Node.js • Express • Pytest</text>
+  </g>
+
+  <g transform="translate(558, 66)">
+    <rect width="250" height="160" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.2"/>
+    <text x="16" y="28" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185">03 // AI &amp; AGENTS</text>
+    <text x="16" y="54" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#FFF1F2">LangGraph &amp; RAG</text>
+    <text x="16" y="80" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• Autonomous Bug-Fix Loops</text>
+    <text x="16" y="102" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• Supabase pgvector Search</text>
+    <text x="16" y="124" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• Isolation Forest &amp; TimesFM</text>
+    <text x="16" y="146" font-family="ui-monospace, monospace" font-size="11" fill="#FDE68A">PyTorch • Ollama • Tree-sitter</text>
+  </g>
+
+  <g transform="translate(825, 66)">
+    <rect width="251" height="160" rx="12" fill="#15050B" stroke="#881337" stroke-width="1.2"/>
+    <text x="16" y="28" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80">04 // SECURITY &amp; INFRA</text>
+    <text x="16" y="54" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#FFF1F2">Postgres RLS &amp; Docker</text>
+    <text x="16" y="80" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• In-Memory PII Scrubbing</text>
+    <text x="16" y="102" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• AES-GCM-256 &amp; Argon2id</text>
+    <text x="16" y="124" font-family="system-ui, sans-serif" font-size="12" fill="#FECDD3">• Isolated Sandbox Execution</text>
+    <text x="16" y="146" font-family="ui-monospace, monospace" font-size="11" fill="#FB7185">Prisma • CI Gates • AWS/GCP</text>
+  </g>
+</svg>
