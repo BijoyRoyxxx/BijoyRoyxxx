@@ -10,9 +10,13 @@
       <stop offset="50%" stop-color="#9F1239"/>
       <stop offset="100%" stop-color="#3F232D"/>
     </linearGradient>
+    <pattern id="spDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FAFAFA" fill-opacity="0.045"/>
+    </pattern>
   </defs>
 
   <rect x="1" y="1" width="1098" height="318" rx="16" fill="url(#spBg)" stroke="url(#spBorder)" stroke-width="1.4"/>
+  <rect x="2" y="2" width="1096" height="316" rx="15" fill="url(#spDots)"/>
 
   <!-- Header Bar -->
   <path d="M 1 17 A 16 16 0 0 1 17 1 H 1083 A 16 16 0 0 1 1099 17 V 52 H 1 Z" fill="#161318"/>
@@ -25,78 +29,98 @@
   </text>
 
   <rect x="832" y="14" width="244" height="26" rx="8" fill="#881337" stroke="#BE123C"/>
+  <line x1="840" y1="15" x2="1068" y2="15" stroke="#FFFFFF" stroke-opacity="0.16"/>
   <text x="954" y="31" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FFFFFF">LIVE ↗ shadowpulse.in.net</text>
 
   <!-- Title & Tagline -->
-  <text x="30" y="88" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#FAFAFA">
+  <text x="30" y="86" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#FAFAFA">
     Mirror Live Traffic. Catch Contract Drift. Release with Confidence.
   </text>
-  <text x="30" y="113" font-family="system-ui, sans-serif" font-size="13.5" fill="#D4D4D8">
+  <text x="30" y="110" font-family="system-ui, sans-serif" font-size="13.5" fill="#D4D4D8">
     Zero-latency production traffic shadowing to staging with PII scrubbing, AI semantic drift scoring, and CI/CD release gates.
   </text>
 
-  <!-- Pipeline Connectors -->
-  <path d="M 176 178 H 248" stroke="#6B2A3E" stroke-width="1.8"/>
-  <path d="M 412 178 H 490" stroke="#6B2A3E" stroke-width="1.8"/>
-  <path d="M 654 178 H 732" stroke="#6B2A3E" stroke-width="1.8"/>
-  <path d="M 886 178 H 938" stroke="#2E6F4E" stroke-width="1.8"/>
+  <!-- Pipeline Connectors + Arrowheads -->
+  <path d="M 180 182 H 242" stroke="#6B2A3E" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="240,178 247,182 240,186" fill="#FB7185"/>
+  <path d="M 416 182 H 484" stroke="#6B2A3E" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="482,178 489,182 482,186" fill="#FDE68A"/>
+  <path d="M 658 182 H 726" stroke="#6B2A3E" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="724,178 731,182 724,186" fill="#FB7185"/>
+  <path d="M 890 182 H 932" stroke="#2E6F4E" stroke-width="1.8"/>
+  <polygon points="930,178 937,182 930,186" fill="#86EFAC"/>
 
-  <!-- Signal Packets -->
-  <circle r="3.5" fill="#FB7185">
-    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 176 178 H 248"/>
-  </circle>
-  <circle r="3.5" fill="#FDE68A">
-    <animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M 412 178 H 490"/>
-  </circle>
-  <circle r="3.5" fill="#FB7185">
-    <animateMotion dur="2.2s" begin="1.0s" repeatCount="indefinite" path="M 654 178 H 732"/>
-  </circle>
-  <circle r="3.5" fill="#86EFAC">
-    <animateMotion dur="1.9s" begin="1.4s" repeatCount="indefinite" path="M 886 178 H 938"/>
-  </circle>
+  <!-- Animated Traffic Packets -->
+  <circle r="3.2" fill="#FB7185"><animateMotion dur="2s" repeatCount="indefinite" path="M 180 182 H 244"/></circle>
+  <circle r="3.2" fill="#FDE68A"><animateMotion dur="2s" begin="0.45s" repeatCount="indefinite" path="M 416 182 H 486"/></circle>
+  <circle r="3.2" fill="#FB7185"><animateMotion dur="2s" begin="0.9s" repeatCount="indefinite" path="M 658 182 H 728"/></circle>
+  <circle r="3.2" fill="#86EFAC"><animateMotion dur="1.7s" begin="1.3s" repeatCount="indefinite" path="M 890 182 H 934"/></circle>
 
   <!-- Stage 1 -->
-  <g transform="translate(28, 136)">
-    <rect width="148" height="84" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+  <g transform="translate(28, 134)">
+    <rect width="152" height="96" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="142" y2="1" stroke="#FFFFFF" stroke-opacity="0.09"/>
     <text x="14" y="25" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FB7185">01 // INGRESS</text>
-    <text x="14" y="48" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FAFAFA">Prod Traffic</text>
+    <!-- Globe / Stream Vector Icon -->
+    <circle cx="130" cy="21" r="6" stroke="#FB7185" stroke-width="1.2"/>
+    <path d="M 124 21 H 136 M 130 15 A 9 9 0 0 1 130 27" stroke="#FB7185" stroke-width="1"/>
+    <text x="14" y="49" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">Prod Traffic</text>
     <text x="14" y="68" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">In-mem PII scrub</text>
+    <rect x="14" y="79" width="84" height="4" rx="2" fill="#27212A"/><rect x="14" y="79" width="64" height="4" rx="2" fill="#FB7185"/>
   </g>
 
   <!-- Stage 2 -->
-  <g transform="translate(248, 136)">
-    <rect width="164" height="84" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+  <g transform="translate(248, 134)">
+    <rect width="168" height="96" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="158" y2="1" stroke="#FFFFFF" stroke-opacity="0.09"/>
     <text x="14" y="25" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FDE68A">02 // GATEWAY</text>
-    <text x="14" y="48" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FAFAFA">NestJS + BullMQ</text>
+    <!-- Queue Bars Vector Icon -->
+    <rect x="139" y="15" width="14" height="3" rx="1.5" fill="#FDE68A"/>
+    <rect x="139" y="20" width="14" height="3" rx="1.5" fill="#FDE68A" fill-opacity="0.7"/>
+    <rect x="139" y="25" width="14" height="3" rx="1.5" fill="#FDE68A" fill-opacity="0.45"/>
+    <text x="14" y="49" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">NestJS + BullMQ</text>
     <text x="14" y="68" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">Async shadow queue</text>
+    <rect x="14" y="79" width="100" height="4" rx="2" fill="#27212A"/><rect x="14" y="79" width="76" height="4" rx="2" fill="#FDE68A"/>
   </g>
 
   <!-- Stage 3 -->
-  <g transform="translate(490, 136)">
-    <rect width="164" height="84" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+  <g transform="translate(490, 134)">
+    <rect width="168" height="96" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="158" y2="1" stroke="#FFFFFF" stroke-opacity="0.09"/>
     <text x="14" y="25" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FB7185">03 // REPLAY</text>
-    <text x="14" y="48" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FAFAFA">Staging Parity</text>
+    <!-- Diff Icon -->
+    <rect x="138" y="15" width="6" height="12" rx="1.5" stroke="#FB7185" stroke-width="1.2"/>
+    <rect x="147" y="15" width="6" height="12" rx="1.5" stroke="#D4D4D8" stroke-width="1.2"/>
+    <text x="14" y="49" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">Staging Parity</text>
     <text x="14" y="68" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">JSON &amp; p99 diff</text>
+    <path d="M 14 83 L 34 78 L 54 84 L 74 75 L 94 80 L 114 76" stroke="#FB7185" stroke-width="1.6" stroke-linecap="round"/>
   </g>
 
   <!-- Stage 4 -->
-  <g transform="translate(732, 136)">
-    <rect width="154" height="84" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+  <g transform="translate(732, 134)">
+    <rect width="158" height="96" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="148" y2="1" stroke="#FFFFFF" stroke-opacity="0.09"/>
     <text x="14" y="25" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FDE68A">04 // AI DRIFT</text>
-    <text x="14" y="48" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FAFAFA">FastAPI Engine</text>
+    <!-- Neural Graph Icon -->
+    <circle cx="131" cy="18" r="2.2" fill="#FDE68A"/><circle cx="141" cy="24" r="2.2" fill="#FDE68A"/><circle cx="141" cy="14" r="2.2" fill="#FB7185"/>
+    <line x1="131" y1="18" x2="141" y2="14" stroke="#FDE68A" stroke-width="1"/><line x1="131" y1="18" x2="141" y2="24" stroke="#FDE68A" stroke-width="1"/>
+    <text x="14" y="49" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">FastAPI Engine</text>
     <text x="14" y="68" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">pgvector root cause</text>
+    <rect x="14" y="79" width="90" height="4" rx="2" fill="#27212A"/><rect x="14" y="79" width="72" height="4" rx="2" fill="#FDE68A"/>
   </g>
 
   <!-- Stage 5: Gate Pass -->
-  <g transform="translate(938, 136)">
-    <rect width="134" height="84" rx="11" fill="#0F291E" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.3"/>
-    <text x="67" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#86EFAC">CI GATE</text>
-    <text x="67" y="53" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16.5" font-weight="800" fill="#FFFFFF">VERIFIED</text>
-    <text x="67" y="71" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A7F3D0">0 Breaking Drift</text>
+  <g transform="translate(938, 134)">
+    <rect width="134" height="96" rx="11" fill="#0F291E" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.3"/>
+    <line x1="10" y1="1" x2="124" y2="1" stroke="#86EFAC" stroke-opacity="0.25"/>
+    <path d="M 61 12 L 67 9 L 73 12 V 18 C 73 22 67 25 67 25 C 67 25 61 22 61 18 Z" stroke="#86EFAC" stroke-width="1.3"/>
+    <text x="67" y="41" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#86EFAC">CI GATE</text>
+    <text x="67" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16.5" font-weight="800" fill="#FFFFFF">VERIFIED</text>
+    <text x="67" y="83" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A7F3D0">0 Breaking Drift</text>
   </g>
 
   <!-- Bottom Architecture Bar -->
-  <g transform="translate(28, 252)">
+  <g transform="translate(28, 254)">
     <rect width="1044" height="44" rx="10" fill="#151217" stroke="#3B232D" stroke-width="1"/>
     <text x="20" y="27" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185">ARCHITECTURE:</text>
     <text x="132" y="27" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#E4E4E7">

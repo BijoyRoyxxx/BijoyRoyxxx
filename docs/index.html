@@ -184,7 +184,13 @@
 (() => {
   const canvas = document.getElementById("game");
   const ctx = canvas.getContext("2d");
-  const W = canvas.width, H = canvas.height;
+  const W = 760, H = 460;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+  canvas.width = Math.round(W * dpr);
+  canvas.height = Math.round(H * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.lineJoin = "round";
+  ctx.lineCap = "round";
 
   const hudTitle = document.getElementById("hudTitle");
   const hudScore = document.getElementById("hudScore");
@@ -240,12 +246,16 @@
     }
     ctx.globalAlpha = 1;
   }
+  const bgStars = Array.from({ length: 42 }, (_, i) => ({ x: (i * 173) % W, y: (i * 97) % H, r: (i % 3) * 0.45 + 0.6, sp: 0.18 + (i % 5) * 0.08 }));
   function drawBackdrop() {
-    const g = ctx.createLinearGradient(0, 0, W, H);
-    g.addColorStop(0, "#0A090C"); g.addColorStop(1, "#141015");
+    const g = ctx.createRadialGradient(W / 2, H * 0.35, 30, W / 2, H / 2, 520);
+    g.addColorStop(0, "#191217"); g.addColorStop(0.55, "#0D0C10"); g.addColorStop(1, "#08080A");
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = "rgba(255, 255, 255, 0.06)";
-    for (let x = 24; x < W; x += 36) for (let y = 24; y < H; y += 36) ctx.fillRect(x, y, 1.5, 1.5);
+    ctx.strokeStyle = "rgba(255, 255, 255, 0.032)"; ctx.lineWidth = 1;
+    for (let x = 38; x < W; x += 38) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+    for (let y = 38; y < H; y += 38) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+    ctx.fillStyle = "rgba(244, 244, 245, 0.32)";
+    for (const s of bgStars) { s.y = (s.y + s.sp) % H; ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill(); }
   }
   function overlayEnd(title, sub) {
     ctx.fillStyle = "rgba(9, 9, 11, 0.84)"; ctx.fillRect(0, 0, W, H);
@@ -318,11 +328,25 @@
       ctx.save();
       if (this.shake > 0) { ctx.translate((Math.random() - 0.5) * this.shake, (Math.random() - 0.5) * this.shake); this.shake *= 0.85; }
       drawBackdrop();
-      for (const o of this.orbs) { ctx.fillStyle = "#166534"; ctx.strokeStyle = "#4ADE80"; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(o.x, o.y, 13, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); ctx.fillStyle = "#ECFDF5"; ctx.font = "bold 9px monospace"; ctx.textAlign = "center"; ctx.fillText("200", o.x, o.y + 3); }
-      for (const e of this.enemies) { ctx.fillStyle = "#1D0710"; ctx.strokeStyle = e.color; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(e.x - e.w / 2, e.y - e.h / 2, e.w, e.h, 7); ctx.fill(); ctx.stroke(); ctx.fillStyle = "#FFF1F2"; ctx.font = "bold 11px monospace"; ctx.textAlign = "center"; ctx.fillText(e.tag, e.x, e.y + 4); }
-      ctx.fillStyle = "#FDE68A"; for (const b of this.bullets) ctx.fillRect(b.x - 2, b.y - 8, 4, 14);
-      ctx.fillStyle = "#FB7185"; ctx.strokeStyle = "#FDE68A"; ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.moveTo(this.x, this.y - 20); ctx.lineTo(this.x - 20, this.y + 14); ctx.lineTo(this.x, this.y + 6); ctx.lineTo(this.x + 20, this.y + 14); ctx.closePath(); ctx.fill(); ctx.stroke();
+      for (const o of this.orbs) { ctx.fillStyle = "#0F291E"; ctx.strokeStyle = "#4ADE80"; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(o.x, o.y, 13, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); ctx.fillStyle = "#86EFAC"; ctx.font = "bold 9.5px monospace"; ctx.textAlign = "center"; ctx.fillText("200", o.x, o.y + 3.5); }
+      for (const e of this.enemies) {
+        const ex = e.x - e.w / 2, ey = e.y - e.h / 2;
+        ctx.fillStyle = "#161218"; ctx.strokeStyle = e.color; ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.roundRect(ex, ey, e.w, e.h, 7); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = "rgba(255,255,255,0.12)"; ctx.fillRect(ex + 6, ey + 2, e.w - 12, 2);
+        ctx.fillStyle = "#FAFAFA"; ctx.font = "bold 11px monospace"; ctx.textAlign = "center"; ctx.fillText(e.tag, e.x, e.y + 4);
+      }
+      for (const b of this.bullets) {
+        ctx.fillStyle = "rgba(253, 230, 138, 0.35)"; ctx.fillRect(b.x - 3, b.y - 6, 6, 18);
+        ctx.fillStyle = "#FEF08A"; ctx.fillRect(b.x - 1.5, b.y - 8, 3, 14);
+      }
+      ctx.fillStyle = "rgba(253, 230, 138, 0.75)";
+      ctx.beginPath(); ctx.moveTo(this.x - 6, this.y + 8); ctx.lineTo(this.x + 6, this.y + 8); ctx.lineTo(this.x, this.y + 20 + Math.random() * 5); ctx.closePath(); ctx.fill();
+      const sg = ctx.createLinearGradient(this.x, this.y - 20, this.x, this.y + 14);
+      sg.addColorStop(0, "#FDA4AF"); sg.addColorStop(1, "#BE123C");
+      ctx.fillStyle = sg; ctx.strokeStyle = "#FDE68A"; ctx.lineWidth = 1.8;
+      ctx.beginPath(); ctx.moveTo(this.x, this.y - 21); ctx.lineTo(this.x - 21, this.y + 14); ctx.lineTo(this.x - 6, this.y + 7); ctx.lineTo(this.x, this.y + 11); ctx.lineTo(this.x + 6, this.y + 7); ctx.lineTo(this.x + 21, this.y + 14); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#FAFAFA"; ctx.beginPath(); ctx.moveTo(this.x, this.y - 12); ctx.lineTo(this.x - 5, this.y); ctx.lineTo(this.x + 5, this.y); ctx.closePath(); ctx.fill();
       stepParticles(); ctx.restore();
       if (this.over) overlayEnd("PRODUCTION BREACHED!", `FINAL SCORE: ${this.score} • Click Restart or Canvas`);
     }
@@ -409,9 +433,18 @@
         if (this.bricks.length === 0) { this.level++; this.buildBricks(); this.resetBall(); hudExtra.textContent = `LIVES ${"♥".repeat(this.lives)} | LVL ${this.level}`; }
       }
       drawBackdrop();
-      for (const k of this.bricks) { ctx.fillStyle = k.color; ctx.beginPath(); ctx.roundRect(k.x, k.y, k.w, k.h, 5); ctx.fill(); if (k.hp > 1) { ctx.strokeStyle = "#FFF1F2"; ctx.lineWidth = 1.5; ctx.stroke(); } }
-      ctx.fillStyle = "#FB7185"; ctx.strokeStyle = "#FDE68A"; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.roundRect(this.px - this.pw / 2, H - 28, this.pw, 12, 6); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = "#FDE68A"; for (const b of this.balls) { ctx.beginPath(); ctx.arc(b.x, b.y, 7, 0, Math.PI * 2); ctx.fill(); }
+      for (const k of this.bricks) {
+        ctx.fillStyle = k.color; ctx.beginPath(); ctx.roundRect(k.x, k.y, k.w, k.h, 5); ctx.fill();
+        ctx.fillStyle = "rgba(255,255,255,0.28)"; ctx.fillRect(k.x + 3, k.y + 1.5, k.w - 6, 2.2);
+        if (k.hp > 1) { ctx.strokeStyle = "#FAFAFA"; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.roundRect(k.x, k.y, k.w, k.h, 5); ctx.stroke(); }
+      }
+      const pg = ctx.createLinearGradient(0, H - 28, 0, H - 16); pg.addColorStop(0, "#FDA4AF"); pg.addColorStop(1, "#9F1239");
+      ctx.fillStyle = pg; ctx.strokeStyle = "#FDE68A"; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.roundRect(this.px - this.pw / 2, H - 28, this.pw, 12, 6); ctx.fill(); ctx.stroke();
+      for (const b of this.balls) {
+        const bg = ctx.createRadialGradient(b.x - 2, b.y - 2, 1, b.x, b.y, 7.5);
+        bg.addColorStop(0, "#FFFBEB"); bg.addColorStop(0.65, "#FDE68A"); bg.addColorStop(1, "#B45309");
+        ctx.fillStyle = bg; ctx.beginPath(); ctx.arc(b.x, b.y, 7.2, 0, Math.PI * 2); ctx.fill();
+      }
       stepParticles(); if (this.over) overlayEnd("GAME OVER!", `SCORE: ${this.score} • Click Restart or Canvas`);
     }
   };

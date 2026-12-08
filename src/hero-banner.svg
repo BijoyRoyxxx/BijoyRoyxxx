@@ -1,31 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 380" width="100%" fill="none">
   <defs>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4C1D2D"/>
-      <stop offset="50%" stop-color="#9F1239"/>
+      <stop offset="0%" stop-color="#522737"/>
+      <stop offset="35%" stop-color="#9F1239"/>
+      <stop offset="70%" stop-color="#BE123C"/>
       <stop offset="100%" stop-color="#3F232D"/>
     </linearGradient>
 
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="55%" stop-color="#110F13"/>
-      <stop offset="100%" stop-color="#171115"/>
+      <stop offset="50%" stop-color="#110F14"/>
+      <stop offset="100%" stop-color="#161015"/>
     </linearGradient>
 
-    <radialGradient id="centerGlow" cx="50%" cy="46%" r="52%">
-      <stop offset="0%" stop-color="#9F1239" stop-opacity="0.16"/>
-      <stop offset="70%" stop-color="#4C0519" stop-opacity="0.06"/>
+    <radialGradient id="centerGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#9F1239" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#4C0519" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
     </radialGradient>
 
-    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9F1239" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#9F1239" stop-opacity="0"/>
+    <linearGradient id="sparkArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
     </linearGradient>
 
-    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#FAFAFA" fill-opacity="0.06"/>
+    <linearGradient id="titleMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F4F4F5"/>
+      <stop offset="100%" stop-color="#D4D4D8"/>
+    </linearGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9F1239" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#FAFAFA" stroke-opacity="0.035" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.1" fill="#FB7185" fill-opacity="0.16"/>
     </pattern>
 
     <clipPath id="cardClip">
@@ -37,90 +50,122 @@
 
   <g clip-path="url(#cardClip)">
     <rect x="2" y="2" width="1396" height="376" rx="20" fill="url(#bgGrad)"/>
-    <rect x="2" y="2" width="1396" height="376" fill="url(#dotGrid)"/>
+    <rect x="2" y="2" width="1396" height="376" fill="url(#techGrid)"/>
     <rect x="2" y="2" width="1396" height="376" fill="url(#centerGlow)"/>
 
-    <!-- Subtle top hairline scan -->
+    <!-- Geometric Horizon & Center Emblem Rings -->
+    <circle cx="700" cy="176" r="215" stroke="#522737" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 8"/>
+    <circle cx="700" cy="176" r="158" stroke="#9F1239" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- Corner Blueprint Registration Marks -->
+    <path d="M 22 36 V 20 H 38 M 1378 36 V 20 H 1362 M 22 344 V 360 H 38 M 1378 344 V 360 H 1362" stroke="#FB7185" stroke-opacity="0.4" stroke-width="1.4"/>
+
+    <!-- Top Rim Scan -->
     <rect x="-320" y="2" width="320" height="2" fill="url(#sweepGrad)">
-      <animate attributeName="x" values="-320;1420" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="-320;1420" dur="5.8s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Left Architectural Traces -->
-    <path d="M 2 86 H 178 L 218 126 H 352" stroke="#522737" stroke-width="1.3"/>
-    <circle cx="352" cy="126" r="3.5" fill="#FB7185"/>
+    <!-- Left Architectural Circuit Traces -->
+    <path d="M 2 94 H 204 L 244 132 H 362" stroke="#6B2A3E" stroke-width="1.4"/>
+    <circle cx="362" cy="132" r="3.5" fill="#FB7185"/>
     <circle r="3" fill="#FB7185">
-      <animateMotion dur="4.2s" repeatCount="indefinite" path="M 2 86 H 178 L 218 126 H 352"/>
+      <animateMotion dur="3.8s" repeatCount="indefinite" path="M 2 94 H 204 L 244 132 H 362"/>
     </circle>
+    <path d="M 2 288 H 184 L 222 250 H 340" stroke="#3B232D" stroke-width="1.3"/>
+    <circle cx="340" cy="250" r="3" fill="#E11D48"/>
 
-    <path d="M 2 298 H 150 L 194 254 H 330" stroke="#3F232D" stroke-width="1.3"/>
-    <circle cx="330" cy="254" r="3.5" fill="#E11D48"/>
-
-    <!-- Right Architectural Traces -->
-    <path d="M 1398 92 H 1210 L 1168 134 H 1045" stroke="#522737" stroke-width="1.3"/>
-    <circle cx="1045" cy="134" r="3.5" fill="#FDE68A"/>
+    <!-- Right Architectural Circuit Traces -->
+    <path d="M 1398 94 H 1196 L 1156 132 H 1038" stroke="#6B2A3E" stroke-width="1.4"/>
+    <circle cx="1038" cy="132" r="3.5" fill="#FDE68A"/>
     <circle r="3" fill="#FDE68A">
-      <animateMotion dur="4.5s" begin="0.8s" repeatCount="indefinite" path="M 1398 92 H 1210 L 1168 134 H 1045"/>
+      <animateMotion dur="4.2s" begin="0.7s" repeatCount="indefinite" path="M 1398 94 H 1196 L 1156 132 H 1038"/>
     </circle>
+    <path d="M 1398 288 H 1216 L 1178 250 H 1060" stroke="#3B232D" stroke-width="1.3"/>
+    <circle cx="1060" cy="250" r="3" fill="#86EFAC"/>
 
-    <path d="M 1398 290 H 1225 L 1182 248 H 1062" stroke="#3F232D" stroke-width="1.3"/>
-    <circle cx="1062" cy="248" r="3.5" fill="#FB7185"/>
+    <!-- Left Card: Live Proxy Telemetry Widget -->
+    <g transform="translate(52, 108)">
+      <rect width="194" height="160" rx="14" fill="#131116" stroke="#3B232D" stroke-width="1.4"/>
+      <line x1="12" y1="1" x2="182" y2="1" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <path d="M 0 14 A 14 14 0 0 1 14 0 H 180 A 14 14 0 0 1 194 14 V 32 H 0 Z" fill="#19151D"/>
+      <line x1="0" y1="32" x2="194" y2="32" stroke="#3B232D" stroke-width="1"/>
+      <circle cx="18" cy="16" r="3.5" fill="#EF4444"/>
+      <circle cx="31" cy="16" r="3.5" fill="#F59E0B"/>
+      <circle cx="44" cy="16" r="3.5" fill="#22C55E"/>
+      <text x="178" y="20" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#A1A1AA">proxy.zsh</text>
 
-    <!-- Left Terminal Window Card -->
-    <g transform="translate(88, 126)">
-      <rect x="0" y="0" width="138" height="128" rx="14" fill="#141217" stroke="#3B232D" stroke-width="1.4"/>
-      <circle cx="22" cy="20" r="4.5" fill="#EF4444"/>
-      <circle cx="38" cy="20" r="4.5" fill="#F59E0B"/>
-      <circle cx="54" cy="20" r="4.5" fill="#22C55E"/>
-      <text x="22" y="79" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="42" font-weight="800" fill="#FAFAFA">&gt;</text>
-      <text x="52" y="79" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="42" font-weight="800" fill="#FB7185">
-        _<animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
-      </text>
-      <text x="22" y="109" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11.5" fill="#A1A1AA">fullstack.dev</text>
+      <text x="16" y="54" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185">$ shadowpulse</text>
+      <text x="16" y="72" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#E4E4E7">INGRESS p99: <tspan fill="#FDE68A" font-weight="700">42ms</tspan></text>
+
+      <!-- Mini Traffic Sparkline -->
+      <path d="M 16 116 L 42 108 L 68 112 L 94 94 L 120 102 L 146 88 L 176 92 V 124 H 16 Z" fill="url(#sparkArea)"/>
+      <path d="M 16 116 L 42 108 L 68 112 L 94 94 L 120 102 L 146 88 L 176 92" stroke="#FB7185" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="176" cy="92" r="3" fill="#FDE68A"/>
+
+      <rect x="16" y="130" width="162" height="20" rx="5" fill="#0F291E" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="97" y="144" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700" fill="#86EFAC">0 BREAKING DRIFT</text>
     </g>
 
-    <!-- Right Code Card -->
-    <g transform="translate(1174, 126)">
-      <rect x="0" y="0" width="138" height="128" rx="14" fill="#141217" stroke="#3B232D" stroke-width="1.4"/>
-      <circle cx="22" cy="20" r="4.5" fill="#EF4444"/>
-      <circle cx="38" cy="20" r="4.5" fill="#F59E0B"/>
-      <circle cx="54" cy="20" r="4.5" fill="#22C55E"/>
-      <text x="69" y="78" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="34" font-weight="800" fill="#FDE68A">&lt;/&gt;</text>
-      <text x="69" y="109" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11.5" fill="#D4D4D8">shadowpulse</text>
+    <!-- Right Card: AST / Schema Diff Inspector Widget -->
+    <g transform="translate(1154, 108)">
+      <rect width="194" height="160" rx="14" fill="#131116" stroke="#3B232D" stroke-width="1.4"/>
+      <line x1="12" y1="1" x2="182" y2="1" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <path d="M 0 14 A 14 14 0 0 1 14 0 H 180 A 14 14 0 0 1 194 14 V 32 H 0 Z" fill="#19151D"/>
+      <line x1="0" y1="32" x2="194" y2="32" stroke="#3B232D" stroke-width="1"/>
+      <text x="16" y="20" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E4E4E7">schema.diff</text>
+      <circle cx="174" cy="16" r="4" fill="#4ADE80"/>
+
+      <rect x="14" y="44" width="166" height="24" rx="5" fill="#2A111A" stroke="#9F1239" stroke-opacity="0.5"/>
+      <text x="22" y="60" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FDA4AF">- "amt": 1999 (int)</text>
+
+      <rect x="14" y="74" width="166" height="24" rx="5" fill="#0F291E" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="22" y="90" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#86EFAC">+ "amt": 19.99 (num)</text>
+
+      <!-- Clean Shield Icon + Gate Verdict -->
+      <path d="M 24 114 L 31 111 L 38 114 V 121 C 38 126 31 130 31 130 C 31 130 24 126 24 121 Z" fill="#0F291E" stroke="#4ADE80" stroke-width="1.4"/>
+      <path d="M 28 120 L 30.5 122.5 L 34.5 117.5" stroke="#86EFAC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="48" y="124" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FAFAFA">CI GATE READY</text>
+      <text x="16" y="146" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">AST • pgvector • RLS</text>
     </g>
 
     <!-- Center Eyebrow Badge -->
-    <g transform="translate(700, 74)">
-      <rect x="-176" y="-16" width="352" height="32" rx="16" fill="#171319" stroke="#522737" stroke-width="1.2"/>
-      <circle cx="-152" cy="0" r="4" fill="#FB7185">
-        <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+    <g transform="translate(700, 72)">
+      <rect x="-182" y="-16" width="364" height="32" rx="16" fill="#161318" stroke="#522737" stroke-width="1.2"/>
+      <line x1="-166" y1="-15" x2="166" y2="-15" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <circle cx="-158" cy="0" r="4" fill="#FB7185">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2s" repeatCount="indefinite"/>
       </circle>
-      <text x="8" y="4.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8" fill="#E4E4E7">BIJOYROYXXX // PORTFOLIO &amp; SYSTEMS</text>
+      <text x="8" y="4.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#E4E4E7">BIJOYROYXXX // PORTFOLIO &amp; SYSTEMS</text>
     </g>
 
-    <!-- Main Crisp Display Name -->
-    <text x="700" y="180" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="3.5" fill="#FAFAFA">BIJOY ROY</text>
+    <!-- Main Metallic Typography -->
+    <text x="700" y="182" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="4" fill="url(#titleMetal)">BIJOY ROY</text>
 
     <!-- Subtitle -->
-    <text x="700" y="230" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="500" fill="#D4D4D8">
+    <text x="700" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="500" fill="#D4D4D8">
       Full Stack Developer <tspan fill="#FB7185" font-weight="700">•</tspan> AI &amp; Systems Builder
     </text>
 
-    <!-- Clean Metadata Chips (WCAG AAA Contrast) -->
-    <g transform="translate(700, 286)">
+    <!-- Bottom Pill Strip with Top Rim Highlight -->
+    <g transform="translate(700, 290)">
       <g transform="translate(-262, 0)">
-        <rect x="-94" y="-16" width="188" height="32" rx="8" fill="#171319" stroke="#881337" stroke-width="1.2"/>
+        <rect x="-94" y="-17" width="188" height="34" rx="9" fill="#171319" stroke="#881337" stroke-width="1.2"/>
+        <line x1="-84" y1="-16" x2="84" y2="-16" stroke="#FFFFFF" stroke-opacity="0.1"/>
         <text x="0" y="4.5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="600" fill="#FDE68A">ShadowPulse Creator</text>
       </g>
       <g transform="translate(-44, 0)">
-        <rect x="-108" y="-16" width="216" height="32" rx="8" fill="#171319" stroke="#3B232D" stroke-width="1.2"/>
+        <rect x="-108" y="-17" width="216" height="34" rx="9" fill="#171319" stroke="#3B232D" stroke-width="1.2"/>
+        <line x1="-98" y1="-16" x2="98" y2="-16" stroke="#FFFFFF" stroke-opacity="0.08"/>
         <text x="0" y="4.5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#E4E4E7">Next.js / NestJS / TS</text>
       </g>
       <g transform="translate(166, 0)">
-        <rect x="-86" y="-16" width="172" height="32" rx="8" fill="#171319" stroke="#3B232D" stroke-width="1.2"/>
+        <rect x="-86" y="-17" width="172" height="34" rx="9" fill="#171319" stroke="#3B232D" stroke-width="1.2"/>
+        <line x1="-76" y1="-16" x2="76" y2="-16" stroke="#FFFFFF" stroke-opacity="0.08"/>
         <text x="0" y="4.5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#E4E4E7">Python / FastAPI</text>
       </g>
       <g transform="translate(310, 0)">
-        <rect x="-42" y="-16" width="84" height="32" rx="8" fill="#171319" stroke="#3B232D" stroke-width="1.2"/>
+        <rect x="-42" y="-17" width="84" height="34" rx="9" fill="#171319" stroke="#3B232D" stroke-width="1.2"/>
+        <line x1="-32" y1="-16" x2="32" y2="-16" stroke="#FFFFFF" stroke-opacity="0.08"/>
         <text x="0" y="4.5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#D4D4D8">India</text>
       </g>
     </g>

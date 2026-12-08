@@ -334,6 +334,7 @@ def render_svg(state: dict) -> None:
 
         cells_svg.append(
             f'<rect x="{x}" y="{y}" width="96" height="84" rx="11" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+            f'<line x1="{x + 10}" y1="{y + 1.5}" x2="{x + 86}" y2="{y + 1.5}" stroke="#FFFFFF" stroke-opacity="0.08"/>'
         )
         if val == "X":
             cells_svg.append(
@@ -342,7 +343,8 @@ def render_svg(state: dict) -> None:
             )
         elif val == "O":
             cells_svg.append(
-                f'<circle cx="{cx}" cy="{cy}" r="20" stroke="#FB7185" stroke-width="5.5" fill="none"/>'
+                f'<circle cx="{cx}" cy="{cy}" r="22" stroke="#9F1239" stroke-width="8" stroke-opacity="0.35" fill="none"/>'
+                f'<circle cx="{cx}" cy="{cy}" r="20" stroke="#FB7185" stroke-width="5" fill="none"/>'
             )
         else:
             cells_svg.append(

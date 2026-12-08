@@ -180,24 +180,29 @@ def main() -> None:
   <!-- 4 KPI Cards -->
   <g transform="translate(22, 68)">
     <rect width="248" height="74" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="238" y2="1" stroke="#FFFFFF" stroke-opacity="0.09"/>
     <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#A1A1AA">PUBLIC REPOSITORIES</text>
     <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FAFAFA">{public_repos_count}</text>
-    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#86EFAC">ACTIVE</text>
+    <rect x="148" y="42" width="4" height="14" rx="1.5" fill="#522737"/><rect x="155" y="36" width="4" height="20" rx="1.5" fill="#9F1239"/><rect x="162" y="39" width="4" height="17" rx="1.5" fill="#86EFAC"/>
+    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#86EFAC">ACTIVE</text>
   </g>
   <g transform="translate(290, 68)">
     <rect width="248" height="74" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="238" y2="1" stroke="#FFFFFF" stroke-opacity="0.09"/>
     <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#A1A1AA">STARS EARNED</text>
     <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FAFAFA">{total_stars}</text>
-    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FDE68A">★ REPOS</text>
+    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">★ REPOS</text>
   </g>
   <g transform="translate(558, 68)">
     <rect width="248" height="74" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="238" y2="1" stroke="#FFFFFF" stroke-opacity="0.09"/>
     <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#A1A1AA">LANGUAGES DETECTED</text>
     <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FB7185">{lang_count}</text>
-    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#D4D4D8">POLYGLOT</text>
+    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#D4D4D8">POLYGLOT</text>
   </g>
   <g transform="translate(826, 68)">
     <rect width="252" height="74" rx="11" fill="#151217" stroke="#522737" stroke-width="1.2"/>
+    <line x1="10" y1="1" x2="242" y2="1" stroke="#FFFFFF" stroke-opacity="0.09"/>
     <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#A1A1AA">REPO HOMEPAGES</text>
     <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#86EFAC">{live_apps}</text>
     <text x="234" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#D4D4D8">+ shadowpulse.in.net</text>
@@ -205,9 +210,11 @@ def main() -> None:
 
   <!-- Left Panel: Code DNA -->
   <rect x="22" y="158" width="516" height="178" rx="11" fill="#121015" stroke="#3B232D" stroke-width="1.2"/>
+  <line x1="34" y1="159" x2="526" y2="159" stroke="#FFFFFF" stroke-opacity="0.07"/>
   <text x="42" y="185" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#FAFAFA">CODE DNA // PUBLIC REPOSITORIES</text>
   <text x="514" y="185" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">{total_bytes // 1024:,} KB INDEXED</text>
 
+  <rect x="42" y="220" width="472" height="12" rx="6" fill="#231D26"/>
   <g clip-path="url(#barClip)">
     {''.join(bar_rects)}
     <rect x="-120" y="220" width="120" height="12" fill="url(#shimmer)">
@@ -218,6 +225,7 @@ def main() -> None:
 
   <!-- Right Panel: Recently Shipped -->
   <rect x="550" y="158" width="528" height="178" rx="11" fill="#121015" stroke="#3B232D" stroke-width="1.2"/>
+  <line x1="562" y1="159" x2="1066" y2="159" stroke="#FFFFFF" stroke-opacity="0.07"/>
   <text x="568" y="181" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#FAFAFA">RECENTLY PUSHED PUBLIC REPOS</text>
   <text x="1058" y="181" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">LAST PUSHED</text>
   {''.join(recent_svg)}
@@ -266,29 +274,33 @@ def render_uptime_svg(synced_at: str) -> None:
         row = idx // 3
         x = 24 + col * 356
         y = 70 + row * 92
+        bar_w = max(24, min(304, int((1.0 - min(ms, 3000) / 3500.0) * 304)))
         if 200 <= code < 400:
             online_count += 1
             badge_bg, badge_fg, badge_txt = "#0F291E", "#86EFAC", f"{code} OK • {ms}ms"
-            dot_col = "#4ADE80"
+            dot_col, bar_col = "#4ADE80", "#34D399"
         elif code == 503:
             badge_bg, badge_fg, badge_txt = "#2E1C07", "#FDE68A", f"SLEEP 503 • {ms}ms"
-            dot_col = "#FBBF24"
+            dot_col, bar_col, bar_w = "#FBBF24", "#FBBF24", 120
         else:
             badge_bg, badge_fg, badge_txt = "#3A0B19", "#FDA4AF", f"STATUS {code or 'ERR'}"
-            dot_col = "#FB7185"
+            dot_col, bar_col, bar_w = "#FB7185", "#9F1239", 44
 
         cards.append(
             f'<g transform="translate({x}, {y})">'
-            f'<rect width="340" height="76" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>'
+            f'<rect width="340" height="78" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>'
+            f'<line x1="10" y1="1" x2="330" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>'
             f'<circle cx="18" cy="24" r="4.5" fill="{dot_col}"/>'
             f'<text x="31" y="28" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FAFAFA">{html.escape(name)}</text>'
-            f'<text x="18" y="54" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">{html.escape(subtitle)}</text>'
+            f'<text x="18" y="51" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">{html.escape(subtitle)}</text>'
+            f'<rect x="18" y="62" width="304" height="4" rx="2" fill="#231D26"/>'
+            f'<rect x="18" y="62" width="{bar_w}" height="4" rx="2" fill="{bar_col}"/>'
             f'<rect x="206" y="13" width="122" height="22" rx="11" fill="{badge_bg}" stroke="{badge_fg}" stroke-opacity="0.45"/>'
             f'<text x="267" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="{badge_fg}">{badge_txt}</text>'
             f"</g>"
         )
 
-    uptime_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 264" width="100%" fill="none">
+    uptime_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 268" width="100%" fill="none">
   <defs>
     <linearGradient id="upBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B0A0D"/>
@@ -301,7 +313,7 @@ def render_uptime_svg(synced_at: str) -> None:
       <stop offset="100%" stop-color="#3F232D"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="1098" height="262" rx="16" fill="url(#upBg)" stroke="url(#upBorder)" stroke-width="1.4"/>
+  <rect x="1" y="1" width="1098" height="266" rx="16" fill="url(#upBg)" stroke="url(#upBorder)" stroke-width="1.4"/>
   <path d="M 1 17 A 16 16 0 0 1 17 1 H 1083 A 16 16 0 0 1 1099 17 V 50 H 1 Z" fill="#161318"/>
   <line x1="1" y1="50" x2="1099" y2="50" stroke="#3B232D" stroke-width="1"/>
   <circle cx="26" cy="26" r="4.5" fill="#4ADE80">
