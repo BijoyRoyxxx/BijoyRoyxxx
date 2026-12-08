@@ -15,6 +15,18 @@
   <rect x="1" y="1" width="1098" height="180" rx="16" fill="url(#achBg)" stroke="url(#achBorder)" stroke-width="1.4"/>
   <path d="M 1 17 A 16 16 0 0 1 17 1 H 1083 A 16 16 0 0 1 1099 17 V 46 H 1 Z" fill="#161318"/>
   <line x1="1" y1="46" x2="1099" y2="46" stroke="#3B232D" stroke-width="1"/>
+  <path stroke="#FB7185" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round" fill="none">
+    <animate attributeName="d" dur="4.6s" repeatCount="indefinite" values="
+      M 760 23 C 835 10, 910 36, 985 23 C 1025 16, 1055 29, 1076 23;
+      M 760 23 C 835 36, 910 10, 985 23 C 1025 30, 1055 17, 1076 23;
+      M 760 23 C 835 10, 910 36, 985 23 C 1025 16, 1055 29, 1076 23"/>
+  </path>
+  <path stroke="#FDE68A" stroke-opacity="0.78" stroke-width="1" stroke-linecap="round" fill="none">
+    <animate attributeName="d" dur="5.0s" repeatCount="indefinite" values="
+      M 760 23 C 840 13, 915 33, 985 23 C 1025 18, 1055 27, 1076 23;
+      M 760 23 C 840 33, 915 13, 985 23 C 1025 28, 1055 19, 1076 23;
+      M 760 23 C 840 13, 915 33, 985 23 C 1025 18, 1055 27, 1076 23"/>
+  </path>
   <text x="26" y="28" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.1" fill="#FAFAFA">
     INTERACTIVE ECOSYSTEM // DEPLOYED EXPERIENCES &amp; ENGINEERING ARTIFACTS
   </text>

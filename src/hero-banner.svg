@@ -19,6 +19,22 @@
       <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
     </radialGradient>
 
+    <linearGradient id="heroRibbonRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#881337" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#9F1239" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.82"/>
+      <stop offset="82%" stop-color="#9F1239" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#881337" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="heroRibbonGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FDE68A" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#FFFBEB" stop-opacity="0.78"/>
+      <stop offset="78%" stop-color="#FDE68A" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
+    </linearGradient>
+
     <linearGradient id="sparkArea" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FB7185" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
@@ -56,6 +72,41 @@
     <!-- Geometric Horizon & Center Emblem Rings -->
     <circle cx="700" cy="176" r="215" stroke="#522737" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 8"/>
     <circle cx="700" cy="176" r="158" stroke="#9F1239" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- Signature Catmull Elastic Ribbons flowing across the stage behind center typography -->
+    <g>
+      <path stroke="#881337" stroke-opacity="0.24" stroke-width="14" stroke-linecap="round">
+        <animate attributeName="d" dur="6.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
+          M -20 264 C 240 165, 470 330, 700 218 C 930 106, 1160 285, 1420 158;
+          M -20 175 C 240 315, 470 112, 700 226 C 930 335, 1160 120, 1420 245;
+          M -20 264 C 240 165, 470 330, 700 218 C 930 106, 1160 285, 1420 158"/>
+      </path>
+      <path stroke="url(#heroRibbonRose)" stroke-width="4.5" stroke-linecap="round">
+        <animate attributeName="d" dur="6.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
+          M -20 264 C 240 165, 470 330, 700 218 C 930 106, 1160 285, 1420 158;
+          M -20 175 C 240 315, 470 112, 700 226 C 930 335, 1160 120, 1420 245;
+          M -20 264 C 240 165, 470 330, 700 218 C 930 106, 1160 285, 1420 158"/>
+      </path>
+      <path stroke="url(#heroRibbonGold)" stroke-width="1.6" stroke-linecap="round">
+        <animate attributeName="d" dur="6.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
+          M -20 258 C 255 178, 485 316, 700 214 C 915 112, 1145 272, 1420 166;
+          M -20 182 C 255 302, 485 126, 700 222 C 915 322, 1145 134, 1420 236;
+          M -20 258 C 255 178, 485 316, 700 214 C 915 112, 1145 272, 1420 166"/>
+      </path>
+      <!-- Secondary counter-phase elastic ribbon -->
+      <path stroke="#9F1239" stroke-opacity="0.34" stroke-width="2.2" stroke-linecap="round">
+        <animate attributeName="d" dur="7.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
+          M -20 110 C 260 200, 490 65, 700 144 C 910 223, 1150 75, 1420 165;
+          M -20 168 C 260 72, 490 214, 700 132 C 910 58, 1150 198, 1420 104;
+          M -20 110 C 260 200, 490 65, 700 144 C 910 223, 1150 75, 1420 165"/>
+      </path>
+      <circle r="4" fill="#FB7185" fill-opacity="0.85">
+        <animateMotion dur="5.8s" repeatCount="indefinite" path="M -20 264 C 240 165, 470 330, 700 218 C 930 106, 1160 285, 1420 158"/>
+      </circle>
+      <circle r="2.2" fill="#FFFBEB">
+        <animateMotion dur="5.8s" repeatCount="indefinite" path="M -20 264 C 240 165, 470 330, 700 218 C 930 106, 1160 285, 1420 158"/>
+      </circle>
+    </g>
 
     <!-- Corner Blueprint Registration Marks -->
     <path d="M 22 36 V 20 H 38 M 1378 36 V 20 H 1362 M 22 344 V 360 H 38 M 1378 344 V 360 H 1362" stroke="#FB7185" stroke-opacity="0.4" stroke-width="1.4"/>

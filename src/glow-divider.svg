@@ -1,23 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 14" width="100%" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="100%" fill="none">
   <defs>
-    <linearGradient id="rail" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B232D" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#522737" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#9F1239" stop-opacity="0.9"/>
-      <stop offset="75%" stop-color="#522737" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#3B232D" stop-opacity="0"/>
+    <linearGradient id="ribbonMain" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4C0519" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#9F1239" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.98"/>
+      <stop offset="86%" stop-color="#9F1239" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#4C0519" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FB7185" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    <linearGradient id="ribbonAura" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#881337" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#9F1239" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#E11D48" stop-opacity="0.34"/>
+      <stop offset="78%" stop-color="#9F1239" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#881337" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="filamentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#FDE68A" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FFFBEB" stop-opacity="0.95"/>
+      <stop offset="82%" stop-color="#FDE68A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="40" y="6" width="1120" height="1.5" rx="0.75" fill="url(#rail)"/>
-  <rect x="-180" y="5.5" width="180" height="2.5" rx="1.25" fill="url(#pulse)">
-    <animate attributeName="x" values="-180;1220" dur="4.2s" repeatCount="indefinite"/>
-  </rect>
-  <circle cx="600" cy="7" r="2.8" fill="#FB7185">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
+
+  <!-- Wide soft wine aura -->
+  <path stroke="url(#ribbonAura)" stroke-width="11" stroke-linecap="round">
+    <animate attributeName="d" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
+      M 20 18 C 190 5, 360 31, 600 18 C 840 5, 1010 31, 1180 18;
+      M 20 18 C 190 31, 360 5, 600 18 C 840 31, 1010 5, 1180 18;
+      M 20 18 C 190 5, 360 31, 600 18 C 840 5, 1010 31, 1180 18"/>
+  </path>
+
+  <!-- Primary Catmull Elastic Rose Ribbon -->
+  <path id="divRibbonPath" stroke="url(#ribbonMain)" stroke-width="4.2" stroke-linecap="round">
+    <animate attributeName="d" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
+      M 20 18 C 190 5, 360 31, 600 18 C 840 5, 1010 31, 1180 18;
+      M 20 18 C 190 31, 360 5, 600 18 C 840 31, 1010 5, 1180 18;
+      M 20 18 C 190 5, 360 31, 600 18 C 840 5, 1010 31, 1180 18"/>
+  </path>
+
+  <!-- Phase-lagged inner champagne filament (spring-damped core) -->
+  <path stroke="url(#filamentGrad)" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="d" dur="5.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
+      M 20 18 C 210 8, 380 28, 600 18 C 820 8, 990 28, 1180 18;
+      M 20 18 C 210 28, 380 8, 600 18 C 820 28, 990 8, 1180 18;
+      M 20 18 C 210 8, 380 28, 600 18 C 820 8, 990 28, 1180 18"/>
+  </path>
+
+  <!-- Travelling tracer node -->
+  <g>
+    <circle r="6.5" fill="none" stroke="#FDE68A" stroke-opacity="0.55" stroke-width="1.1"/>
+    <circle r="3.2" fill="#FB7185"/>
+    <circle r="1.4" fill="#FFFBEB"/>
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 40 18 C 220 9, 410 27, 600 18 C 790 9, 980 27, 1160 18"/>
+  </g>
 </svg>

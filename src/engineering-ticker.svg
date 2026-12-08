@@ -27,10 +27,23 @@
     <g>
       <animateTransform attributeName="transform" type="translate" from="0 0" to="-980 0" dur="22s" repeatCount="indefinite"/>
       <text x="190" y="33" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#E4E4E7">
-        <tspan fill="#FB7185" font-weight="700">SHADOWPULSE</tspan> API Traffic Mirroring  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FAFAFA" font-weight="700">AutoMend</tspan> LangGraph AST Engine  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FB7185" font-weight="700">RESQNET</tspan> Multilingual Dispatch  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FAFAFA" font-weight="700">CYBERNEXUS</tspan> Trust Intel  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FB7185" font-weight="700">TenderPulse AI</tspan> pgvector RAG  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FAFAFA" font-weight="700">GEO-SHIELD</tspan> TimesFM Forecast  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FB7185" font-weight="700">17 ARCADE GAMES</tspan> + <tspan fill="#FAFAFA" font-weight="700">100 LAB FX</tspan>     <tspan fill="#FB7185" font-weight="700">SHADOWPULSE</tspan> API Traffic Mirroring  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FAFAFA" font-weight="700">AutoMend</tspan> LangGraph AST Engine  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FB7185" font-weight="700">RESQNET</tspan> Multilingual Dispatch
+        <tspan fill="#FB7185" font-weight="700">SHADOWPULSE</tspan> API Traffic Mirroring  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FAFAFA" font-weight="700">AutoMend</tspan> LangGraph AST Engine  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FB7185" font-weight="700">CATMULL ELASTIC RIBBON FX</tspan> Live Across Profile  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FAFAFA" font-weight="700">RESQNET</tspan> Multilingual Dispatch  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FB7185" font-weight="700">CYBERNEXUS</tspan> Trust Intel  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FAFAFA" font-weight="700">TenderPulse AI</tspan> pgvector RAG  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FB7185" font-weight="700">17 ARCADE GAMES</tspan> + <tspan fill="#FAFAFA" font-weight="700">100 LAB FX</tspan>     <tspan fill="#FB7185" font-weight="700">SHADOWPULSE</tspan> API Traffic Mirroring  <tspan fill="#FDE68A">•</tspan>  <tspan fill="#FAFAFA" font-weight="700">AutoMend</tspan> LangGraph AST Engine
       </text>
     </g>
     <rect x="180" y="8" width="36" height="42" fill="url(#tkFadeL)"/>
     <rect x="1048" y="8" width="36" height="42" fill="url(#tkFadeR)"/>
   </g>
+  <!-- Bottom Catmull Elastic Ribbon Rail -->
+  <path stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <animate attributeName="d" dur="4.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
+      M 184 53 C 380 48, 560 56, 740 52 C 900 48, 1000 56, 1082 52;
+      M 184 52 C 380 56, 560 48, 740 53 C 900 56, 1000 48, 1082 53;
+      M 184 53 C 380 48, 560 56, 740 52 C 900 48, 1000 56, 1082 52"/>
+  </path>
+  <path stroke="#FDE68A" stroke-opacity="0.45" stroke-width="0.9" stroke-linecap="round" fill="none">
+    <animate attributeName="d" dur="5.0s" repeatCount="indefinite" values="
+      M 184 52 C 390 50, 570 55, 740 52 C 900 50, 1000 55, 1082 52;
+      M 184 52 C 390 55, 570 50, 740 52 C 900 55, 1000 50, 1082 52;
+      M 184 52 C 390 50, 570 55, 740 52 C 900 50, 1000 55, 1082 52"/>
+  </path>
 </svg>

@@ -25,6 +25,7 @@
 [![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_8_GAMES-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 [![Dev Toolbox](https://img.shields.io/badge/DEV_TOOLBOX-6_UTILITIES-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
 [![Motion Lab](https://img.shields.io/badge/MOTION_LAB-100+_MODULES-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
+[![Catmull Ribbon](https://img.shields.io/badge/CATMULL_RIBBON-LIVE_FX-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?shader=14)
 
 <br/>
 
@@ -33,6 +34,7 @@
 [![3D Arcade](https://img.shields.io/badge/3D_Web_Arcade-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 [![Toolbox](https://img.shields.io/badge/Dev_Toolbox-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
 [![FX Lab](https://img.shields.io/badge/100+_FX_Lab-881337?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
+[![Catmull Ribbon](https://img.shields.io/badge/Catmull_Ribbon-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?shader=14)
 [![Cockpit](https://img.shields.io/badge/Cockpit-27272A?style=flat-square)](#developer-cockpit)
 [![Capabilities](https://img.shields.io/badge/Capabilities-27272A?style=flat-square)](#engineering-capabilities)
 [![Playables](https://img.shields.io/badge/In--README_Games-27272A?style=flat-square)](#interactive-playables)
@@ -205,6 +207,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
 <div align="center">
 
 [![Launch 100+ Lab](https://img.shields.io/badge/MOTION_LAB-EXPLORE_ALL_100-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
+[![Catmull Ribbon #014](https://img.shields.io/badge/FEATURED_%23014-CATMULL_ELASTIC_RIBBON-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?shader=14)
 [![20 Shaders](https://img.shields.io/badge/20_LIVE-SHADERS-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=shader)
 [![20 Motion FX](https://img.shields.io/badge/20_CSS_SVG-MOTION_FX-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=motion)
 <br/>
@@ -212,7 +215,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
 [![20 Web Audio](https://img.shields.io/badge/20_WEB_AUDIO-SYNTHS-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=audio)
 [![20 Micro Tools](https://img.shields.io/badge/20_INTERACTIVE-MICRO_TOOLS-3F3F46?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=widget)
 
-<sub><i>Searchable 100-module playground featuring real-time HiDPI shaders (4D Tesseract, Torus, Boids, Fourier), copyable CSS/SVG animations, stack presets, procedural Web Audio SFX &amp; live dev calculators!</i></sub>
+<sub><i>Signature <b>#014 Catmull Elastic Ribbon</b> FX weaves across all README SVG waves &amp; dividers and follows your cursor across every live GitHub Pages app!</i></sub>
 
 </div>
 
