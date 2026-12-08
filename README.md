@@ -297,14 +297,16 @@
 <a id="crimson-matrix-arena"></a>
 ## 🕹️ Crimson Matrix Arena — *Challenge BijoyAI Live!*
 
+<!-- ARENA_SVG_START -->
 <p align="center">
-  <img src="./src/crimson-arena.svg" alt="Playable Crimson Matrix Arena Board" width="100%" />
+  <img src="https://raw.githubusercontent.com/BijoyRoyxxx/BijoyRoyxxx/main/src/crimson-arena.svg?v=2_2" alt="Playable Crimson Matrix Arena Board" width="100%" />
 </p>
+<!-- ARENA_SVG_END -->
 
 <div align="center">
 
-> **How to play here:** Click a cell → click **"Submit new issue"** → wait ~10s for GitHub Actions to run → refresh!  
-> ⚡ Want **0ms instant play** without opening issues? **[Launch Crimson Matrix 2D in the Web Arcade ↗](https://bijoyroyxxx.github.io/BijoyRoyxxx/)**
+> **How to play here (GitHub Issue mode):** Click a cell → click **"Create"** on the pre-filled Issue → wait ~12s for GitHub Actions to auto-close it → refresh!  
+> ⚡ Want **0ms instant play** right now? **[![Launch Instant Matrix](https://img.shields.io/badge/PLAY_INSTANT_0MS-CRIMSON_MATRIX-E11D48?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)** or **[![Launch 3D Arcade](https://img.shields.io/badge/OR_TRY-3D_CYBER_ARCADE-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)**
 
 <!-- ARENA_CONTROLS_START -->
 | | Col 1 | Col 2 | Col 3 |

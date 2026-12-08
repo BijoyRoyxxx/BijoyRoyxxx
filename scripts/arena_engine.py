@@ -255,11 +255,30 @@ def update_readme_controls(state: dict) -> None:
     if not README_PATH.exists():
         return
     content = README_PATH.read_text(encoding="utf-8")
+
+    # Update cache-busted Arena SVG URL so GitHub Camo immediately shows every new move
+    svg_pattern = re.compile(
+        r"<!-- ARENA_SVG_START -->.*?<!-- ARENA_SVG_END -->",
+        re.DOTALL,
+    )
+    if svg_pattern.search(content):
+        cache_tag = f"{state.get('match_id', 1)}_{state.get('total_moves', 0)}"
+        svg_block = (
+            "<!-- ARENA_SVG_START -->\n"
+            '<p align="center">\n'
+            f'  <img src="https://raw.githubusercontent.com/BijoyRoyxxx/BijoyRoyxxx/main/src/crimson-arena.svg?v={cache_tag}" '
+            'alt="Playable Crimson Matrix Arena Board" width="100%" />\n'
+            "</p>\n"
+            "<!-- ARENA_SVG_END -->"
+        )
+        content = svg_pattern.sub(svg_block, content)
+
     pattern = re.compile(
         r"<!-- ARENA_CONTROLS_START -->.*?<!-- ARENA_CONTROLS_END -->",
         re.DOTALL,
     )
     if not pattern.search(content):
+        README_PATH.write_text(content, encoding="utf-8")
         return
 
     board: list[str] = state.get("board", [""] * 9)

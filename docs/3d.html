@@ -180,6 +180,7 @@
         <div>STATUS: <span class="hud-val" id="hudExtra">READY</span></div>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="pill-btn" id="autoFireBtn">🔥 AUTO-FIRE: ON</button>
         <button class="btn-primary" id="restartBtn">🔄 Restart 3D Run</button>
       </div>
     </div>
@@ -214,12 +215,19 @@
   const hudExtra = document.getElementById("hudExtra");
   const controlsHint = document.getElementById("controlsHint");
   const soundBtn = document.getElementById("soundBtn");
+  const autoFireBtn = document.getElementById("autoFireBtn");
   const restartBtn = document.getElementById("restartBtn");
 
   let activeGame = "tunnel";
   let sfxOn = true;
+  let autoFire = true;
   let audioCtx = null;
   const keys = {};
+
+  autoFireBtn.onclick = () => {
+    autoFire = !autoFire;
+    autoFireBtn.textContent = autoFire ? "🔥 AUTO-FIRE: ON" : "🔥 AUTO-FIRE: OFF";
+  };
 
   function beep(freq = 440, dur = 0.06, type = "triangle", vol = 0.08) {
     if (!sfxOn) return;
@@ -268,12 +276,12 @@
 
   // ==================== 1. SHADOWPULSE 3D TUNNEL RUNNER ====================
   const tunnel = {
-    px: 0, py: 0.45, tx: 0, ty: 0.45, speed: 0.24, score: 0, hp: 3, over: false,
+    px: 0, py: 0.45, tx: 0, ty: 0.45, speed: 0.16, score: 0, hp: 5, over: false,
     zOff: 0, objs: [], bolts: [], stars: [], cd: 0, shake: 0, spawnTick: 0,
     init() {
       this.px = 0; this.py = 0.45; this.tx = 0; this.ty = 0.45;
-      this.speed = 0.23; this.score = 0; this.hp = 3; this.over = false;
-      this.zOff = 0; this.objs = []; this.bolts = []; this.cd = 0; this.shake = 0; this.spawnTick = 12;
+      this.speed = 0.16; this.score = 0; this.hp = 5; this.over = false;
+      this.zOff = 0; this.objs = []; this.bolts = []; this.cd = 0; this.shake = 0; this.spawnTick = 22;
       sparks = [];
       this.stars = Array.from({ length: 65 }, () => ({
         x: (Math.random() - 0.5) * 8,
@@ -283,8 +291,9 @@
       hudTitle.textContent = "SHADOWPULSE 3D TUNNEL";
       hudScore.textContent = "0";
       hudBest.textContent = String(getBest("tunnel"));
-      hudExtra.textContent = "SHIELD ♥♥♥ | WARP 1.0x";
-      controlsHint.textContent = "Steer: Mouse / Touch / WASD / Arrows • Blast Barriers: Space / Click / Tap!";
+      hudExtra.textContent = "SHIELD ♥♥♥♥♥ | WARP 1.0x";
+      controlsHint.textContent = "Steer: Mouse / Touch / WASD / Arrows • Auto-Fire ON (or Space/Click) • Collect Green 200 Orbs!";
+      autoFireBtn.style.display = "inline-block";
     },
     proj(x, y, z) {
       const fov = 440;
@@ -295,50 +304,50 @@
       if (this.over || this.cd > 0) return;
       this.bolts.push({ x: this.px - 0.16, y: this.py, z: 1.5 });
       this.bolts.push({ x: this.px + 0.16, y: this.py, z: 1.5 });
-      this.cd = 10;
-      beep(740, 0.05, "square", 0.05);
+      this.cd = 8;
+      beep(740, 0.04, "square", 0.04);
     },
     step() {
       if (!this.over) {
-        if (keys["ArrowLeft"] || keys["a"] || keys["A"]) this.tx -= 0.085;
-        if (keys["ArrowRight"] || keys["d"] || keys["D"]) this.tx += 0.085;
-        if (keys["ArrowUp"] || keys["w"] || keys["W"]) this.ty -= 0.075;
-        if (keys["ArrowDown"] || keys["s"] || keys["S"]) this.ty += 0.075;
-        if (keys[" "]) this.fire();
+        if (keys["ArrowLeft"] || keys["a"] || keys["A"]) this.tx -= 0.095;
+        if (keys["ArrowRight"] || keys["d"] || keys["D"]) this.tx += 0.095;
+        if (keys["ArrowUp"] || keys["w"] || keys["W"]) this.ty -= 0.085;
+        if (keys["ArrowDown"] || keys["s"] || keys["S"]) this.ty += 0.085;
+        if (keys[" "] || autoFire) this.fire();
 
         this.tx = Math.max(-1.15, Math.min(1.15, this.tx));
         this.ty = Math.max(-0.88, Math.min(0.88, this.ty));
-        this.px += (this.tx - this.px) * 0.18;
-        this.py += (this.ty - this.py) * 0.18;
+        this.px += (this.tx - this.px) * 0.22;
+        this.py += (this.ty - this.py) * 0.22;
         if (this.cd > 0) this.cd--;
 
         this.zOff = (this.zOff + this.speed) % 2.0;
         this.score += 1;
-        this.speed = Math.min(0.52, 0.23 + this.score * 0.00008);
+        this.speed = Math.min(0.35, 0.16 + this.score * 0.000035);
         if (this.score % 10 === 0) {
           hudScore.textContent = String(this.score);
           setBest("tunnel", this.score);
-          hudExtra.textContent = `SHIELD ${"♥".repeat(this.hp)} | WARP ${(this.speed / 0.23).toFixed(1)}x`;
+          hudExtra.textContent = `SHIELD ${"♥".repeat(this.hp)} | WARP ${(this.speed / 0.16).toFixed(1)}x`;
         }
 
         this.spawnTick--;
         if (this.spawnTick <= 0) {
-          const isOrb = Math.random() < 0.34;
-          const destructible = !isOrb && Math.random() < 0.55;
+          const isOrb = Math.random() < 0.45;
+          const destructible = !isOrb && Math.random() < 0.72;
           this.objs.push({
-            x: (Math.random() - 0.5) * 2.0,
-            y: (Math.random() - 0.5) * 1.4,
+            x: (Math.random() - 0.5) * 1.9,
+            y: (Math.random() - 0.5) * 1.3,
             z: 26,
             kind: isOrb ? "orb" : (destructible ? "drift" : "pillar"),
-            r: isOrb ? 0.28 : 0.42,
+            r: isOrb ? 0.34 : 0.36,
             rot: Math.random() * Math.PI
           });
-          this.spawnTick = Math.max(11, Math.floor(28 - this.speed * 30));
+          this.spawnTick = Math.max(20, Math.floor(40 - this.speed * 32));
         }
 
         for (let i = this.bolts.length - 1; i >= 0; i--) {
           const b = this.bolts[i];
-          b.z += 0.95;
+          b.z += 1.05;
           if (b.z > 27) this.bolts.splice(i, 1);
         }
 
@@ -347,12 +356,11 @@
           o.z -= this.speed;
           o.rot += 0.04;
 
-          // Bolt collision for destructible drift blocks
           if (o.kind === "drift") {
             let hit = false;
             for (let j = this.bolts.length - 1; j >= 0; j--) {
               const b = this.bolts[j];
-              if (Math.abs(b.z - o.z) < 1.1 && Math.hypot(b.x - o.x, b.y - o.y) < o.r + 0.18) {
+              if (Math.abs(b.z - o.z) < 1.5 && Math.hypot(b.x - o.x, b.y - o.y) < o.r + 0.32) {
                 this.bolts.splice(j, 1);
                 const [sx, sy] = this.proj(o.x, o.y, Math.max(1, o.z));
                 emit(sx, sy, "#FDE68A", 18);
@@ -370,24 +378,25 @@
 
           if (o.z <= 1.55 && o.z >= 0.75) {
             const dist = Math.hypot(o.x - this.px, o.y - this.py);
-            if (dist < o.r + 0.22) {
+            const hitRad = o.kind === "orb" ? o.r + 0.36 : o.r + 0.14;
+            if (dist < hitRad) {
               const [sx, sy] = this.proj(o.x, o.y, 1.4);
               this.objs.splice(i, 1);
               if (o.kind === "orb") {
                 this.score += 100;
-                if (this.hp < 3) this.hp++;
+                if (this.hp < 5) this.hp++;
                 emit(sx, sy, "#4ADE80", 16);
                 beep(880, 0.09, "sine", 0.09);
               } else {
                 this.hp--;
-                this.shake = 14;
-                emit(sx, sy, "#FB7185", 22);
+                this.shake = 12;
+                emit(sx, sy, "#FB7185", 20);
                 beep(120, 0.2, "sawtooth", 0.12);
                 if (this.hp <= 0) this.over = true;
               }
               hudScore.textContent = String(this.score);
               setBest("tunnel", this.score);
-              hudExtra.textContent = `SHIELD ${"♥".repeat(Math.max(0, this.hp))} | WARP ${(this.speed / 0.23).toFixed(1)}x`;
+              hudExtra.textContent = `SHIELD ${"♥".repeat(Math.max(0, this.hp))} | WARP ${(this.speed / 0.16).toFixed(1)}x`;
               continue;
             }
           }
@@ -539,19 +548,20 @@
       [1,0,0,0,0,2,0,1,0,1],
       [1,1,1,1,1,1,1,1,1,1],
     ],
-    px: 1.5, py: 1.5, ang: 0.4, hp: 5, score: 0, wave: 1, flash: 0, over: false,
+    px: 1.5, py: 1.5, ang: 0.4, hp: 7, score: 0, wave: 1, flash: 0, invuln: 0, over: false,
     enemies: [], zBuf: [],
     init() {
       this.px = 1.5; this.py = 1.5; this.ang = 0.4;
-      this.hp = 5; this.score = 0; this.wave = 1; this.flash = 0; this.over = false;
+      this.hp = 7; this.score = 0; this.wave = 1; this.flash = 0; this.invuln = 0; this.over = false;
       this.zBuf = new Array(W).fill(99);
       sparks = [];
       this.spawnWave();
       hudTitle.textContent = "CRIMSON CITADEL 3D FPS";
       hudScore.textContent = "0";
       hudBest.textContent = String(getBest("fps"));
-      hudExtra.textContent = "HP ♥♥♥♥♥ | WAVE 1";
-      controlsHint.textContent = "Move: W/S • Turn: A/D or Arrows or Mouse Drag • Shoot Drones: Space / Click!";
+      hudExtra.textContent = "HP ♥♥♥♥♥♥♥ | WAVE 1";
+      controlsHint.textContent = "Move: W/S • Turn: A/D, Arrows or Drag • Shoot Drones: Space / Click!";
+      autoFireBtn.style.display = "none";
     },
     spawnWave() {
       this.enemies = [];
@@ -559,7 +569,7 @@
       const cnt = Math.min(spots.length, 2 + this.wave);
       for (let i = 0; i < cnt; i++) {
         const [ex, ey] = spots[i];
-        this.enemies.push({ x: ex, y: ey, hp: 1 + Math.floor(this.wave / 3), hitTimer: 0 });
+        this.enemies.push({ x: ex, y: ey, hp: 1 + Math.floor(this.wave / 4), hitTimer: 0 });
       }
     },
     canWalk(x, y) {
@@ -571,7 +581,6 @@
       this.flash = 6;
       beep(280, 0.08, "sawtooth", 0.09);
       emit(CX, CY + 80, "#FDE68A", 8);
-      // Ray-hit check against centered enemy
       let bestIdx = -1, bestDist = 99;
       for (let i = 0; i < this.enemies.length; i++) {
         const e = this.enemies[i];
@@ -580,7 +589,7 @@
         let diff = Math.atan2(dy, dx) - this.ang;
         while (diff > Math.PI) diff -= Math.PI * 2;
         while (diff < -Math.PI) diff += Math.PI * 2;
-        if (Math.abs(diff) < 0.16 && dist < bestDist && dist < this.zBuf[Math.floor(CX)] + 0.3) {
+        if (Math.abs(diff) < 0.25 && dist < bestDist && dist < this.zBuf[Math.floor(CX)] + 0.45) {
           bestDist = dist; bestIdx = i;
         }
       }
@@ -596,6 +605,7 @@
           beep(680, 0.1, "square", 0.08);
           if (this.enemies.length === 0) {
             this.wave++;
+            if (this.hp < 7) this.hp++;
             this.spawnWave();
           }
           hudExtra.textContent = `HP ${"♥".repeat(this.hp)} | WAVE ${this.wave}`;
@@ -604,7 +614,7 @@
     },
     step() {
       if (!this.over) {
-        const mv = 0.065, rot = 0.05;
+        const mv = 0.072, rot = 0.05;
         if (keys["ArrowLeft"] || keys["a"] || keys["A"]) this.ang -= rot;
         if (keys["ArrowRight"] || keys["d"] || keys["D"]) this.ang += rot;
         const dx = Math.cos(this.ang) * mv, dy = Math.sin(this.ang) * mv;
@@ -618,24 +628,23 @@
         }
         if (keys[" "]) { keys[" "] = false; this.shoot(); }
         if (this.flash > 0) this.flash--;
+        if (this.invuln > 0) this.invuln--;
 
-        // Enemies move slowly toward player
         for (const e of this.enemies) {
           if (e.hitTimer > 0) e.hitTimer--;
           const ex = this.px - e.x, ey = this.py - e.y;
           const dist = Math.hypot(ex, ey);
-          if (dist > 0.55) {
-            const sp = 0.014 + this.wave * 0.002;
+          if (dist > 0.65) {
+            const sp = 0.0085 + this.wave * 0.0012;
             const nx = e.x + (ex / dist) * sp, ny = e.y + (ey / dist) * sp;
             if (this.canWalk(nx, e.y)) e.x = nx;
             if (this.canWalk(e.x, ny)) e.y = ny;
-          } else {
-            if (Math.random() < 0.03) {
-              this.hp--;
-              beep(120, 0.16, "sawtooth", 0.1);
-              hudExtra.textContent = `HP ${"♥".repeat(Math.max(0, this.hp))} | WAVE ${this.wave}`;
-              if (this.hp <= 0) this.over = true;
-            }
+          } else if (this.invuln <= 0) {
+            this.hp--;
+            this.invuln = 48;
+            beep(120, 0.16, "sawtooth", 0.1);
+            hudExtra.textContent = `HP ${"♥".repeat(Math.max(0, this.hp))} | WAVE ${this.wave}`;
+            if (this.hp <= 0) this.over = true;
           }
         }
       }
@@ -756,23 +765,24 @@
   // ==================== 3. CRIMSON CURVEBALL 3D PONG ====================
   const curveball = {
     px: 0, py: 0, pvx: 0, pvy: 0, ax: 0, ay: 0,
-    bx: 0, by: 0, bz: 4, bvx: 0.04, bvy: 0.03, bvz: 0.18, spinX: 0, spinY: 0,
-    score: 0, rally: 0, lives: 3, over: false,
+    bx: 0, by: 0, bz: 4, bvx: 0.03, bvy: 0.025, bvz: 0.13, spinX: 0, spinY: 0,
+    score: 0, rally: 0, lives: 5, over: false,
     init() {
       this.px = 0; this.py = 0; this.pvx = 0; this.pvy = 0; this.ax = 0; this.ay = 0;
-      this.score = 0; this.rally = 0; this.lives = 3; this.over = false;
+      this.score = 0; this.rally = 0; this.lives = 5; this.over = false;
       sparks = [];
       this.serve();
       hudTitle.textContent = "CRIMSON CURVEBALL 3D";
       hudScore.textContent = "0";
       hudBest.textContent = String(getBest("curveball"));
-      hudExtra.textContent = "LIVES ♥♥♥ | RALLY 0";
-      controlsHint.textContent = "Move Mouse / Touch / WASD to Position 3D Paddle • Swipe at Impact to Curve the Ball!";
+      hudExtra.textContent = "LIVES ♥♥♥♥♥ | RALLY 0";
+      controlsHint.textContent = "Move Mouse / Touch / WASD to Position Large 3D Paddle • Swipe at Impact to Curve!";
+      autoFireBtn.style.display = "none";
     },
     serve() {
-      this.bx = 0; this.by = 0; this.bz = 2.5;
-      this.bvx = (Math.random() - 0.5) * 0.07; this.bvy = (Math.random() - 0.5) * 0.05;
-      this.bvz = 0.19; this.spinX = 0; this.spinY = 0; this.rally = 0;
+      this.bx = 0; this.by = 0; this.bz = 2.6;
+      this.bvx = (Math.random() - 0.5) * 0.05; this.bvy = (Math.random() - 0.5) * 0.04;
+      this.bvz = 0.135; this.spinX = 0; this.spinY = 0; this.rally = 0;
     },
     proj(x, y, z) {
       const s = 410 / Math.max(0.8, z + 1.5);
@@ -780,17 +790,16 @@
     },
     step() {
       if (!this.over) {
-        if (keys["ArrowLeft"] || keys["a"] || keys["A"]) { this.pvx = -0.09; this.px += this.pvx; }
-        if (keys["ArrowRight"] || keys["d"] || keys["D"]) { this.pvx = 0.09; this.px += this.pvx; }
-        if (keys["ArrowUp"] || keys["w"] || keys["W"]) { this.pvy = -0.08; this.py += this.pvy; }
-        if (keys["ArrowDown"] || keys["s"] || keys["S"]) { this.pvy = 0.08; this.py += this.pvy; }
-        this.px = Math.max(-1.35, Math.min(1.35, this.px));
-        this.py = Math.max(-0.85, Math.min(0.85, this.py));
+        if (keys["ArrowLeft"] || keys["a"] || keys["A"]) { this.pvx = -0.10; this.px += this.pvx; }
+        if (keys["ArrowRight"] || keys["d"] || keys["D"]) { this.pvx = 0.10; this.px += this.pvx; }
+        if (keys["ArrowUp"] || keys["w"] || keys["W"]) { this.pvy = -0.09; this.py += this.pvy; }
+        if (keys["ArrowDown"] || keys["s"] || keys["S"]) { this.pvy = 0.09; this.py += this.pvy; }
+        this.px = Math.max(-1.25, Math.min(1.25, this.px));
+        this.py = Math.max(-0.78, Math.min(0.78, this.py));
         this.pvx *= 0.82; this.pvy *= 0.82;
 
-        // Ball motion + Magnus curve spin
-        this.bvx += this.spinX * 0.0022;
-        this.bvy += this.spinY * 0.0022;
+        this.bvx += this.spinX * 0.0020;
+        this.bvy += this.spinY * 0.0020;
         this.bx += this.bvx; this.by += this.bvy; this.bz += this.bvz;
 
         if (this.bx > 1.65) { this.bx = 1.65; this.bvx *= -1; beep(340, 0.03); }
@@ -798,25 +807,25 @@
         if (this.by > 1.05) { this.by = 1.05; this.bvy *= -1; beep(340, 0.03); }
         if (this.by < -1.05) { this.by = -1.05; this.bvy *= -1; beep(340, 0.03); }
 
-        // AI back-wall paddle tracking
-        const aiSpeed = 0.058 + Math.min(0.05, this.rally * 0.004);
+        const aiSpeed = 0.036 + Math.min(0.03, this.rally * 0.002);
         this.ax += Math.max(-aiSpeed, Math.min(aiSpeed, this.bx - this.ax));
         this.ay += Math.max(-aiSpeed, Math.min(aiSpeed, this.by - this.ay));
 
-        // Back wall hit (AI at z=14)
         if (this.bz >= 14) {
           this.bz = 14;
-          if (Math.abs(this.bx - this.ax) < 0.56 && Math.abs(this.by - this.ay) < 0.42) {
-            this.bvz = -Math.abs(this.bvz) * 1.03;
-            this.bvx += (this.bx - this.ax) * 0.05;
-            this.bvy += (this.by - this.ay) * 0.05;
+          if (Math.abs(this.bx - this.ax) < 0.46 && Math.abs(this.by - this.ay) < 0.34) {
+            this.bvz = -Math.abs(this.bvz) * 1.02;
+            this.bvx += (this.bx - this.ax) * 0.04;
+            this.bvy += (this.by - this.ay) * 0.04;
             const [sx, sy] = this.proj(this.bx, this.by, this.bz);
             emit(sx, sy, "#FB7185", 10);
             beep(460, 0.06);
           } else {
             this.score += 150;
+            if (this.lives < 5) this.lives++;
             hudScore.textContent = String(this.score);
             setBest("curveball", this.score);
+            hudExtra.textContent = `LIVES ${"♥".repeat(this.lives)} | RALLY 0`;
             const [sx, sy] = this.proj(this.bx, this.by, this.bz);
             emit(sx, sy, "#4ADE80", 22);
             beep(880, 0.14, "sine", 0.1);
@@ -824,15 +833,14 @@
           }
         }
 
-        // Player front plane hit (z=1.5)
         if (this.bz <= 1.5 && this.bvz < 0) {
-          if (Math.abs(this.bx - this.px) < 0.54 && Math.abs(this.by - this.py) < 0.40) {
+          if (Math.abs(this.bx - this.px) < 0.68 && Math.abs(this.by - this.py) < 0.50) {
             this.bz = 1.5;
-            this.bvz = Math.min(0.42, Math.abs(this.bvz) * 1.04);
+            this.bvz = Math.min(0.26, Math.abs(this.bvz) * 1.02);
             this.spinX = this.pvx * 1.3;
             this.spinY = this.pvy * 1.3;
-            this.bvx += (this.bx - this.px) * 0.06;
-            this.bvy += (this.by - this.py) * 0.06;
+            this.bvx += (this.bx - this.px) * 0.045;
+            this.bvy += (this.by - this.py) * 0.045;
             this.rally++;
             this.score += 25 + this.rally * 5;
             hudScore.textContent = String(this.score);
@@ -894,9 +902,9 @@
       ctx.fillStyle = bGrad;
       ctx.beginPath(); ctx.arc(bx, by, br, 0, Math.PI * 2); ctx.fill();
 
-      // Player Translucent 3D Glass Paddle
-      const [px1, py1] = this.proj(this.px - 0.45, this.py - 0.32, 1.5);
-      const [px2, py2] = this.proj(this.px + 0.45, this.py + 0.32, 1.5);
+      // Player Translucent 3D Glass Paddle (larger & easier to catch ball)
+      const [px1, py1] = this.proj(this.px - 0.58, this.py - 0.42, 1.5);
+      const [px2, py2] = this.proj(this.px + 0.58, this.py + 0.42, 1.5);
       ctx.fillStyle = "rgba(251, 113, 133, 0.18)";
       ctx.strokeStyle = "#FDE68A"; ctx.lineWidth = 2.5;
       ctx.fillRect(px1, py1, px2 - px1, py2 - py1);
