@@ -52,8 +52,10 @@
   }
   .pill-link:hover { border-color: var(--wine); background: #27151D; color: #FFFFFF; }
   .stats-row {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px;
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
   }
+  @media (max-width: 820px) { .stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .stats-row { grid-template-columns: 1fr; } }
   .stat-card {
     background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
     padding: 12px 14px; display: flex; flex-direction: column; gap: 4px;
@@ -149,25 +151,30 @@
 <body>
 <div class="shell">
   <header class="topbar">
-    <div class="brand">
-      <div class="pulse-dot"></div>
-      <div>
-        <h1 id="atlasHeading">Bɪᴊᴏʏ Rᴏʏ // 7,026+ Eɴɢɪɴᴇᴇʀɪɴɢ &amp; Dᴇᴠ Uᴛɪʟɪᴛʏ Aᴛʟᴀꜱ</h1>
-        <span>CONVERTERS • CLI / SQL COMMANDS • REGEX / HTTP / WCAG • AI VRAM &amp; CS CALCS • UNICODE / CSS</span>
+    <div class="topbar-row">
+      <div class="brand">
+        <div class="pulse-dot"></div>
+        <div>
+          <h1 id="atlasHeading">Bɪᴊᴏʏ Rᴏʏ // 7,026+ Eɴɢɪɴᴇᴇʀɪɴɢ &amp; Dᴇᴠ Uᴛɪʟɪᴛʏ Aᴛʟᴀꜱ</h1>
+          <span>CONVERTERS • CLI / SQL COMMANDS • REGEX / HTTP / WCAG • AI VRAM &amp; CS CALCS • UNICODE / CSS</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a class="pill-link" href="https://shadowpulse.in.net" target="_blank"><i data-lucide="activity"></i>ShadowPulse</a>
+        <a class="pill-link" href="https://github.com/BijoyRoyxxx/BijoyRoyxxx" target="_blank"><i data-lucide="git-branch"></i>GitHub</a>
       </div>
     </div>
-    <div class="nav-links">
+    <nav class="nav-links">
       <a class="pill-link" href="./index.html"><i data-lucide="gamepad-2"></i>2D Arcade</a>
       <a class="pill-link" href="./3d.html"><i data-lucide="box"></i>3D Arcade</a>
       <a class="pill-link" href="./tools.html"><i data-lucide="wrench"></i>Dev Toolbox</a>
       <a class="pill-link" href="./lab.html"><i data-lucide="flask-conical"></i>100+ FX Lab</a>
+      <a class="pill-link" href="./atlas.html"><i data-lucide="compass"></i>7,026+ Atlas</a>
       <a class="pill-link" href="./terminal.html"><i data-lucide="terminal"></i>Terminal</a>
-      <a class="pill-link" href="./demos.html"><i data-lucide="microscope"></i>Demos</a>
-      <a class="pill-link" href="./algo.html"><i data-lucide="bar-chart-2"></i>Algo</a>
+      <a class="pill-link" href="./demos.html"><i data-lucide="microscope"></i>Live Demos</a>
+      <a class="pill-link" href="./algo.html"><i data-lucide="bar-chart-2"></i>Algo Lab</a>
       <a class="pill-link" href="./resume.html"><i data-lucide="file-text"></i>Resume</a>
-      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank"><i data-lucide="activity"></i>ShadowPulse</a>
-      <a class="pill-link" href="https://github.com/BijoyRoyxxx/BijoyRoyxxx" target="_blank"><i data-lucide="git-branch"></i>GitHub</a>
-    </div>
+    </nav>
   </header>
 
   <section class="stats-row" id="statsRow"></section>

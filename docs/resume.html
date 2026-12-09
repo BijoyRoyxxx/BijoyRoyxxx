@@ -34,6 +34,10 @@
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
     padding: 14px 18px; border-radius: 14px; background: var(--bg1); border: 1px solid var(--border);
   }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .pulse-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--rose); }
+  .brand h1 { font-size: 17px; font-weight: 700; color: var(--text); }
+  .brand span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--muted); }
   .nav-links { display: flex; flex-wrap: wrap; gap: 7px; }
   .pill-link, button.act {
     text-decoration: none; color: var(--soft); background: #1A161C; border: 1px solid var(--border);
@@ -42,23 +46,27 @@
   button.act { background: #881337; border-color: var(--wine-hi); color: #FFFFFF; }
   .sheet {
     background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
-    padding: 28px 30px; display: flex; flex-direction: column; gap: 20px;
+    padding: 32px 34px; display: flex; flex-direction: column; gap: 22px;
     box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
   }
-  .cv-head { border-bottom: 1px solid var(--border); padding-bottom: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  .cv-head { border-bottom: 1px solid var(--border); padding-bottom: 18px; display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 18px; }
+  @media (max-width: 760px) { .cv-head { grid-template-columns: 1fr; } }
   .cv-head h1 { font-size: 28px; font-weight: 800; color: #FAFAFA; }
-  .cv-head p { color: var(--rose); font-weight: 600; margin-top: 4px; font-size: 14px; }
-  .cv-contact { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--soft); line-height: 1.65; }
+  .cv-head p { color: var(--rose); font-weight: 600; margin-top: 5px; font-size: 14px; }
+  .cv-contact { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--soft); line-height: 1.7; text-align: right; }
+  @media (max-width: 760px) { .cv-contact { text-align: left; } }
   .cv-contact a { color: var(--gold); text-decoration: none; }
-  h2 { font-size: 15px; letter-spacing: 0.6px; color: var(--rose); border-bottom: 1px solid #2A1D24; padding-bottom: 6px; margin-bottom: 10px; }
-  .proj { margin-bottom: 12px; break-inside: avoid; }
-  .proj-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 14px; font-weight: 700; color: #FAFAFA; }
+  h2 { font-size: 15px; letter-spacing: 0.6px; color: var(--rose); border-bottom: 1px solid #2A1D24; padding-bottom: 6px; margin-bottom: 12px; }
+  .proj { margin-bottom: 14px; break-inside: avoid; }
+  .proj:last-child { margin-bottom: 0; }
+  .proj-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 14px; font-weight: 700; color: #FAFAFA; }
   .proj-top span { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: var(--gold); font-weight: 500; }
-  .proj p { font-size: 13px; color: var(--soft); line-height: 1.5; margin-top: 4px; }
+  .proj p { font-size: 13px; color: var(--soft); line-height: 1.55; margin-top: 5px; }
   .edu-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 13.5px; color: #FAFAFA; font-weight: 700; }
   .edu-row span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--gold); font-weight: 600; }
-  .edu-sub { font-size: 13px; color: var(--soft); line-height: 1.55; margin-top: 4px; }
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 10px 16px; font-size: 13px; color: var(--soft); line-height: 1.5; }
+  .edu-sub { font-size: 13px; color: var(--soft); line-height: 1.6; margin-top: 6px; }
+  .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; font-size: 13px; color: var(--soft); line-height: 1.55; }
+  @media (max-width: 720px) { .skills-grid { grid-template-columns: 1fr; } }
   .skills-grid strong { color: #FAFAFA; }
   .toast { position: fixed; bottom: 20px; right: 20px; background: #881337; color: #FFF; padding: 9px 14px; border-radius: 9px; font-size: 12px; opacity: 0; pointer-events: none; transition: opacity .2s; }
   .toast.show { opacity: 1; }
@@ -77,20 +85,30 @@
 <body>
 <div class="shell">
   <header class="topbar no-print">
-    <div class="nav-links">
+    <div class="topbar-row">
+      <div class="brand">
+        <div class="pulse-dot"></div>
+        <div>
+          <h1 style="font-size:17px;">Bɪᴊᴏʏ Rᴏʏ // Iɴᴛᴇʀᴀᴄᴛɪᴠᴇ Rᴇꜱᴜᴍᴇ &amp; CV</h1>
+          <span>ADAMAS UNIVERSITY • B.TECH CSE (JULY 2029) • PRINT-READY FORMAT</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button class="act" onclick="window.print()"><i data-lucide="printer"></i>Print / Save PDF</button>
+        <button class="pill-link" id="btnCopyMd"><i data-lucide="clipboard"></i>Copy Markdown CV</button>
+      </div>
+    </div>
+    <nav class="nav-links">
       <a class="pill-link" href="./index.html"><i data-lucide="gamepad-2"></i>2D Arcade</a>
       <a class="pill-link" href="./3d.html"><i data-lucide="box"></i>3D Arcade</a>
       <a class="pill-link" href="./tools.html"><i data-lucide="wrench"></i>Dev Toolbox</a>
       <a class="pill-link" href="./lab.html"><i data-lucide="flask-conical"></i>100+ Lab</a>
       <a class="pill-link" href="./atlas.html"><i data-lucide="compass"></i>7,026+ Atlas</a>
       <a class="pill-link" href="./terminal.html"><i data-lucide="terminal"></i>Terminal</a>
-      <a class="pill-link" href="./demos.html"><i data-lucide="microscope"></i>Demos</a>
-      <a class="pill-link" href="./algo.html"><i data-lucide="bar-chart-2"></i>Algo</a>
-    </div>
-    <div class="nav-links">
-      <button class="act" onclick="window.print()"><i data-lucide="printer"></i>Print / Save PDF</button>
-      <button class="pill-link" id="btnCopyMd"><i data-lucide="clipboard"></i>Copy Markdown CV</button>
-    </div>
+      <a class="pill-link" href="./demos.html"><i data-lucide="microscope"></i>Live Demos</a>
+      <a class="pill-link" href="./algo.html"><i data-lucide="bar-chart-2"></i>Algo Lab</a>
+      <a class="pill-link" href="./resume.html"><i data-lucide="file-text"></i>Resume</a>
+    </nav>
   </header>
 
   <article class="sheet" id="cvSheet">

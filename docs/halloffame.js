@@ -26,7 +26,7 @@
     ["range3d", "Target Range 3D", "bijoy_3d_range3d", "pts"]
   ];
 
-  const nav = document.querySelector(".nav-links");
+  const nav = document.querySelector(".top-actions") || document.querySelector(".nav-links");
   if (!nav) return;
 
   const btn = document.createElement("button");
