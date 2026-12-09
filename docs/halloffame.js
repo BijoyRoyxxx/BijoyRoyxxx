@@ -34,7 +34,7 @@
   btn.id = "hofBtn";
   btn.className = "pill-link";
   btn.style.cursor = "pointer";
-  btn.textContent = "🏆 Hall of Fame";
+  btn.innerHTML = '<i data-lucide="trophy"></i>Hall of Fame';
   nav.insertBefore(btn, nav.firstChild);
 
   const modal = document.createElement("div");
@@ -44,18 +44,19 @@
     <div style="width:100%;max-width:740px;max-height:88vh;overflow-y:auto;background:#151217;border:1px solid #9F1239;border-radius:16px;padding:20px;box-shadow:0 24px 60px rgba(0,0,0,0.75);display:flex;flex-direction:column;gap:14px;color:#FAFAFA;">
       <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #3B232D;padding-bottom:10px;">
         <div>
-          <strong style="font-size:17px;">🏆 17-GAME ARCADE HALL OF FAME</strong>
+          <strong style="font-size:17px;display:flex;align-items:center;"><i data-lucide="trophy" style="width:17px;height:17px;color:#FDE68A;"></i>17-GAME ARCADE HALL OF FAME</strong>
           <div id="hofTotal" style="font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#FDE68A;margin-top:2px;"></div>
         </div>
-        <button id="hofClose" class="pill-link" style="cursor:pointer;">✕ Close</button>
+        <button id="hofClose" class="pill-link" style="cursor:pointer;"><i data-lucide="x"></i>Close</button>
       </div>
       <div id="hofGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:9px;"></div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid #3B232D;padding-top:12px;">
-        <button id="hofCopy" class="btn-primary">📋 Copy Score Summary</button>
-        <a id="hofSubmit" href="#" target="_blank" class="pill-link" style="background:#1D151B;color:#FDE68A;border-color:#881337;">🚀 Post Score on GitHub Issue</a>
+        <button id="hofCopy" class="btn-primary"><i data-lucide="clipboard"></i>Copy Score Summary</button>
+        <a id="hofSubmit" href="#" target="_blank" class="pill-link" style="background:#1D151B;color:#FDE68A;border-color:#881337;"><i data-lucide="send"></i>Post Score on GitHub Issue</a>
       </div>
     </div>`;
   document.body.appendChild(modal);
+  if (window.hydrateIcons) window.hydrateIcons();
 
   function renderModal() {
     let sum = 0;
@@ -77,10 +78,13 @@
     document.getElementById("hofCopy").onclick = async () => {
       try {
         await navigator.clipboard.writeText(`Bijoy's 17-Game Cyber Arcade Total: ${sum} pts\n${summary}`);
-        document.getElementById("hofCopy").textContent = "✅ Copied!";
-        setTimeout(() => { document.getElementById("hofCopy").textContent = "📋 Copy Score Summary"; }, 1600);
+        const cbtn = document.getElementById("hofCopy");
+        cbtn.innerHTML = '<i data-lucide="check"></i>Copied!';
+        if (window.hydrateIcons) window.hydrateIcons();
+        setTimeout(() => { cbtn.innerHTML = '<i data-lucide="clipboard"></i>Copy Score Summary'; if (window.hydrateIcons) window.hydrateIcons(); }, 1600);
       } catch {}
     };
+    if (window.hydrateIcons) window.hydrateIcons();
   }
 
   btn.addEventListener("click", () => { renderModal(); modal.style.display = "flex"; });

@@ -143,20 +143,20 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
             + state["history"]
         )[:4]
         return (
-            f"🔄 **Match #{state['match_id']} initialized by {handle}!**\n\n"
+            f"**[RESET] Match #{state['match_id']} initialized by {handle}.**\n\n"
             "Wait ~10 seconds and refresh your profile (`https://github.com/BijoyRoyxxx`) to see the fresh Crimson Matrix board."
         )
 
     if not upper.startswith("ARENA:MOVE:"):
-        return "⚠️ Unrecognized arena command. Use `ARENA:MOVE:1`..`9` or `ARENA:RESET`."
+        return "**[WARN]** Unrecognized arena command. Use `ARENA:MOVE:1`..`9` or `ARENA:RESET`."
 
     try:
         cell = int(upper.split(":")[-1])
     except ValueError:
-        return "⚠️ Invalid cell number. Choose a cell from `1` to `9`."
+        return "**[WARN]** Invalid cell number. Choose a cell from `1` to `9`."
 
     if not 1 <= cell <= 9:
-        return "⚠️ Cell out of bounds. Choose a cell from `1` to `9`."
+        return "**[WARN]** Cell out of bounds. Choose a cell from `1` to `9`."
 
     if state["status"] != "active":
         state["board"] = [""] * 9
@@ -166,48 +166,48 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
 
     idx = cell - 1
     if state["board"][idx]:
-        return f"⚠️ Cell **[{cell}]** is already occupied with `{state['board'][idx]}`! Pick another empty cell on the README."
+        return f"**[WARN]** Cell **[{cell}]** is already occupied with `{state['board'][idx]}`. Pick another empty cell on the README."
 
     state["board"][idx] = "X"
     state["total_moves"] += 1
-    reply_parts = [f"⚔️ **{handle}** placed `X` on cell **[{cell}]**."]
+    reply_parts = [f"**{handle}** placed `X` on cell **[{cell}]**."]
 
     winner, line = find_winner(state["board"])
     if winner == "X":
         state["challenger_wins"] += 1
         state["status"] = "challenger_win"
         state["winning_line"] = line
-        state["last_event"] = f"🏆 {handle} defeated BijoyAI on Match #{state['match_id']}!"
+        state["last_event"] = f"{handle} defeated BijoyAI on Match #{state['match_id']}."
         state["history"] = (
             [{"player": handle, "action": f"Won on [{cell}]!", "time": today}]
             + state["history"]
         )[:4]
-        reply_parts.append("🏆 **VICTORY!** You cracked the Crimson Matrix!")
+        reply_parts.append("**[VICTORY]** You cracked the Crimson Matrix!")
         return " ".join(reply_parts) + "\n\n[Back to Profile](https://github.com/BijoyRoyxxx)"
 
     if all(state["board"]):
         state["draws"] += 1
         state["status"] = "draw"
-        state["last_event"] = f"🤝 Match #{state['match_id']} ended in a draw ({handle})."
+        state["last_event"] = f"Match #{state['match_id']} ended in a draw ({handle})."
         state["history"] = (
             [{"player": handle, "action": f"Drew on [{cell}]", "time": today}]
             + state["history"]
         )[:4]
-        reply_parts.append("🤝 **DRAW!** Balanced standoff.")
+        reply_parts.append("**[DRAW]** Balanced standoff.")
         return " ".join(reply_parts) + "\n\n[Back to Profile](https://github.com/BijoyRoyxxx)"
 
     ai_idx = pick_ai_move(state["board"])
     state["board"][ai_idx] = "O"
     state["total_moves"] += 1
     ai_cell = ai_idx + 1
-    reply_parts.append(f"🤖 **BijoyAI** countered with `O` on cell **[{ai_cell}]**.")
+    reply_parts.append(f"**BijoyAI** countered with `O` on cell **[{ai_cell}]**.")
 
     winner, line = find_winner(state["board"])
     if winner == "O":
         state["ai_wins"] += 1
         state["status"] = "ai_win"
         state["winning_line"] = line
-        state["last_event"] = f"🛡️ BijoyAI defended Match #{state['match_id']} vs {handle}!"
+        state["last_event"] = f"BijoyAI defended Match #{state['match_id']} vs {handle}."
         state["history"] = (
             [
                 {
@@ -218,11 +218,11 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
             ]
             + state["history"]
         )[:4]
-        reply_parts.append("🛡️ **BijoyAI wins this round!** Click any cell to start the next match.")
+        reply_parts.append("**[AI WIN]** BijoyAI wins this round. Click any cell to start the next match.")
     elif all(state["board"]):
         state["draws"] += 1
         state["status"] = "draw"
-        state["last_event"] = f"🤝 Match #{state['match_id']} ended in a draw ({handle})."
+        state["last_event"] = f"Match #{state['match_id']} ended in a draw ({handle})."
         state["history"] = (
             [
                 {
@@ -233,7 +233,7 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
             ]
             + state["history"]
         )[:4]
-        reply_parts.append("🤝 **DRAW!** Click any cell to start a fresh match.")
+        reply_parts.append("**[DRAW]** Click any cell to start a fresh match.")
     else:
         state["last_event"] = f"{handle} played [{cell}] • BijoyAI played [{ai_cell}] — Your move!"
         state["history"] = (
@@ -246,7 +246,7 @@ def process_issue_action(state: dict, title: str, author: str) -> str:
             ]
             + state["history"]
         )[:4]
-        reply_parts.append("🎯 Board updated on the profile README!")
+        reply_parts.append("Board updated on the profile README.")
 
     return " ".join(reply_parts) + "\n\n[Back to Profile](https://github.com/BijoyRoyxxx)"
 

@@ -4,6 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Bijoy Roy • 7,026+ Developer &amp; Engineering Utility Atlas</title>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="./icons.js"></script>
 <style>
   :root {
     --bg0: #09090B;
@@ -155,16 +157,16 @@
       </div>
     </div>
     <div class="nav-links">
-      <a class="pill-link" href="./index.html">🕹️ 2D Arcade</a>
-      <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
-      <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
-      <a class="pill-link" href="./lab.html">🧪 100+ FX Lab</a>
-      <a class="pill-link" href="./terminal.html">💻 Terminal</a>
-      <a class="pill-link" href="./demos.html">🔬 Demos</a>
-      <a class="pill-link" href="./algo.html">📊 Algo</a>
-      <a class="pill-link" href="./resume.html">📄 Resume</a>
-      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
-      <a class="pill-link" href="https://github.com/BijoyRoyxxx/BijoyRoyxxx" target="_blank">💻 GitHub</a>
+      <a class="pill-link" href="./index.html"><i data-lucide="gamepad-2"></i>2D Arcade</a>
+      <a class="pill-link" href="./3d.html"><i data-lucide="box"></i>3D Arcade</a>
+      <a class="pill-link" href="./tools.html"><i data-lucide="wrench"></i>Dev Toolbox</a>
+      <a class="pill-link" href="./lab.html"><i data-lucide="flask-conical"></i>100+ FX Lab</a>
+      <a class="pill-link" href="./terminal.html"><i data-lucide="terminal"></i>Terminal</a>
+      <a class="pill-link" href="./demos.html"><i data-lucide="microscope"></i>Demos</a>
+      <a class="pill-link" href="./algo.html"><i data-lucide="bar-chart-2"></i>Algo</a>
+      <a class="pill-link" href="./resume.html"><i data-lucide="file-text"></i>Resume</a>
+      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank"><i data-lucide="activity"></i>ShadowPulse</a>
+      <a class="pill-link" href="https://github.com/BijoyRoyxxx/BijoyRoyxxx" target="_blank"><i data-lucide="git-branch"></i>GitHub</a>
     </div>
   </header>
 
@@ -173,11 +175,11 @@
   <div class="controls-bar">
     <div class="cats" id="catBar">
       <button class="cat-btn active" data-cat="all">All Modules</button>
-      <button class="cat-btn" data-cat="conv">⚡ Converters</button>
-      <button class="cat-btn" data-cat="cli">💻 CLI &amp; SQL</button>
-      <button class="cat-btn" data-cat="ref">🔍 Regex, HTTP &amp; WCAG</button>
-      <button class="cat-btn" data-cat="calc">🧠 AI, Math &amp; CS Calcs</button>
-      <button class="cat-btn" data-cat="sym">✨ Symbols &amp; Tokens</button>
+      <button class="cat-btn" data-cat="conv"><i data-lucide="zap"></i>Converters</button>
+      <button class="cat-btn" data-cat="cli"><i data-lucide="terminal"></i>CLI &amp; SQL</button>
+      <button class="cat-btn" data-cat="ref"><i data-lucide="search"></i>Regex, HTTP &amp; WCAG</button>
+      <button class="cat-btn" data-cat="calc"><i data-lucide="cpu"></i>AI, Math &amp; CS Calcs</button>
+      <button class="cat-btn" data-cat="sym"><i data-lucide="sparkles"></i>Symbols &amp; Tokens</button>
     </div>
     <input class="search-box" id="searchBox" type="text" placeholder="Search 7,026 utilities (e.g. pgvector, terraform, promql, sip, clamp)..." />
   </div>
@@ -232,15 +234,16 @@
 
   const catLabels = {
     all: `All (${counts.all.toLocaleString()})`,
-    conv: `⚡ Converters (${counts.conv.toLocaleString()})`,
-    cli: `💻 CLI & SQL (${counts.cli.toLocaleString()})`,
-    ref: `🔍 Regex/HTTP/WCAG (${counts.ref.toLocaleString()})`,
-    calc: `🧠 AI/Math/CS (${counts.calc.toLocaleString()})`,
-    sym: `✨ Icons/Tokens (${counts.sym.toLocaleString()})`
+    conv: `<i data-lucide="zap"></i>Converters (${counts.conv.toLocaleString()})`,
+    cli: `<i data-lucide="terminal"></i>CLI &amp; SQL (${counts.cli.toLocaleString()})`,
+    ref: `<i data-lucide="search"></i>Regex/HTTP/WCAG (${counts.ref.toLocaleString()})`,
+    calc: `<i data-lucide="cpu"></i>AI/Math/CS (${counts.calc.toLocaleString()})`,
+    sym: `<i data-lucide="sparkles"></i>Icons/Tokens (${counts.sym.toLocaleString()})`
   };
   document.querySelectorAll("#catBar .cat-btn").forEach(b => {
-    if (catLabels[b.dataset.cat]) b.textContent = catLabels[b.dataset.cat];
+    if (catLabels[b.dataset.cat]) b.innerHTML = catLabels[b.dataset.cat];
   });
+  if (window.hydrateIcons) window.hydrateIcons();
 
   const toastEl = document.getElementById("toast");
   function showToast(msg) {
@@ -276,8 +279,8 @@
       <span>Showing <strong>${start}–${end}</strong> of <strong>${total.toLocaleString()}</strong> matches (Page ${pages ? curPage : 0}/${pages})</span>
       <div class="pager-btns">
         <button class="pg-btn" data-act="first" ${curPage <= 1 ? "disabled" : ""}>« First</button>
-        <button class="pg-btn" data-act="prev" ${curPage <= 1 ? "disabled" : ""}>◀ Prev</button>
-        <button class="pg-btn" data-act="next" ${curPage >= pages ? "disabled" : ""}>Next ▶</button>
+        <button class="pg-btn" data-act="prev" ${curPage <= 1 ? "disabled" : ""}>Prev</button>
+        <button class="pg-btn" data-act="next" ${curPage >= pages ? "disabled" : ""}>Next</button>
         <button class="pg-btn" data-act="last" ${curPage >= pages ? "disabled" : ""}>Last »</button>
       </div>
     `;
@@ -326,7 +329,7 @@
         <div class="item-title">${esc(it.title)}</div>
         <div class="item-desc">${esc(it.desc)}</div>
         ${bodyHtml}
-        <button class="act-btn">${it.kind === "eval" ? "⚡ Evaluate & Copy Result" : it.kind === "tpl" ? "📋 Copy Command" : "📋 Copy Value"}</button>
+        <button class="act-btn">${it.kind === "eval" ? '<i data-lucide="zap"></i>Evaluate &amp; Copy Result' : it.kind === "tpl" ? '<i data-lucide="clipboard"></i>Copy Command' : '<i data-lucide="clipboard"></i>Copy Value'}</button>
       `;
 
       const btn = card.querySelector("button.act-btn");
@@ -345,6 +348,7 @@
       }
       grid.appendChild(card);
     });
+    if (window.hydrateIcons) window.hydrateIcons();
     if (scrollTop) document.getElementById("topPager").scrollIntoView({ behavior: "smooth", block: "start" });
   }
 

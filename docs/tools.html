@@ -4,6 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Bijoy Roy • Wine-Red Developer Utility Toolbox</title>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="./icons.js"></script>
 <style>
   :root {
     --bg0: #09090B;
@@ -115,33 +117,33 @@
       </div>
     </div>
     <div class="nav-links">
-      <a class="pill-link" href="./index.html">🕹️ 2D Arcade</a>
-      <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
-      <a class="pill-link" href="./lab.html">🧪 100+ FX Lab</a>
-      <a class="pill-link" href="./atlas.html">🧭 7,026+ Atlas</a>
-      <a class="pill-link" href="./terminal.html">💻 Terminal</a>
-      <a class="pill-link" href="./demos.html">🔬 Demos</a>
-      <a class="pill-link" href="./algo.html">📊 Algo</a>
-      <a class="pill-link" href="./resume.html">📄 Resume</a>
-      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
-      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank">💻 GitHub</a>
+      <a class="pill-link" href="./index.html"><i data-lucide="gamepad-2"></i>2D Arcade</a>
+      <a class="pill-link" href="./3d.html"><i data-lucide="box"></i>3D Arcade</a>
+      <a class="pill-link" href="./lab.html"><i data-lucide="flask-conical"></i>100+ FX Lab</a>
+      <a class="pill-link" href="./atlas.html"><i data-lucide="compass"></i>7,026+ Atlas</a>
+      <a class="pill-link" href="./terminal.html"><i data-lucide="terminal"></i>Terminal</a>
+      <a class="pill-link" href="./demos.html"><i data-lucide="microscope"></i>Demos</a>
+      <a class="pill-link" href="./algo.html"><i data-lucide="bar-chart-2"></i>Algo</a>
+      <a class="pill-link" href="./resume.html"><i data-lucide="file-text"></i>Resume</a>
+      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank"><i data-lucide="activity"></i>ShadowPulse</a>
+      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank"><i data-lucide="git-branch"></i>GitHub</a>
     </div>
   </header>
 
   <nav class="tabs">
-    <button class="tab active" data-tool="json"><strong>⚡ JSON &amp; Contract Diff</strong><small>SHADOWPULSE-STYLE DIFF</small></button>
-    <button class="tab" data-tool="jwt"><strong>🔐 JWT Token Inspector</strong><small>HEADER • PAYLOAD • EXP</small></button>
-    <button class="tab" data-tool="regex"><strong>🔎 Regex &amp; PII Tester</strong><small>LIVE MATCH HIGHLIGHT</small></button>
-    <button class="tab" data-tool="hash"><strong>🛡️ SHA-256 &amp; Base64</strong><small>WEBCRYPTO ENCODER</small></button>
-    <button class="tab" data-tool="badge"><strong>🏷️ Wine-Red Badge Maker</strong><small>SHIELDS.IO MARKDOWN</small></button>
-    <button class="tab" data-tool="time"><strong>⏱️ Epoch &amp; Cron Helper</strong><small>UTC / IST / CRON</small></button>
-    <button class="tab" data-tool="http"><strong>🌐 HTTP Request Probe</strong><small>LIVE FETCH + RTT MS</small></button>
-    <button class="tab" data-tool="md"><strong>📝 Markdown Studio</strong><small>LIVE PREVIEW + EXPORT</small></button>
+    <button class="tab active" data-tool="json"><strong><i data-lucide="zap"></i>JSON &amp; Contract Diff</strong><small>SHADOWPULSE-STYLE DIFF</small></button>
+    <button class="tab" data-tool="jwt"><strong><i data-lucide="key-round"></i>JWT Token Inspector</strong><small>HEADER • PAYLOAD • EXP</small></button>
+    <button class="tab" data-tool="regex"><strong><i data-lucide="search"></i>Regex &amp; PII Tester</strong><small>LIVE MATCH HIGHLIGHT</small></button>
+    <button class="tab" data-tool="hash"><strong><i data-lucide="shield-check"></i>SHA-256 &amp; Base64</strong><small>WEBCRYPTO ENCODER</small></button>
+    <button class="tab" data-tool="badge"><strong><i data-lucide="tag"></i>Wine-Red Badge Maker</strong><small>SHIELDS.IO MARKDOWN</small></button>
+    <button class="tab" data-tool="time"><strong><i data-lucide="clock"></i>Epoch &amp; Cron Helper</strong><small>UTC / IST / CRON</small></button>
+    <button class="tab" data-tool="http"><strong><i data-lucide="globe"></i>HTTP Request Probe</strong><small>LIVE FETCH + RTT MS</small></button>
+    <button class="tab" data-tool="md"><strong><i data-lucide="pen-tool"></i>Markdown Studio</strong><small>LIVE PREVIEW + EXPORT</small></button>
   </nav>
 
   <!-- 1. JSON & CONTRACT DIFF -->
   <section class="card active" id="tool-json">
-    <h2>⚡ JSON Formatter &amp; API Contract Drift Diff</h2>
+    <h2><i data-lucide="zap"></i>JSON Formatter &amp; API Contract Drift Diff</h2>
     <div class="grid-2">
       <div>
         <label>PRODUCTION PAYLOAD (JSON A)</label>
@@ -165,25 +167,25 @@
       </div>
     </div>
     <div class="btn-row">
-      <button class="act" id="btnDiff">🔍 Detect Contract Drift</button>
-      <button class="sec" id="btnFmt">✨ Format Both</button>
-      <button class="sec" id="btnMin">📦 Minify JSON A</button>
+      <button class="act" id="btnDiff"><i data-lucide="search"></i>Detect Contract Drift</button>
+      <button class="sec" id="btnFmt"><i data-lucide="code-2"></i>Format Both</button>
+      <button class="sec" id="btnMin"><i data-lucide="minimize-2"></i>Minify JSON A</button>
     </div>
     <div class="out-box" id="jsonOut">Click "Detect Contract Drift" to inspect key, value, and type differences.</div>
   </section>
 
   <!-- 2. JWT INSPECTOR -->
   <section class="card" id="tool-jwt">
-    <h2>🔐 Client-Side JWT Token Decoder</h2>
+    <h2><i data-lucide="key-round"></i>Client-Side JWT Token Decoder</h2>
     <label>PASTE JWT (NEVER LEAVES YOUR BROWSER)</label>
     <textarea id="jwtIn" style="min-height:90px;">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJCaWpveVJveXh4eCIsInJvbGUiOiJGdWxsU3RhY2tBSV9EZXZlbG9wZXIiLCJmbGFnc2hpcCI6IlNoYWRvd1B1bHNlIiwiaWF0IjoxNzk2NzAwMDAwLCJleHAiOjE4OTY3MDAwMDB9.signature_placeholder</textarea>
-    <div class="btn-row"><button class="act" id="btnJwt">🔓 Decode JWT</button></div>
+    <div class="btn-row"><button class="act" id="btnJwt"><i data-lucide="unlock"></i>Decode JWT</button></div>
     <div class="out-box" id="jwtOut"></div>
   </section>
 
   <!-- 3. REGEX & PII TESTER -->
   <section class="card" id="tool-regex">
-    <h2>🔎 Regex &amp; PII Redaction Tester</h2>
+    <h2><i data-lucide="search"></i>Regex &amp; PII Redaction Tester</h2>
     <div class="grid-2">
       <div><label>REGEX PATTERN</label><input type="text" id="rxPat" value="\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b|\b4[0-9]{12}(?:[0-9]{3})?\b" /></div>
       <div><label>FLAGS</label><input type="text" id="rxFlags" value="g" /></div>
@@ -191,27 +193,27 @@
     <label>SAMPLE PAYLOAD TEXT</label>
     <textarea id="rxText" style="min-height:110px;">Contact broy12345joy@gmail.com or test card 4111111111111111 via ShadowPulse API gateway.</textarea>
     <div class="btn-row">
-      <button class="act" id="btnRx">🔎 Test Matches</button>
-      <button class="sec" id="btnScrub">🛡️ Mask Matches ([REDACTED])</button>
+      <button class="act" id="btnRx"><i data-lucide="search"></i>Test Matches</button>
+      <button class="sec" id="btnScrub"><i data-lucide="shield-check"></i>Mask Matches ([REDACTED])</button>
     </div>
     <div class="out-box" id="rxOut"></div>
   </section>
 
   <!-- 4. SHA-256 & BASE64 -->
   <section class="card" id="tool-hash">
-    <h2>🛡️ WebCrypto SHA-256 Hash &amp; Base64 Encoder</h2>
+    <h2><i data-lucide="shield-check"></i>WebCrypto SHA-256 Hash &amp; Base64 Encoder</h2>
     <label>INPUT STRING</label>
     <textarea id="hashIn" style="min-height:100px;">ShadowPulse — Mirror live traffic. Catch contract drift.</textarea>
     <div class="btn-row">
-      <button class="act" id="btnHash">🔐 Compute SHA-256 + Base64</button>
-      <button class="sec" id="btnB64Dec">📥 Decode Base64 Input</button>
+      <button class="act" id="btnHash"><i data-lucide="lock"></i>Compute SHA-256 + Base64</button>
+      <button class="sec" id="btnB64Dec"><i data-lucide="download"></i>Decode Base64 Input</button>
     </div>
     <div class="out-box" id="hashOut"></div>
   </section>
 
   <!-- 5. BADGE MAKER -->
   <section class="card" id="tool-badge">
-    <h2>🏷️ Wine-Red GitHub Badge Generator</h2>
+    <h2><i data-lucide="tag"></i>Wine-Red GitHub Badge Generator</h2>
     <div class="grid-2">
       <div><label>LEFT LABEL</label><input type="text" id="bLabel" value="SHADOWPULSE" /></div>
       <div><label>RIGHT MESSAGE</label><input type="text" id="bMsg" value="LIVE_APP" /></div>
@@ -219,7 +221,7 @@
       <div><label>LINK URL</label><input type="text" id="bUrl" value="https://shadowpulse.in.net" /></div>
     </div>
     <div class="btn-row">
-      <button class="act" id="btnBadge">🏷️ Generate Badge &amp; Copy Markdown</button>
+      <button class="act" id="btnBadge"><i data-lucide="tag"></i>Generate Badge &amp; Copy Markdown</button>
     </div>
     <div id="badgePreview" style="padding:10px;background:#0A0205;border-radius:10px;border:1px solid #4C0519;"></div>
     <div class="out-box" id="badgeOut"></div>
@@ -227,12 +229,12 @@
 
   <!-- 6. EPOCH & CRON -->
   <section class="card" id="tool-time">
-    <h2>⏱️ Unix Epoch ↔ UTC / IST Converter &amp; Cron Cheat Sheet</h2>
+    <h2><i data-lucide="clock"></i>Unix Epoch ↔ UTC / IST Converter &amp; Cron Cheat Sheet</h2>
     <div class="grid-2">
       <div><label>UNIX TIMESTAMP (SECONDS OR MS)</label><input type="text" id="tsIn" /></div>
-      <div style="display:flex;align-items:flex-end;"><button class="act" id="btnTsNow">⏱️ Load Current Timestamp</button></div>
+      <div style="display:flex;align-items:flex-end;"><button class="act" id="btnTsNow"><i data-lucide="clock"></i>Load Current Timestamp</button></div>
     </div>
-    <div class="btn-row"><button class="act" id="btnTsConv">🔄 Convert Timestamp</button></div>
+    <div class="btn-row"><button class="act" id="btnTsConv"><i data-lucide="refresh-cw"></i>Convert Timestamp</button></div>
     <div class="out-box" id="tsOut"></div>
     <div class="out-box">COMMON GITHUB ACTIONS CRON SCHEDULES:
 • "0 */6 * * *"  → Every 6 hours (Used by Bijoy's Live Telemetry HUD)
@@ -243,7 +245,7 @@
 
   <!-- 7. HTTP REQUEST PROBE -->
   <section class="card" id="tool-http">
-    <h2>🌐 Live Browser HTTP / REST Request Probe</h2>
+    <h2><i data-lucide="globe"></i>Live Browser HTTP / REST Request Probe</h2>
     <div class="grid-2">
       <div><label>HTTP METHOD</label><select id="httpMethod"><option value="GET">GET</option><option value="POST">POST</option><option value="PUT">PUT</option><option value="PATCH">PATCH</option><option value="DELETE">DELETE</option></select></div>
       <div><label>TARGET CORS-ENABLED URL</label><input type="text" id="httpUrl" value="https://api.github.com/users/BijoyRoyxxx" /></div>
@@ -252,13 +254,13 @@
       <div><label>REQUEST HEADERS (JSON)</label><textarea id="httpHdrs" style="min-height:90px;">{"Accept": "application/json"}</textarea></div>
       <div><label>REQUEST BODY (POST/PUT/PATCH ONLY)</label><textarea id="httpBody" style="min-height:90px;">{"ping": true}</textarea></div>
     </div>
-    <div class="btn-row"><button class="act" id="btnHttpSend">🌐 Send Live Request</button></div>
+    <div class="btn-row"><button class="act" id="btnHttpSend"><i data-lucide="send"></i>Send Live Request</button></div>
     <div class="out-box" id="httpOut">Click "Send Live Request" to inspect status code, RTT latency ms, headers, and formatted JSON response.</div>
   </section>
 
   <!-- 8. MARKDOWN STUDIO -->
   <section class="card" id="tool-md">
-    <h2>📝 Live Markdown Previewer &amp; Exporter</h2>
+    <h2><i data-lucide="pen-tool"></i>Live Markdown Previewer &amp; Exporter</h2>
     <div class="grid-2">
       <div>
         <label>MARKDOWN SOURCE</label>
@@ -275,7 +277,7 @@
       </div>
     </div>
     <div class="btn-row">
-      <button class="act" id="btnMdCopy">📋 Copy Markdown Source</button>
+      <button class="act" id="btnMdCopy"><i data-lucide="clipboard"></i>Copy Markdown Source</button>
     </div>
   </section>
 </div>
@@ -316,15 +318,15 @@
     try {
       const a = JSON.parse(jsonA.value), b = JSON.parse(jsonB.value);
       const d = diffObjs(a, b);
-      jsonOut.innerHTML = d.length ? d.join("\n") : '<span class="diff-add">✅ 0 Contract Drift — Payloads match identically!</span>';
-    } catch (e) { jsonOut.textContent = "❌ JSON Parse Error: " + e.message; }
+      jsonOut.innerHTML = d.length ? d.join("\n") : '<span class="diff-add">[PASS] 0 Contract Drift — Payloads match identically.</span>';
+    } catch (e) { jsonOut.textContent = "[ERROR] JSON Parse Error: " + e.message; }
   };
   document.getElementById("btnFmt").onclick = () => {
-    try { jsonA.value = JSON.stringify(JSON.parse(jsonA.value), null, 2); jsonB.value = JSON.stringify(JSON.parse(jsonB.value), null, 2); jsonOut.textContent = "✅ Formatted both JSON payloads."; }
-    catch (e) { jsonOut.textContent = "❌ JSON Error: " + e.message; }
+    try { jsonA.value = JSON.stringify(JSON.parse(jsonA.value), null, 2); jsonB.value = JSON.stringify(JSON.parse(jsonB.value), null, 2); jsonOut.textContent = "[OK] Formatted both JSON payloads."; }
+    catch (e) { jsonOut.textContent = "[ERROR] JSON Error: " + e.message; }
   };
   document.getElementById("btnMin").onclick = () => {
-    try { jsonOut.textContent = JSON.stringify(JSON.parse(jsonA.value)); } catch (e) { jsonOut.textContent = "❌ JSON Error: " + e.message; }
+    try { jsonOut.textContent = JSON.stringify(JSON.parse(jsonA.value)); } catch (e) { jsonOut.textContent = "[ERROR] JSON Error: " + e.message; }
   };
   document.getElementById("btnDiff").click();
 
@@ -342,10 +344,10 @@
       let expNote = "No 'exp' claim present.";
       if (payload.exp) {
         const ms = payload.exp * 1000, diff = ms - Date.now();
-        expNote = diff > 0 ? `✅ Valid until ${new Date(ms).toISOString()} (${Math.floor(diff / 86400000)}d remaining)` : `❌ EXPIRED at ${new Date(ms).toISOString()}`;
+        expNote = diff > 0 ? `[VALID] Valid until ${new Date(ms).toISOString()} (${Math.floor(diff / 86400000)}d remaining)` : `[EXPIRED] EXPIRED at ${new Date(ms).toISOString()}`;
       }
       document.getElementById("jwtOut").textContent = `HEADER:\n${JSON.stringify(header, null, 2)}\n\nPAYLOAD:\n${JSON.stringify(payload, null, 2)}\n\nEXPIRY CHECK:\n${expNote}`;
-    } catch (e) { document.getElementById("jwtOut").textContent = "❌ Invalid JWT: " + e.message; }
+    } catch (e) { document.getElementById("jwtOut").textContent = "[ERROR] Invalid JWT: " + e.message; }
   }
   document.getElementById("btnJwt").onclick = decodeJwt;
   decodeJwt();
@@ -356,12 +358,12 @@
     try {
       const re = new RegExp(rxPat.value, rxFlags.value);
       const matches = [...rxText.value.matchAll(re.global ? re : new RegExp(rxPat.value, rxFlags.value + "g"))];
-      rxOut.textContent = matches.length ? `✅ Found ${matches.length} match(es):\n` + matches.map((m, i) => `  [${i + 1}] "${m[0]}" at index ${m.index}`).join("\n") : "No matches found.";
-    } catch (e) { rxOut.textContent = "❌ Regex Error: " + e.message; }
+      rxOut.textContent = matches.length ? `[MATCH] Found ${matches.length} match(es):\n` + matches.map((m, i) => `  [${i + 1}] "${m[0]}" at index ${m.index}`).join("\n") : "No matches found.";
+    } catch (e) { rxOut.textContent = "[ERROR] Regex Error: " + e.message; }
   };
   document.getElementById("btnScrub").onclick = () => {
-    try { const re = new RegExp(rxPat.value, rxFlags.value); rxOut.textContent = "🛡️ SCRUBBED OUTPUT:\n" + rxText.value.replace(re, "[REDACTED]"); }
-    catch (e) { rxOut.textContent = "❌ Regex Error: " + e.message; }
+    try { const re = new RegExp(rxPat.value, rxFlags.value); rxOut.textContent = "[REDACTED OUTPUT]\n" + rxText.value.replace(re, "[REDACTED]"); }
+    catch (e) { rxOut.textContent = "[ERROR] Regex Error: " + e.message; }
   };
   document.getElementById("btnRx").click();
 
@@ -378,7 +380,7 @@
   document.getElementById("btnHash").onclick = computeHashes;
   document.getElementById("btnB64Dec").onclick = () => {
     try { hashOut.textContent = "DECODED UTF-8:\n" + new TextDecoder().decode(Uint8Array.from(atob(hashIn.value.trim()), c => c.charCodeAt(0))); }
-    catch (e) { hashOut.textContent = "❌ Base64 Decode Error: " + e.message; }
+    catch (e) { hashOut.textContent = "[ERROR] Base64 Decode Error: " + e.message; }
   };
   computeHashes();
 
@@ -396,7 +398,7 @@
   }
   document.getElementById("btnBadge").onclick = async () => {
     const md = renderBadge();
-    try { await navigator.clipboard.writeText(md); document.getElementById("badgeOut").textContent = md + "\n\n✅ Copied to clipboard!"; } catch {}
+    try { await navigator.clipboard.writeText(md); document.getElementById("badgeOut").textContent = md + "\n\n[COPIED] Copied to clipboard."; } catch {}
   };
   renderBadge();
 
@@ -404,7 +406,7 @@
   const tsIn = document.getElementById("tsIn"), tsOut = document.getElementById("tsOut");
   function convTs() {
     const raw = Number(tsIn.value.trim());
-    if (Number.isNaN(raw)) { tsOut.textContent = "❌ Enter a numeric Unix timestamp."; return; }
+    if (Number.isNaN(raw)) { tsOut.textContent = "[ERROR] Enter a numeric Unix timestamp."; return; }
     const ms = raw > 1e11 ? raw : raw * 1000;
     const d = new Date(ms);
     const ist = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "full", timeStyle: "long" }).format(d);
@@ -419,7 +421,7 @@
     const m = document.getElementById("httpMethod").value;
     const u = document.getElementById("httpUrl").value.trim();
     const out = document.getElementById("httpOut");
-    if (!/^https?:\/\//i.test(u)) { out.textContent = "❌ Enter a valid http:// or https:// URL."; return; }
+    if (!/^https?:\/\//i.test(u)) { out.textContent = "[ERROR] Enter a valid http:// or https:// URL."; return; }
     out.textContent = `Fetching ${m} ${u}...`;
     const t0 = performance.now();
     try {
@@ -433,7 +435,7 @@
       try { fmt = JSON.stringify(JSON.parse(raw), null, 2); } catch {}
       out.textContent = `HTTP ${resp.status} ${resp.statusText} • RTT ${ms} ms\n\n${fmt.slice(0, 3500)}`;
     } catch (e) {
-      out.textContent = `⚠️ Request failed or blocked by browser CORS policy (${e.message}). Public CORS APIs like api.github.com work directly.`;
+      out.textContent = `[WARN] Request failed or blocked by browser CORS policy (${e.message}). Public CORS APIs like api.github.com work directly.`;
     }
   };
 
@@ -456,7 +458,7 @@
   }
   mdIn.addEventListener("input", renderMd);
   document.getElementById("btnMdCopy").onclick = async () => {
-    try { await navigator.clipboard.writeText(mdIn.value); document.getElementById("btnMdCopy").textContent = "✅ Copied!"; setTimeout(() => { document.getElementById("btnMdCopy").textContent = "📋 Copy Markdown Source"; }, 1500); } catch {}
+    try { await navigator.clipboard.writeText(mdIn.value); document.getElementById("btnMdCopy").innerHTML = '<i data-lucide="check"></i>Copied!'; if (window.hydrateIcons) window.hydrateIcons(); setTimeout(() => { document.getElementById("btnMdCopy").innerHTML = '<i data-lucide="clipboard"></i>Copy Markdown Source'; if (window.hydrateIcons) window.hydrateIcons(); }, 1500); } catch {}
   };
   renderMd();
 })();

@@ -152,7 +152,7 @@ def main() -> None:
             f'<circle cx="580" cy="{ry - 4}" r="4" fill="{color}"/>'
             f'<text x="592" y="{ry}" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#FAFAFA">{name}</text>'
             f'<text x="872" y="{ry}" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#D4D4D8">{html.escape(lang)}</text>'
-            f'<text x="955" y="{ry}" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FDE68A">★ {stars}</text>'
+            f'<text x="955" y="{ry}" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#FDE68A">{stars} stars</text>'
             f'<text x="1044" y="{ry}" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">{pushed}</text>'
         )
 
@@ -207,7 +207,7 @@ def main() -> None:
     <line x1="10" y1="1" x2="238" y2="1" stroke="#FFFFFF" stroke-opacity="0.09"/>
     <text x="18" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#A1A1AA">STARS EARNED</text>
     <text x="18" y="57" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FAFAFA">{total_stars}</text>
-    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">★ REPOS</text>
+    <text x="230" y="55" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">STARS</text>
   </g>
   <g transform="translate(558, 68)">
     <rect width="248" height="74" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>

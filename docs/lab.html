@@ -4,6 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Bijoy Roy • 100+ Motion Graphics, Shaders &amp; Interactive Lab</title>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="./icons.js"></script>
 <style>
   :root {
     --bg0: #09090B;
@@ -168,16 +170,16 @@
       </div>
     </div>
     <div class="nav-links">
-      <a class="pill-link" href="./index.html">🕹️ 2D Arcade</a>
-      <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
-      <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
-      <a class="pill-link" href="./atlas.html">🧭 7,026+ Atlas</a>
-      <a class="pill-link" href="./terminal.html">💻 Terminal</a>
-      <a class="pill-link" href="./demos.html">🔬 Demos</a>
-      <a class="pill-link" href="./algo.html">📊 Algo</a>
-      <a class="pill-link" href="./resume.html">📄 Resume</a>
-      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
-      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank">💻 GitHub</a>
+      <a class="pill-link" href="./index.html"><i data-lucide="gamepad-2"></i>2D Arcade</a>
+      <a class="pill-link" href="./3d.html"><i data-lucide="box"></i>3D Arcade</a>
+      <a class="pill-link" href="./tools.html"><i data-lucide="wrench"></i>Dev Toolbox</a>
+      <a class="pill-link" href="./atlas.html"><i data-lucide="compass"></i>7,026+ Atlas</a>
+      <a class="pill-link" href="./terminal.html"><i data-lucide="terminal"></i>Terminal</a>
+      <a class="pill-link" href="./demos.html"><i data-lucide="microscope"></i>Demos</a>
+      <a class="pill-link" href="./algo.html"><i data-lucide="bar-chart-2"></i>Algo</a>
+      <a class="pill-link" href="./resume.html"><i data-lucide="file-text"></i>Resume</a>
+      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank"><i data-lucide="activity"></i>ShadowPulse</a>
+      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank"><i data-lucide="git-branch"></i>GitHub</a>
     </div>
   </header>
 
@@ -186,8 +188,8 @@
     <div class="stage-head">
       <div>LIVE STAGE: <strong id="stageTitle">#01 Orbital Warp Grid</strong> <span id="stageSub" style="color:#A1A1AA;">— Interactive 60 FPS HiDPI Shader Stage (Move mouse over canvas)</span></div>
       <div style="display:flex;gap:8px;">
-        <button class="cat-btn" id="btnPrevFx">◀ Prev FX</button>
-        <button class="cat-btn active" id="btnNextFx">Next FX ▶</button>
+        <button class="cat-btn" id="btnPrevFx">Prev FX</button>
+        <button class="cat-btn active" id="btnNextFx">Next FX</button>
       </div>
     </div>
     <div class="canvas-box">
@@ -199,11 +201,11 @@
   <div class="controls-bar">
     <div class="cats">
       <button class="cat-btn active" data-cat="all">All 100 Modules</button>
-      <button class="cat-btn" data-cat="shader">🎨 20 Live Shaders</button>
-      <button class="cat-btn" data-cat="motion">✨ 20 CSS/SVG FX</button>
-      <button class="cat-btn" data-cat="snippet">⚡ 20 Code Presets</button>
-      <button class="cat-btn" data-cat="audio">🔊 20 Audio Synths</button>
-      <button class="cat-btn" data-cat="widget">🧰 20 Micro-Tools</button>
+      <button class="cat-btn" data-cat="shader"><i data-lucide="layers"></i>20 Live Shaders</button>
+      <button class="cat-btn" data-cat="motion"><i data-lucide="sparkles"></i>20 CSS/SVG FX</button>
+      <button class="cat-btn" data-cat="snippet"><i data-lucide="code-2"></i>20 Code Presets</button>
+      <button class="cat-btn" data-cat="audio"><i data-lucide="volume-2"></i>20 Audio Synths</button>
+      <button class="cat-btn" data-cat="widget"><i data-lucide="wrench"></i>20 Micro-Tools</button>
     </div>
     <input class="search-box" id="searchBox" type="text" placeholder="Search 100 modules (fft, uuid, rls)..." />
   </div>
@@ -591,7 +593,7 @@
         <div class="item-title">${it.title}</div>
         <div class="item-desc">${it.desc}</div>
         ${extraHtml}
-        <button class="act-btn ${it.cat==="shader"?"primary":""}">${it.cat==="shader"?"▶ Run on Live Stage":it.cat==="audio"?"🔊 Play Sound":"📋 Copy / Evaluate"}</button>
+        <button class="act-btn ${it.cat==="shader"?"primary":""}">${it.cat==="shader"?'<i data-lucide="play"></i>Run on Live Stage':it.cat==="audio"?'<i data-lucide="volume-2"></i>Play Sound':'<i data-lucide="clipboard"></i>Copy / Evaluate'}</button>
       `;
 
       const btn = card.querySelector("button.act-btn");
@@ -606,6 +608,7 @@
       }
       grid.appendChild(card);
     });
+    if (window.hydrateIcons) window.hydrateIcons();
   }
 
   document.querySelectorAll(".cat-btn[data-cat]").forEach(b => {

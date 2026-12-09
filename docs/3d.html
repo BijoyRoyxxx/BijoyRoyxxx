@@ -4,6 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Bijoy Roy • Wine-Red 3D Cyber Arcade (8 Games)</title>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="./icons.js"></script>
 <style>
   :root {
     --bg0: #09090B;
@@ -128,29 +130,29 @@
       </div>
     </div>
     <div class="nav-links">
-      <button class="pill-btn" id="soundBtn">🔊 SFX: ON</button>
-      <a class="pill-link highlight" href="./index.html">🕹️ 2D Arcade (9 Games)</a>
-      <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
-      <a class="pill-link" href="./lab.html">🧪 100+ FX Lab</a>
-      <a class="pill-link" href="./atlas.html">🧭 7,026+ Atlas</a>
-      <a class="pill-link" href="./terminal.html">💻 Terminal</a>
-      <a class="pill-link" href="./demos.html">🔬 Demos</a>
-      <a class="pill-link" href="./algo.html">📊 Algo</a>
-      <a class="pill-link" href="./resume.html">📄 Resume</a>
-      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
-      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank">💻 GitHub</a>
+      <button class="pill-btn" id="soundBtn"><i data-lucide="volume-2"></i>SFX: ON</button>
+      <a class="pill-link highlight" href="./index.html"><i data-lucide="gamepad-2"></i>2D Arcade (9 Games)</a>
+      <a class="pill-link" href="./tools.html"><i data-lucide="wrench"></i>Dev Toolbox</a>
+      <a class="pill-link" href="./lab.html"><i data-lucide="flask-conical"></i>100+ FX Lab</a>
+      <a class="pill-link" href="./atlas.html"><i data-lucide="compass"></i>7,026+ Atlas</a>
+      <a class="pill-link" href="./terminal.html"><i data-lucide="terminal"></i>Terminal</a>
+      <a class="pill-link" href="./demos.html"><i data-lucide="microscope"></i>Demos</a>
+      <a class="pill-link" href="./algo.html"><i data-lucide="bar-chart-2"></i>Algo</a>
+      <a class="pill-link" href="./resume.html"><i data-lucide="file-text"></i>Resume</a>
+      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank"><i data-lucide="activity"></i>ShadowPulse</a>
+      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank"><i data-lucide="git-branch"></i>GitHub</a>
     </div>
   </header>
 
   <nav class="tabs">
-    <button class="tab active" data-game="tunnel"><strong>🛸 ShadowPulse 3D Tunnel</strong><small>3D WARP TUNNEL • AUTO-FIRE</small></button>
-    <button class="tab" data-game="fps"><strong>🔫 Crimson Citadel 3D FPS</strong><small>3D RAYCASTER • RADAR HUD</small></button>
-    <button class="tab" data-game="curveball"><strong>🔮 Crimson Curveball 3D</strong><small>3D DEPTH PONG • SPIN</small></button>
-    <button class="tab" data-game="skyroads"><strong>🛣️ SkyRoads 3D Hover</strong><small>5-LANE 3D HIGHWAY JUMP</small></button>
-    <button class="tab" data-game="stack"><strong>🗼 Tower Stack 3D</strong><small>ISOMETRIC 3D BLOCK DROP</small></button>
-    <button class="tab" data-game="cubefield"><strong>🧊 Cyber Cube Dodger 3D</strong><small>3D HORIZON OBELISK RUN</small></button>
-    <button class="tab" data-game="breakout3d"><strong>🧱 Breakout 3D Depth</strong><small>3D CORRIDOR BRICK SMASH</small></button>
-    <button class="tab" data-game="range3d"><strong>🎯 Target Range 3D</strong><small>3D SNIPER GALLERY • 45S</small></button>
+    <button class="tab active" data-game="tunnel"><strong><i data-lucide="orbit"></i>ShadowPulse 3D Tunnel</strong><small>3D WARP TUNNEL • AUTO-FIRE</small></button>
+    <button class="tab" data-game="fps"><strong><i data-lucide="crosshair"></i>Crimson Citadel 3D FPS</strong><small>3D RAYCASTER • RADAR HUD</small></button>
+    <button class="tab" data-game="curveball"><strong><i data-lucide="disc"></i>Crimson Curveball 3D</strong><small>3D DEPTH PONG • SPIN</small></button>
+    <button class="tab" data-game="skyroads"><strong><i data-lucide="navigation"></i>SkyRoads 3D Hover</strong><small>5-LANE 3D HIGHWAY JUMP</small></button>
+    <button class="tab" data-game="stack"><strong><i data-lucide="layers"></i>Tower Stack 3D</strong><small>ISOMETRIC 3D BLOCK DROP</small></button>
+    <button class="tab" data-game="cubefield"><strong><i data-lucide="box"></i>Cyber Cube Dodger 3D</strong><small>3D HORIZON OBELISK RUN</small></button>
+    <button class="tab" data-game="breakout3d"><strong><i data-lucide="grid-3x3"></i>Breakout 3D Depth</strong><small>3D CORRIDOR BRICK SMASH</small></button>
+    <button class="tab" data-game="range3d"><strong><i data-lucide="target"></i>Target Range 3D</strong><small>3D SNIPER GALLERY • 45S</small></button>
   </nav>
 
   <main class="stage-card">
@@ -162,8 +164,8 @@
         <div>STATUS: <span class="hud-val" id="hudExtra">READY</span></div>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <button class="pill-btn" id="autoFireBtn">🔥 AUTO-FIRE: ON</button>
-        <button class="btn-primary" id="restartBtn">🔄 Restart 3D Run</button>
+        <button class="pill-btn" id="autoFireBtn"><i data-lucide="zap"></i>AUTO-FIRE: ON</button>
+        <button class="btn-primary" id="restartBtn"><i data-lucide="rotate-ccw"></i>Restart 3D Run</button>
       </div>
     </div>
 
@@ -174,11 +176,11 @@
     <div class="controls-bar">
       <div id="controlsHint">Controls: Mouse / Touch / WASD / Arrows to Steer • Space or Click!</div>
       <div class="touch-pad" id="touchPad">
-        <button data-act="left">◀</button>
-        <button data-act="up">▲</button>
-        <button data-act="down">▼</button>
-        <button data-act="right">▶</button>
-        <button data-act="fire">⚡</button>
+        <button data-act="left"><i data-lucide="chevron-left"></i></button>
+        <button data-act="up"><i data-lucide="chevron-up"></i></button>
+        <button data-act="down"><i data-lucide="chevron-down"></i></button>
+        <button data-act="right"><i data-lucide="chevron-right"></i></button>
+        <button data-act="fire"><i data-lucide="crosshair"></i></button>
       </div>
     </div>
   </main>
@@ -209,8 +211,8 @@
   const keys = {};
   let pointerX = CX, pointerY = CY;
 
-  autoFireBtn.onclick = () => { autoFire = !autoFire; autoFireBtn.textContent = autoFire ? "🔥 AUTO-FIRE: ON" : "🔥 AUTO-FIRE: OFF"; };
-  soundBtn.onclick = () => { sfxOn = !sfxOn; soundBtn.textContent = sfxOn ? "🔊 SFX: ON" : "🔇 SFX: OFF"; };
+  autoFireBtn.onclick = () => { autoFire = !autoFire; autoFireBtn.innerHTML = autoFire ? '<i data-lucide="zap"></i>AUTO-FIRE: ON' : '<i data-lucide="zap-off"></i>AUTO-FIRE: OFF'; if (window.hydrateIcons) window.hydrateIcons(); };
+  soundBtn.onclick = () => { sfxOn = !sfxOn; soundBtn.innerHTML = sfxOn ? '<i data-lucide="volume-2"></i>SFX: ON' : '<i data-lucide="volume-x"></i>SFX: OFF'; if (window.hydrateIcons) window.hydrateIcons(); };
 
   function beep(freq = 440, dur = 0.06, type = "triangle", vol = 0.08) {
     if (!sfxOn) return;
@@ -265,7 +267,7 @@
       this.zOff = 0; this.objs = []; this.bolts = []; this.cd = 0; this.shake = 0; this.spawnTick = 22; sparks = [];
       this.stars = Array.from({ length: 65 }, () => ({ x: (Math.random() - 0.5) * 8, y: (Math.random() - 0.5) * 6, z: 2 + Math.random() * 26 }));
       hudTitle.textContent = "SHADOWPULSE 3D TUNNEL"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("tunnel"));
-      hudExtra.textContent = "SHIELD ♥♥♥♥♥ | WARP 1.0x"; controlsHint.textContent = "Steer: Mouse / Touch / WASD / Arrows • Auto-Fire ON (or Space/Click)"; autoFireBtn.style.display = "inline-block";
+      hudExtra.textContent = "SHIELD 5/5 | WARP 1.0x"; controlsHint.textContent = "Steer: Mouse / Touch / WASD / Arrows • Auto-Fire ON (or Space/Click)"; autoFireBtn.style.display = "inline-block";
     },
     proj(x, y, z) { const sc = 440 / Math.max(0.25, z); return [CX + (x - this.px * 0.72) * sc, CY + (y - this.py * 0.72) * sc, sc]; },
     fire() { if (this.over || this.cd > 0) return; this.bolts.push({ x: this.px - 0.16, y: this.py, z: 1.5 }, { x: this.px + 0.16, y: this.py, z: 1.5 }); this.cd = 8; beep(740, 0.04, "square", 0.04); },
@@ -279,7 +281,7 @@
         this.tx = Math.max(-1.15, Math.min(1.15, this.tx)); this.ty = Math.max(-0.88, Math.min(0.88, this.ty));
         this.px += (this.tx - this.px) * 0.22; this.py += (this.ty - this.py) * 0.22; if (this.cd > 0) this.cd--;
         this.zOff = (this.zOff + this.speed) % 2.0; this.score += 1; this.speed = Math.min(0.35, 0.16 + this.score * 0.000035);
-        if (this.score % 10 === 0) { hudScore.textContent = String(this.score); setBest("tunnel", this.score); hudExtra.textContent = `SHIELD ${"♥".repeat(this.hp)} | WARP ${(this.speed / 0.16).toFixed(1)}x`; }
+        if (this.score % 10 === 0) { hudScore.textContent = String(this.score); setBest("tunnel", this.score); hudExtra.textContent = `SHIELD ${this.hp}/5 | WARP ${(this.speed / 0.16).toFixed(1)}x`; }
         if (--this.spawnTick <= 0) {
           const isOrb = Math.random() < 0.45, destructible = !isOrb && Math.random() < 0.72;
           this.objs.push({ x: (Math.random() - 0.5) * 1.9, y: (Math.random() - 0.5) * 1.3, z: 26, kind: isOrb ? "orb" : (destructible ? "drift" : "pillar"), r: isOrb ? 0.34 : 0.36 });
@@ -303,7 +305,7 @@
             const [sx, sy] = this.proj(o.x, o.y, 1.4); this.objs.splice(i, 1);
             if (o.kind === "orb") { this.score += 100; if (this.hp < 5) this.hp++; emit(sx, sy, "#4ADE80", 16); beep(880, 0.09); }
             else { this.hp--; this.shake = 12; emit(sx, sy, "#FB7185", 20); beep(120, 0.2, "sawtooth", 0.12); if (this.hp <= 0) this.over = true; }
-            hudScore.textContent = String(this.score); setBest("tunnel", this.score); hudExtra.textContent = `SHIELD ${"♥".repeat(Math.max(0, this.hp))} | WARP ${(this.speed / 0.16).toFixed(1)}x`; continue;
+            hudScore.textContent = String(this.score); setBest("tunnel", this.score); hudExtra.textContent = `SHIELD ${Math.max(0, this.hp)}/5 | WARP ${(this.speed / 0.16).toFixed(1)}x`; continue;
           }
           if (o.z < 0.4) this.objs.splice(i, 1);
         }
@@ -348,7 +350,7 @@
     init() {
       this.px = 1.5; this.py = 1.5; this.ang = 0.4; this.hp = 7; this.score = 0; this.wave = 1; this.flash = 0; this.invuln = 0; this.over = false; this.zBuf = new Array(W).fill(99); sparks = [];
       this.spawnWave(); hudTitle.textContent = "CRIMSON CITADEL 3D FPS"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("fps"));
-      hudExtra.textContent = "HP ♥♥♥♥♥♥♥ | WAVE 1"; controlsHint.textContent = "Move: W/S • Turn: A/D, Arrows or Drag • Shoot: Space / Click"; autoFireBtn.style.display = "none";
+      hudExtra.textContent = "HP 7/7 | WAVE 1"; controlsHint.textContent = "Move: W/S • Turn: A/D, Arrows or Drag • Shoot: Space / Click"; autoFireBtn.style.display = "none";
     },
     spawnWave() { const sp = [[4.5,3.5],[7.5,1.5],[7.5,5.5],[2.5,5.5],[5.5,4.5],[8.2,3.5]]; this.enemies = sp.slice(0, Math.min(sp.length, 2 + this.wave)).map(([x, y]) => ({ x, y, hp: 1 + Math.floor(this.wave / 4), hitTimer: 0 })); },
     canWalk(x, y) { const mx = Math.floor(x), my = Math.floor(y); return this.map[my] && this.map[my][mx] === 0; },
@@ -362,7 +364,7 @@
       });
       if (bi >= 0) {
         const e = this.enemies[bi]; e.hp--; e.hitTimer = 5; emit(CX, CY, "#FB7185", 16);
-        if (e.hp <= 0) { this.enemies.splice(bi, 1); this.score += 100; hudScore.textContent = String(this.score); setBest("fps", this.score); beep(680, 0.1, "square", 0.08); if (!this.enemies.length) { this.wave++; if (this.hp < 7) this.hp++; this.spawnWave(); } hudExtra.textContent = `HP ${"♥".repeat(this.hp)} | WAVE ${this.wave}`; }
+        if (e.hp <= 0) { this.enemies.splice(bi, 1); this.score += 100; hudScore.textContent = String(this.score); setBest("fps", this.score); beep(680, 0.1, "square", 0.08); if (!this.enemies.length) { this.wave++; if (this.hp < 7) this.hp++; this.spawnWave(); } hudExtra.textContent = `HP ${this.hp}/7 | WAVE ${this.wave}`; }
       }
     },
     step() {
@@ -377,7 +379,7 @@
           if (e.hitTimer > 0) e.hitTimer--;
           const ex = this.px - e.x, ey = this.py - e.y, dist = Math.hypot(ex, ey);
           if (dist > 0.65) { const sp = 0.0085 + this.wave * 0.0012; if (this.canWalk(e.x + (ex / dist) * sp, e.y)) e.x += (ex / dist) * sp; if (this.canWalk(e.x, e.y + (ey / dist) * sp)) e.y += (ey / dist) * sp; }
-          else if (this.invuln <= 0) { this.hp--; this.invuln = 48; beep(120, 0.16, "sawtooth", 0.1); hudExtra.textContent = `HP ${"♥".repeat(Math.max(0, this.hp))} | WAVE ${this.wave}`; if (this.hp <= 0) this.over = true; }
+          else if (this.invuln <= 0) { this.hp--; this.invuln = 48; beep(120, 0.16, "sawtooth", 0.1); hudExtra.textContent = `HP ${Math.max(0, this.hp)}/7 | WAVE ${this.wave}`; if (this.hp <= 0) this.over = true; }
         }
       }
       const cg = ctx.createLinearGradient(0, 0, 0, CY); cg.addColorStop(0, "#08080A"); cg.addColorStop(1, "#181217"); ctx.fillStyle = cg; ctx.fillRect(0, 0, W, CY);
@@ -427,7 +429,7 @@
     init() {
       this.px = 0; this.py = 0; this.pvx = 0; this.pvy = 0; this.ax = 0; this.ay = 0; this.score = 0; this.rally = 0; this.lives = 5; this.over = false; sparks = []; this.serve();
       hudTitle.textContent = "CRIMSON CURVEBALL 3D"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("curveball"));
-      hudExtra.textContent = "LIVES ♥♥♥♥♥ | RALLY 0"; controlsHint.textContent = "Move Mouse / Touch / WASD to Position Large 3D Paddle • Swipe to Curve!"; autoFireBtn.style.display = "none";
+      hudExtra.textContent = "LIVES 5/5 | RALLY 0"; controlsHint.textContent = "Move Mouse / Touch / WASD to Position Large 3D Paddle • Swipe to Curve!"; autoFireBtn.style.display = "none";
     },
     serve() { this.bx = 0; this.by = 0; this.bz = 2.6; this.bvx = (Math.random() - 0.5) * 0.05; this.bvy = (Math.random() - 0.5) * 0.04; this.bvz = 0.135; this.spinX = 0; this.spinY = 0; this.rally = 0; },
     proj(x, y, z) { const s = 410 / Math.max(0.8, z + 1.5); return [CX + x * s, CY + y * s, s]; },
@@ -446,14 +448,14 @@
         if (this.bz >= 14) {
           this.bz = 14;
           if (Math.abs(this.bx - this.ax) < 0.46 && Math.abs(this.by - this.ay) < 0.34) { this.bvz = -Math.abs(this.bvz) * 1.02; this.bvx += (this.bx - this.ax) * 0.04; this.bvy += (this.by - this.ay) * 0.04; beep(460, 0.06); }
-          else { this.score += 150; if (this.lives < 5) this.lives++; hudScore.textContent = String(this.score); setBest("curveball", this.score); hudExtra.textContent = `LIVES ${"♥".repeat(this.lives)} | RALLY 0`; beep(880, 0.14); this.serve(); }
+          else { this.score += 150; if (this.lives < 5) this.lives++; hudScore.textContent = String(this.score); setBest("curveball", this.score); hudExtra.textContent = `LIVES ${this.lives}/5 | RALLY 0`; beep(880, 0.14); this.serve(); }
         }
         if (this.bz <= 1.5 && this.bvz < 0) {
           if (Math.abs(this.bx - this.px) < 0.68 && Math.abs(this.by - this.py) < 0.50) {
             this.bz = 1.5; this.bvz = Math.min(0.26, Math.abs(this.bvz) * 1.02); this.spinX = this.pvx * 1.3; this.spinY = this.pvy * 1.3;
             this.bvx += (this.bx - this.px) * 0.045; this.bvy += (this.by - this.py) * 0.045; this.rally++; this.score += 25 + this.rally * 5;
-            hudScore.textContent = String(this.score); setBest("curveball", this.score); hudExtra.textContent = `LIVES ${"♥".repeat(this.lives)} | RALLY ${this.rally}`; beep(660, 0.06);
-          } else if (this.bz <= 0.6) { this.lives--; beep(130, 0.2, "sawtooth", 0.12); hudExtra.textContent = `LIVES ${"♥".repeat(Math.max(0, this.lives))} | RALLY 0`; if (this.lives <= 0) this.over = true; else this.serve(); }
+            hudScore.textContent = String(this.score); setBest("curveball", this.score); hudExtra.textContent = `LIVES ${this.lives}/5 | RALLY ${this.rally}`; beep(660, 0.06);
+          } else if (this.bz <= 0.6) { this.lives--; beep(130, 0.2, "sawtooth", 0.12); hudExtra.textContent = `LIVES ${Math.max(0, this.lives)}/5 | RALLY 0`; if (this.lives <= 0) this.over = true; else this.serve(); }
         }
       }
       const bg = ctx.createRadialGradient(CX, CY, 10, CX, CY, 520); bg.addColorStop(0, "#1A1217"); bg.addColorStop(1, "#08080A"); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
@@ -480,7 +482,7 @@
     init() {
       this.lane = 2; this.px = 0; this.py = 0; this.vy = 0; this.onGround = true; this.speed = 0.16; this.score = 0; this.hp = 4; this.over = false; this.zOff = 0; this.hurdles = []; this.spawnTick = 24; sparks = [];
       hudTitle.textContent = "SKYROADS 3D HOVER"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("skyroads"));
-      hudExtra.textContent = "HULL ♥♥♥♥ | AIRBORNE READY"; controlsHint.textContent = "Steer Lanes: A/D or Arrows or Mouse • Jump Hurdles: Space / W / Up / Click!"; autoFireBtn.style.display = "none";
+      hudExtra.textContent = "HULL 4/4 | AIRBORNE READY"; controlsHint.textContent = "Steer Lanes: A/D or Arrows or Mouse • Jump Hurdles: Space / W / Up / Click!"; autoFireBtn.style.display = "none";
     },
     jump() { if (this.over) { this.init(); return; } if (this.onGround) { this.vy = 0.175; this.onGround = false; beep(520, 0.08, "triangle", 0.08); } },
     proj(x, y, z) { const s = 430 / Math.max(0.5, z + 1.2); return [CX + (x - this.px * 0.45) * s, CY + 65 + (1.1 - y) * s * 0.55, s]; },
@@ -501,8 +503,8 @@
         for (let i = this.hurdles.length - 1; i >= 0; i--) {
           const h = this.hurdles[i]; h.z -= this.speed;
           if (h.z <= 1.2 && h.z >= 0.4 && Math.abs(h.x - this.px) < 0.52) {
-            if (h.kind === "orb") { this.hurdles.splice(i, 1); this.score += 80; if (this.hp < 4) this.hp++; hudScore.textContent = String(this.score); setBest("skyroads", this.score); hudExtra.textContent = `HULL ${"♥".repeat(this.hp)}`; beep(820, 0.08); continue; }
-            else if (this.py < 0.55) { this.hurdles.splice(i, 1); this.hp--; hudExtra.textContent = `HULL ${"♥".repeat(Math.max(0, this.hp))}`; beep(130, 0.2, "sawtooth", 0.12); if (this.hp <= 0) this.over = true; continue; }
+            if (h.kind === "orb") { this.hurdles.splice(i, 1); this.score += 80; if (this.hp < 4) this.hp++; hudScore.textContent = String(this.score); setBest("skyroads", this.score); hudExtra.textContent = `HULL ${this.hp}/4`; beep(820, 0.08); continue; }
+            else if (this.py < 0.55) { this.hurdles.splice(i, 1); this.hp--; hudExtra.textContent = `HULL ${Math.max(0, this.hp)}/4`; beep(130, 0.2, "sawtooth", 0.12); if (this.hp <= 0) this.over = true; continue; }
           }
           if (h.z < 0.2) this.hurdles.splice(i, 1);
         }
@@ -595,7 +597,7 @@
     init() {
       this.px = 0; this.score = 0; this.speed = 0.18; this.hp = 4; this.over = false; this.cubes = []; this.tick = 10; sparks = [];
       hudTitle.textContent = "CYBER CUBE DODGER 3D"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("cubefield"));
-      hudExtra.textContent = "SHIELD ♥♥♥♥"; controlsHint.textContent = "Steer: Mouse / Touch / A-D / Arrows • Weave Through the 3D Wine-Red Obelisks!"; autoFireBtn.style.display = "none";
+      hudExtra.textContent = "SHIELD 4/4"; controlsHint.textContent = "Steer: Mouse / Touch / A-D / Arrows • Weave Through the 3D Wine-Red Obelisks!"; autoFireBtn.style.display = "none";
     },
     proj(x, y, z) { const sc = 420 / Math.max(0.3, z); return [CX + (x - this.px) * sc, CY + 25 + y * sc, sc]; },
     step() {
@@ -613,7 +615,7 @@
           const c = this.cubes[i]; c.z -= this.speed;
           if (c.z <= 1.1 && c.z >= 0.55 && Math.abs(c.x - this.px) < 0.55) {
             this.cubes.splice(i, 1); this.hp--; emit(CX, H - 55, "#FB7185", 18); beep(130, 0.2, "sawtooth", 0.12);
-            hudExtra.textContent = `SHIELD ${"♥".repeat(Math.max(0, this.hp))}`; if (this.hp <= 0) this.over = true; continue;
+            hudExtra.textContent = `SHIELD ${Math.max(0, this.hp)}/4`; if (this.hp <= 0) this.over = true; continue;
           }
           if (c.z < 0.3) this.cubes.splice(i, 1);
         }
@@ -642,7 +644,7 @@
     init() {
       this.px = 0; this.py = 0; this.score = 0; this.lives = 5; this.over = false; sparks = []; this.serve(); this.buildBricks();
       hudTitle.textContent = "BREAKOUT 3D DEPTH"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("breakout3d"));
-      hudExtra.textContent = "LIVES ♥♥♥♥♥"; controlsHint.textContent = "Move Mouse / Touch / WASD to Bounce 3D Sphere Into Far 3D Brick Wall!"; autoFireBtn.style.display = "none";
+      hudExtra.textContent = "LIVES 5/5"; controlsHint.textContent = "Move Mouse / Touch / WASD to Bounce 3D Sphere Into Far 3D Brick Wall!"; autoFireBtn.style.display = "none";
     },
     serve() { this.bx = 0; this.by = 0; this.bz = 2.5; this.bvx = 0.032; this.bvy = -0.024; this.bvz = 0.14; },
     buildBricks() {
@@ -673,7 +675,7 @@
         }
         if (this.bz <= 1.5 && this.bvz < 0) {
           if (Math.abs(this.bx - this.px) < 0.68 && Math.abs(this.by - this.py) < 0.50) { this.bz = 1.5; this.bvz = Math.abs(this.bvz); this.bvx += (this.bx - this.px) * 0.04; this.bvy += (this.by - this.py) * 0.04; beep(520, 0.06); }
-          else if (this.bz <= 0.6) { this.lives--; beep(130, 0.2, "sawtooth", 0.12); hudExtra.textContent = `LIVES ${"♥".repeat(Math.max(0, this.lives))}`; if (this.lives <= 0) this.over = true; else this.serve(); }
+          else if (this.bz <= 0.6) { this.lives--; beep(130, 0.2, "sawtooth", 0.12); hudExtra.textContent = `LIVES ${Math.max(0, this.lives)}/5`; if (this.lives <= 0) this.over = true; else this.serve(); }
         }
       }
       const bg = ctx.createRadialGradient(CX, CY, 10, CX, CY, 520); bg.addColorStop(0, "#240611"); bg.addColorStop(1, "#060103"); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);

@@ -68,7 +68,7 @@
 
 <!-- FLAGSHIP SPOTLIGHT: SHADOWPULSE -->
 <a id="flagship-shadowpulse"></a>
-## 🍷 Flagship Release: **SHADOWPULSE**
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%23E11D48" width="22" height="22" alt="" /> Flagship Release: **SHADOWPULSE**
 
 <p align="center">
   <a href="https://shadowpulse.in.net" target="_blank">
@@ -90,7 +90,7 @@
 
 <!-- FLAGSHIP SPOTLIGHT: TENDERPULSE AI -->
 <a id="flagship-tenderpulse"></a>
-## 📄 Flagship Release: **TENDERPULSE AI**
+## <img src="https://api.iconify.design/lucide/file-text.svg?color=%23E11D48" width="22" height="22" alt="" /> Flagship Release: **TENDERPULSE AI**
 
 <p align="center">
   <a href="https://tenderpulse-ai.tenderpulse-bijoy.workers.dev" target="_blank">
@@ -110,7 +110,7 @@
 
 <!-- 2D CYBER ARCADE BANNER -->
 <a id="web-arcade-2d"></a>
-## 🕹️ 2D Cyber Arcade — *9 Live 60-FPS Playable 2D Games!*
+## <img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23E11D48" width="22" height="22" alt="" /> 2D Cyber Arcade — *9 Live 60-FPS Playable 2D Games!*
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/" target="_blank">
@@ -139,7 +139,7 @@
 
 <!-- 3D CYBER ARCADE BANNER -->
 <a id="web-arcade-3d"></a>
-## 🧊 3D Cyber Arcade — *8 Live 60-FPS Playable 3D Games!*
+## <img src="https://api.iconify.design/lucide/box.svg?color=%23E11D48" width="22" height="22" alt="" /> 3D Cyber Arcade — *8 Live 60-FPS Playable 3D Games!*
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html" target="_blank">
@@ -167,19 +167,19 @@
 
 <!-- DEVELOPER COCKPIT -->
 <a id="developer-cockpit"></a>
-## ⚡ Developer Cockpit &amp; System Architecture
+## <img src="https://api.iconify.design/lucide/terminal.svg?color=%23E11D48" width="22" height="22" alt="" /> Developer Cockpit &amp; System Architecture
 
 <p align="center">
   <img src="./src/developer-cockpit.svg" alt="Developer Terminal Profile and System Architecture Map" width="100%" />
 </p>
 
-- 🍷 **Creator of [ShadowPulse](https://shadowpulse.in.net) &amp; [TenderPulse AI](https://tenderpulse-ai.tenderpulse-bijoy.workers.dev)** — real-time API traffic mirroring, contract drift detection &amp; AI tender intelligence
-- 🎓 **B.Tech CSE** student from **India**, focused on clean architecture, scalability, and end-to-end engineering
-- 🔭 Building **multi-agent AI engineering tools**, **trust intelligence engines**, and **high-throughput observability systems**
-- ⚡ Fun fact: **I think I am not Funny** 😄
+- <img src="https://api.iconify.design/lucide/activity.svg?color=%23E11D48" width="16" height="16" alt="" /> **Creator of [ShadowPulse](https://shadowpulse.in.net) &amp; [TenderPulse AI](https://tenderpulse-ai.tenderpulse-bijoy.workers.dev)** — real-time API traffic mirroring, contract drift detection &amp; AI tender intelligence
+- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23E11D48" width="16" height="16" alt="" /> **B.Tech CSE** undergraduate from **India** (Adamas University), focused on clean architecture, scalability, and end-to-end engineering
+- <img src="https://api.iconify.design/lucide/cpu.svg?color=%23E11D48" width="16" height="16" alt="" /> Building **multi-agent AI engineering tools**, **trust intelligence engines**, and **high-throughput observability systems**
+- <img src="https://api.iconify.design/lucide/code-2.svg?color=%23E11D48" width="16" height="16" alt="" /> Fun fact: **I think I am not Funny**
 
 <details>
-<summary><b>⚡ Quick-Clone CLI &amp; Collaboration Guide (Click for Ready Commands)</b></summary>
+<summary><b>[CLI] Quick-Clone Commands &amp; Collaboration Guide (Click to Expand)</b></summary>
 <br/>
 
 ```bash
@@ -197,7 +197,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- ENGINEERING CAPABILITIES MATRIX -->
 <a id="engineering-capabilities"></a>
-### 🛠️ What I Build — Engineering Capabilities
+### <img src="https://api.iconify.design/lucide/wrench.svg?color=%23E11D48" width="20" height="20" alt="" /> What I Build — Engineering Capabilities
 
 <p align="center">
   <img src="./src/engineering-matrix.svg" alt="Engineering Capabilities and Production Stack" width="100%" />
@@ -207,7 +207,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- WINE-RED DEVELOPER UTILITY TOOLBOX -->
 <a id="dev-toolbox"></a>
-## 🧰 Wine-Red Developer Utility Toolbox — *8 Zero-Install Browser Utilities*
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%23E11D48" width="22" height="22" alt="" /> Wine-Red Developer Utility Toolbox — *8 Zero-Install Browser Utilities*
 
 > **Runs 100% client-side in your browser — payloads, JWTs, secrets, Markdown drafts, and regex tests never leave your device.**
 
@@ -219,20 +219,20 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 | Utility | What It Does | Direct Launch |
 | :--- | :--- | :--- |
-| **⚡ JSON &amp; Contract Diff** | Pretty-prints, minifies &amp; highlights nested key/value/type schema drift (ShadowPulse-style) | [Open Diff Tool](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=json) |
-| **🔐 JWT Token Inspector** | Decodes JWT Header &amp; Payload locally and validates `exp` timestamp expiration | [Open JWT Decoder](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=jwt) |
-| **🔎 Regex &amp; PII Tester** | Live match index inspector + `[REDACTED]` PII scrubber preset (email &amp; card patterns) | [Open Regex Tester](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=regex) |
-| **🛡️ SHA-256 &amp; Base64** | Computes WebCrypto `SHA-256` digests and encodes/decodes UTF-8 Base64 strings | [Open Hash Tool](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=hash) |
-| **🏷️ Wine-Red Badge Maker** | Generates matching Burgundy/Wine-Red `shields.io` badges &amp; Markdown with clipboard copy | [Open Badge Maker](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=badge) |
-| **⏱️ Epoch &amp; Cron Helper** | Bidirectional Unix `s`/`ms` ↔ UTC, ISO &amp; IST converter + GitHub Actions cron reference | [Open Time Helper](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=time) |
-| **🌐 HTTP Request Probe** | Sends live browser `fetch()` calls (`GET`/`POST`/`PUT`/`DELETE`/`HEAD`), times latency &amp; inspects response headers | [Open HTTP Probe](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=http) |
-| **📝 Markdown Studio** | Live Obsidian/Wine-Red GFM previewer with XSS-safe rendering, table/badge snippets &amp; `.html`/`.md` copy | [Open Markdown Studio](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=md) |
+| **<img src="https://api.iconify.design/lucide/zap.svg?color=%23E11D48" width="16" height="16" alt="" /> JSON &amp; Contract Diff** | Pretty-prints, minifies &amp; highlights nested key/value/type schema drift (ShadowPulse-style) | [Open Diff Tool](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=json) |
+| **<img src="https://api.iconify.design/lucide/key-round.svg?color=%23E11D48" width="16" height="16" alt="" /> JWT Token Inspector** | Decodes JWT Header &amp; Payload locally and validates `exp` timestamp expiration | [Open JWT Decoder](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=jwt) |
+| **<img src="https://api.iconify.design/lucide/search.svg?color=%23E11D48" width="16" height="16" alt="" /> Regex &amp; PII Tester** | Live match index inspector + `[REDACTED]` PII scrubber preset (email &amp; card patterns) | [Open Regex Tester](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=regex) |
+| **<img src="https://api.iconify.design/lucide/shield-check.svg?color=%23E11D48" width="16" height="16" alt="" /> SHA-256 &amp; Base64** | Computes WebCrypto `SHA-256` digests and encodes/decodes UTF-8 Base64 strings | [Open Hash Tool](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=hash) |
+| **<img src="https://api.iconify.design/lucide/tag.svg?color=%23E11D48" width="16" height="16" alt="" /> Wine-Red Badge Maker** | Generates matching Burgundy/Wine-Red `shields.io` badges &amp; Markdown with clipboard copy | [Open Badge Maker](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=badge) |
+| **<img src="https://api.iconify.design/lucide/clock.svg?color=%23E11D48" width="16" height="16" alt="" /> Epoch &amp; Cron Helper** | Bidirectional Unix `s`/`ms` ↔ UTC, ISO &amp; IST converter + GitHub Actions cron reference | [Open Time Helper](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=time) |
+| **<img src="https://api.iconify.design/lucide/globe.svg?color=%23E11D48" width="16" height="16" alt="" /> HTTP Request Probe** | Sends live browser `fetch()` calls (`GET`/`POST`/`PUT`/`DELETE`/`HEAD`), times latency &amp; inspects response headers | [Open HTTP Probe](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=http) |
+| **<img src="https://api.iconify.design/lucide/pen-tool.svg?color=%23E11D48" width="16" height="16" alt="" /> Markdown Studio** | Live Obsidian/Wine-Red GFM previewer with XSS-safe rendering, table/badge snippets &amp; `.html`/`.md` copy | [Open Markdown Studio](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=md) |
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
 <!-- 100+ MOTION GRAPHICS, SHADERS & MICRO-APPS LAB -->
 <a id="motion-lab"></a>
-## 🧪 100+ Motion Graphics, Shaders &amp; Interactive Lab
+## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%23E11D48" width="22" height="22" alt="" /> 100+ Motion Graphics, Shaders &amp; Interactive Lab
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html" target="_blank">
@@ -258,7 +258,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- 7,026+ ENGINEERING & DEV UTILITY ATLAS -->
 <a id="dev-atlas"></a>
-## 🧭 Engineering &amp; Developer Utility Atlas — *7,026 Searchable Live Tools!*
+## <img src="https://api.iconify.design/lucide/compass.svg?color=%23E11D48" width="22" height="22" alt="" /> Engineering &amp; Developer Utility Atlas — *7,026 Searchable Live Tools!*
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html" target="_blank">
@@ -284,12 +284,12 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- INTERACTIVE IN-README PLAYABLE GAMES -->
 <a id="interactive-playables"></a>
-## 🎮 In-README 2D Playables — *Play Right Here on GitHub!*
+## <img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23E11D48" width="22" height="22" alt="" /> In-README 2D Playables — *Play Right Here on GitHub!*
 
 > **Two zero-login interactive games built directly into Markdown &amp; SVG — click to play instantly!**
 
 <details>
-<summary><b>🗺️ 2D GAME #1: Escape the Drift Maze! (2D Grid Adventure — Click to Play)</b></summary>
+<summary><b>[GAME 1] Escape the Drift Maze (2D Grid Adventure — Click to Play)</b></summary>
 <br/>
 
 <p align="center">
@@ -299,14 +299,14 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 **Choose your first 2D move from `(0,0)`:**
 
 <details>
-<summary>➡️ <b>Move East</b> into <code>(1,0)</code></summary>
+<summary>[EAST] <b>Move East</b> into <code>(1,0)</code></summary>
 
-> 🧱 **BLOCKED BY FIREWALL WALL!** Can't pass `(1,0)`. **Try South instead!**
+> **[BLOCKED BY FIREWALL WALL]** Can't pass `(1,0)`. **Try South instead!**
 
 </details>
 
 <details>
-<summary>⬇️ <b>Move South → East → East</b> to Crossroads <code>(2,1)</code></summary>
+<summary>[SOUTH-EAST] <b>Move South → East → East</b> to Crossroads <code>(2,1)</code></summary>
 <br/>
 
 <p align="center">
@@ -316,14 +316,14 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 **You reached `(2,1)`! Choose your next direction:**
 
 <details>
-<summary>⬆️ <b>Go North</b> toward <code>(2,0)</code></summary>
+<summary>[NORTH] <b>Go North</b> toward <code>(2,0)</code></summary>
 
-> 🔥 **CAUGHT BY DRIFT TRAP!** A breaking schema trap fried your packet. **Backtrack and go South!**
+> **[CAUGHT BY DRIFT TRAP]** A breaking schema trap fried your packet. **Backtrack and go South!**
 
 </details>
 
 <details>
-<summary>⬇️ <b>Go South</b> to grab the Golden API Key at <code>(2,2)</code></summary>
+<summary>[SOUTH] <b>Go South</b> to grab the Golden API Key at <code>(2,2)</code></summary>
 <br/>
 
 <p align="center">
@@ -333,21 +333,21 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 **Key Collected! Final move to escape:**
 
 <details>
-<summary>⬅️ <b>Head West</b> back toward the start</summary>
+<summary>[WEST] <b>Head West</b> back toward the start</summary>
 
-> 🔁 Wrong way! The Exit Portal is in the **Top-Right** corner. **Try North → East → North → East!**
+> **[WRONG WAY]** The Exit Portal is in the **Top-Right** corner. **Try North → East → North → East!**
 
 </details>
 
 <details>
-<summary>🧭 <b>Route North → East → Unlock Gate → Enter Portal <code>(4,0)</code></b></summary>
+<summary>[PORTAL] <b>Route North → East → Unlock Gate → Enter Portal <code>(4,0)</code></b></summary>
 <br/>
 
 <p align="center">
   <img src="./src/maze-4.svg" width="560" alt="2D Maze Cleared" />
 </p>
 
-> 🏆 **2D DRIFT MAZE CLEARED!** Zero regressions escaped! Ready for 60-FPS action? 👉 **[Launch the 2D Web Arcade](https://bijoyroyxxx.github.io/BijoyRoyxxx/)**!
+> **[2D DRIFT MAZE CLEARED]** Zero regressions escaped! Ready for 60-FPS action? **[Launch the 2D Web Arcade](https://bijoyroyxxx.github.io/BijoyRoyxxx/)**
 
 </details>
 
@@ -358,7 +358,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 </details>
 
 <details>
-<summary><b>🕵️ 2D GAME #2: ShadowPulse — Catch the API Drift! (3-Stage Release Gate Mission)</b></summary>
+<summary><b>[GAME 2] ShadowPulse — Catch the API Drift (3-Stage Release Gate Mission)</b></summary>
 <br/>
 
 ```diff
@@ -369,19 +369,19 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 **Choose your CI Gate action:**
 
 <details>
-<summary>🅰️ <b>Ship Release</b> (HTTP status is 200 OK)</summary>
+<summary>[A] <b>Ship Release</b> (HTTP status is 200 OK)</summary>
 
-> ❌ **GATE BREACHED!** Downstream billing expected integer paise (`1999`), parsed `19.99` as `19`, and undercharged customers. **Try another choice!**
+> **[GATE BREACHED]** Downstream billing expected integer paise (`1999`), parsed `19.99` as `19`, and undercharged customers. **Try another choice!**
 
 </details>
 
 <details>
-<summary>🅱️ <b>Block Deployment</b> (Flag integer-cents → float breaking drift)</summary>
+<summary>[B] <b>Block Deployment</b> (Flag integer-cents → float breaking drift)</summary>
 
-> ✅ **CONTRACT DRIFT CAUGHT! (+100 XP)** — ShadowPulse flagged the schema type &amp; scale mismatch before a single real user hit checkout.
+> **[CONTRACT DRIFT CAUGHT | +100 XP]** — ShadowPulse flagged the schema type &amp; scale mismatch before a single real user hit checkout.
 >
 > <details>
-> <summary><b>🔓 UNLOCK STAGE 2: In-Flight PII Scrubbing Check</b></summary>
+> <summary><b>[STAGE 2] Unlock In-Flight PII Scrubbing Check</b></summary>
 > <br/>
 >
 > ```json
@@ -391,19 +391,19 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 > **How should the Proxy Gateway persist this replay?**
 >
 > <details>
-> <summary>🅰️ <b>Store raw JSON in PostgreSQL</b> for faster debugging</summary>
+> <summary>[A] <b>Store raw JSON in PostgreSQL</b> for faster debugging</summary>
 >
-> > ❌ **COMPLIANCE VIOLATION!** Raw PAN &amp; Bearer tokens leaked into replay logs. **Try again!**
+> > **[COMPLIANCE VIOLATION]** Raw PAN &amp; Bearer tokens leaked into replay logs. **Try again!**
 >
 > </details>
 >
 > <details>
-> <summary>🅱️ <b>Run in-memory Luhn-16, Bearer &amp; email redaction + AES-GCM-256</b></summary>
+> <summary>[B] <b>Run in-memory Luhn-16, Bearer &amp; email redaction + AES-GCM-256</b></summary>
 >
-> > ✅ **ZERO PII LEAKED! (+200 XP)** — Scrubbed in memory (`[REDACTED_CC]`, `[REDACTED_BEARER]`) and encrypted at rest under PostgreSQL RLS.
+> > **[ZERO PII LEAKED | +200 XP]** — Scrubbed in memory (`[REDACTED_CC]`, `[REDACTED_BEARER]`) and encrypted at rest under PostgreSQL RLS.
 > >
 > > <details>
-> > <summary><b>🔓 UNLOCK FINAL STAGE 3: Tail-Latency Regression</b></summary>
+> > <summary><b>[STAGE 3] Unlock Tail-Latency Regression Check</b></summary>
 > > <br/>
 > >
 > > ```text
@@ -414,18 +414,18 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 > > **Final CI Release Gate Verdict:**
 > >
 > > <details>
-> > <summary>🅰️ <b>Approve PR</b> (0 errors detected)</summary>
+> > <summary>[A] <b>Approve PR</b> (0 errors detected)</summary>
 > >
-> > > ❌ **LATENCY SLA BLOWN!** An unindexed N+1 query escaped to production. **Try the other verdict!**
+> > > **[LATENCY SLA BLOWN]** An unindexed N+1 query escaped to production. **Try the other verdict!**
 > >
 > > </details>
 > >
 > > <details>
-> > <summary>🅱️ <b>Trigger <code>shadowpulse-gate.js</code> Fail &amp; AI Root-Cause Diff</b></summary>
+> > <summary>[B] <b>Trigger <code>shadowpulse-gate.js</code> Fail &amp; AI Root-Cause Diff</b></summary>
 > >
-> > > 🏆 **RELEASE GUARDIAN UNLOCKED! (3/3 CLEARED)**  
+> > > **[RELEASE GUARDIAN UNLOCKED | 3/3 CLEARED]**  
 > > > FastAPI AI Drift Engine pinpointed the regression, blocked the PR automatically, and protected production.  
-> > > 👉 **Experience the real platform live at [shadowpulse.in.net](https://shadowpulse.in.net)**!
+> > > **Experience the real platform live at [shadowpulse.in.net](https://shadowpulse.in.net)**
 > >
 > > </details>
 > >
@@ -438,21 +438,21 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 </details>
 
 <details>
-<summary>🅲️ <b>Ignore &amp; Merge</b> (Manual QA will catch it later)</summary>
+<summary>[C] <b>Ignore &amp; Merge</b> (Manual QA will catch it later)</summary>
 
-> ❌ **REGRESSION ESCAPED!** Silent contract drift slipped straight into production. **Try Option B!**
+> **[REGRESSION ESCAPED]** Silent contract drift slipped straight into production. **Try Option B!**
 
 </details>
 
 </details>
 
 <details>
-<summary><b>🔮 BONUS PLAYABLE: Dev Oracle &amp; Secret Crimson Terminal (Click to Unlock)</b></summary>
+<summary><b>[BONUS] Dev Oracle &amp; Secret Crimson Terminal (Click to Unlock)</b></summary>
 <br/>
 
 - **Architecture Mantra:** *"Latency budgets and contract parity are features, not afterthoughts."*
 - **Favorite Stack Combo:** `Next.js 15` + `NestJS` + `FastAPI` + `PostgreSQL (pgvector + RLS)` + `Redis`
-- **Secret Challenge:** Beat **BijoyAI** in either the instant **[2D Web Arcade](https://bijoyroyxxx.github.io/BijoyRoyxxx/)** or the live **Crimson Matrix Arena** below! 🍷
+- **Secret Challenge:** Beat **BijoyAI** in either the instant **[2D Web Arcade](https://bijoyroyxxx.github.io/BijoyRoyxxx/)** or the live **Crimson Matrix Arena** below!
 
 </details>
 
@@ -460,7 +460,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- PLAYABLE #2: LIVE GITHUB ACTIONS CRIMSON MATRIX ARENA -->
 <a id="crimson-matrix-arena"></a>
-## 🕹️ Crimson Matrix Arena — *Challenge BijoyAI Live!*
+## <img src="https://api.iconify.design/lucide/swords.svg?color=%23E11D48" width="22" height="22" alt="" /> Crimson Matrix Arena — *Challenge BijoyAI Live!*
 
 <!-- ARENA_SVG_START -->
 <p align="center">
@@ -471,7 +471,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 <div align="center">
 
 > **How to play here (GitHub Issue mode):** Click a cell → click **"Create"** on the pre-filled Issue → wait ~12s for GitHub Actions to auto-close it → refresh!  
-> ⚡ Want **0ms instant play** right now? **[![Launch Instant Matrix](https://img.shields.io/badge/PLAY_INSTANT_0MS-CRIMSON_MATRIX-9F1239?style=flat-square&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)** or **[![Launch 3D Arcade](https://img.shields.io/badge/OR_TRY-3D_CYBER_ARCADE-881337?style=flat-square&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)**
+> Want **0ms instant play** right now? **[![Launch Instant Matrix](https://img.shields.io/badge/PLAY_INSTANT_0MS-CRIMSON_MATRIX-9F1239?style=flat-square&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/?game=matrix)** or **[![Launch 3D Arcade](https://img.shields.io/badge/OR_TRY-3D_CYBER_ARCADE-881337?style=flat-square&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)**
 
 <!-- ARENA_CONTROLS_START -->
 | | Col 1 | Col 2 | Col 3 |
@@ -490,7 +490,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- AUTO-UPDATING LIVE TELEMETRY HUD -->
 <a id="live-telemetry"></a>
-## 🧬 Live GitHub Telemetry HUD
+## <img src="https://api.iconify.design/lucide/radar.svg?color=%23E11D48" width="22" height="22" alt="" /> Live GitHub Telemetry HUD
 
 <p align="center">
   <img src="./src/live-telemetry.svg" alt="Auto-Updating Live GitHub Telemetry HUD" width="100%" />
@@ -502,7 +502,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- CODING CADENCE & RECENT COMMIT STREAM -->
 <a id="activity-rhythm"></a>
-### 🔥 Coding Cadence &amp; Recent Commit Stream
+### <img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%23E11D48" width="20" height="20" alt="" /> Coding Cadence &amp; Recent Commit Stream
 
 <p align="center">
   <img src="./src/activity-rhythm.svg" alt="Coding Cadence and Recent Commit Stream" width="100%" />
@@ -514,7 +514,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- LIVE DEPLOYMENT HEALTH & LATENCY MONITOR -->
 <a id="live-uptime"></a>
-### 🟢 Live Deployment Health &amp; Latency Monitor
+### <img src="https://api.iconify.design/lucide/server.svg?color=%234ADE80" width="20" height="20" alt="" /> Live Deployment Health &amp; Latency Monitor
 
 <p align="center">
   <img src="./src/uptime-monitor.svg" alt="Live Deployment Health and Latency Monitor" width="100%" />
@@ -528,20 +528,20 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- COLORFUL FEATURED PROJECTS -->
 <a id="featured-projects"></a>
-## 🚀 Featured Projects
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23E11D48" width="22" height="22" alt="" /> Featured Projects
 
 | Project | Summary | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🍷 ShadowPulse**<br/>![Flagship](https://img.shields.io/badge/FLAGSHIP-BE123C?style=flat-square) | Production API traffic mirroring, real-time contract &amp; latency drift detection, PII scrubbing &amp; automated CI/CD release gates | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | [![Private Repo](https://img.shields.io/badge/Private_Repo-3F3F46?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/SHADOWPULSE)<br/>[![Live Site](https://img.shields.io/badge/LIVE_SITE-E11D48?style=flat-square&logo=vercel&logoColor=white)](https://shadowpulse.in.net)<br/>[![Live Simulator](https://img.shields.io/badge/LIVE_SIMULATOR-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html?demo=shadowpulse) |
-| **🤖 AutoMend**<br/>![AI Agent](https://img.shields.io/badge/AI_AGENT-7C3AED?style=flat-square) | Autonomous multi-agent bug hunter &amp; auto-PR engine with Tree-sitter AST indexing, Docker sandboxes &amp; SSE streaming | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![LangGraph](https://img.shields.io/badge/LangGraph-6D28D9?style=flat-square&logo=langchain&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/AutoMend) |
-| **🛡️ CYBERNEXUS**<br/>![Security](https://img.shields.io/badge/SECURITY-0284C7?style=flat-square) | Passive, explainable website &amp; message trust intelligence combining heuristics, DNS/TLS checks, ML &amp; LLM explanations | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/CYBERNEXUS) |
-| **🚨 RESQNET**<br/>![Civic Tech](https://img.shields.io/badge/CIVIC_TECH-059669?style=flat-square) | Multilingual (EN/BN/HI) disaster-report &amp; emergency coordination portal with Leaflet maps &amp; local Gemma/Ollama extraction | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/RESQNET)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-10B981?style=flat-square&logo=render&logoColor=white)](https://resqnet-7w72.onrender.com/) |
-| **📄 TenderPulse AI**<br/>![RAG AI](https://img.shields.io/badge/RAG_AI-D97706?style=flat-square) | Automated B2B tender, RFP &amp; grant matcher using `nomic-embed-text-v1.5`, Supabase `pgvector` &amp; LLM bid briefs | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/tenderpulseAI)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-B45309?style=flat-square&logo=cloudflareworkers&logoColor=white)](https://tenderpulse-ai.tenderpulse-bijoy.workers.dev)<br/>[![RAG Simulator](https://img.shields.io/badge/RAG_DEMO-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html?demo=tenderpulse) |
-| **⛏️ GEO-SHIELD**<br/>![IoT + ML](https://img.shields.io/badge/IOT_+_ML-DB2777?style=flat-square) | Real-time mine subsidence monitoring, Isolation Forest anomaly detection &amp; TimesFM forecasting early-warning dashboard | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/AI-enabled-Low-Cost-Real-Time-Mine-Subsidence-Monitoring-Prediction-and-Early-Warning-System-)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-F59E0B?style=flat-square&logo=vercel&logoColor=black)](https://ai-enabled-low-cost-real-time-mine.vercel.app/) |
-| **✉️ Email Dashboard**<br/>![Full Stack](https://img.shields.io/badge/FULL_STACK-2563EB?style=flat-square) | Full-stack email campaign &amp; contact management dashboard with automated mail workflows | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/Professional-Email-Dashboard)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://professional-email-dashboard.vercel.app/) |
+| **<img src="https://api.iconify.design/lucide/activity.svg?color=%23E11D48" width="16" height="16" alt="" /> ShadowPulse**<br/>![Flagship](https://img.shields.io/badge/FLAGSHIP-BE123C?style=flat-square) | Production API traffic mirroring, real-time contract &amp; latency drift detection, PII scrubbing &amp; automated CI/CD release gates | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | [![Private Repo](https://img.shields.io/badge/Private_Repo-3F3F46?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/SHADOWPULSE)<br/>[![Live Site](https://img.shields.io/badge/LIVE_SITE-E11D48?style=flat-square&logo=vercel&logoColor=white)](https://shadowpulse.in.net)<br/>[![Live Simulator](https://img.shields.io/badge/LIVE_SIMULATOR-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html?demo=shadowpulse) |
+| **<img src="https://api.iconify.design/lucide/bot.svg?color=%23E11D48" width="16" height="16" alt="" /> AutoMend**<br/>![AI Agent](https://img.shields.io/badge/AI_AGENT-7C3AED?style=flat-square) | Autonomous multi-agent bug hunter &amp; auto-PR engine with Tree-sitter AST indexing, Docker sandboxes &amp; SSE streaming | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![LangGraph](https://img.shields.io/badge/LangGraph-6D28D9?style=flat-square&logo=langchain&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/AutoMend) |
+| **<img src="https://api.iconify.design/lucide/shield-check.svg?color=%23E11D48" width="16" height="16" alt="" /> CYBERNEXUS**<br/>![Security](https://img.shields.io/badge/SECURITY-0284C7?style=flat-square) | Passive, explainable website &amp; message trust intelligence combining heuristics, DNS/TLS checks, ML &amp; LLM explanations | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/CYBERNEXUS) |
+| **<img src="https://api.iconify.design/lucide/siren.svg?color=%23E11D48" width="16" height="16" alt="" /> RESQNET**<br/>![Civic Tech](https://img.shields.io/badge/CIVIC_TECH-059669?style=flat-square) | Multilingual (EN/BN/HI) disaster-report &amp; emergency coordination portal with Leaflet maps &amp; local Gemma/Ollama extraction | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/RESQNET)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-10B981?style=flat-square&logo=render&logoColor=white)](https://resqnet-7w72.onrender.com/) |
+| **<img src="https://api.iconify.design/lucide/file-text.svg?color=%23E11D48" width="16" height="16" alt="" /> TenderPulse AI**<br/>![RAG AI](https://img.shields.io/badge/RAG_AI-D97706?style=flat-square) | Automated B2B tender, RFP &amp; grant matcher using `nomic-embed-text-v1.5`, Supabase `pgvector` &amp; LLM bid briefs | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/tenderpulseAI)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-B45309?style=flat-square&logo=cloudflareworkers&logoColor=white)](https://tenderpulse-ai.tenderpulse-bijoy.workers.dev)<br/>[![RAG Simulator](https://img.shields.io/badge/RAG_DEMO-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html?demo=tenderpulse) |
+| **<img src="https://api.iconify.design/lucide/mountain.svg?color=%23E11D48" width="16" height="16" alt="" /> GEO-SHIELD**<br/>![IoT + ML](https://img.shields.io/badge/IOT_+_ML-DB2777?style=flat-square) | Real-time mine subsidence monitoring (`ESP32`, `VL53L0X`, `MQ-series`, `LoRa`), Isolation Forest &amp; TimesFM forecasting | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/AI-enabled-Low-Cost-Real-Time-Mine-Subsidence-Monitoring-Prediction-and-Early-Warning-System-)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-F59E0B?style=flat-square&logo=vercel&logoColor=black)](https://ai-enabled-low-cost-real-time-mine.vercel.app/) |
+| **<img src="https://api.iconify.design/lucide/mail.svg?color=%23E11D48" width="16" height="16" alt="" /> Email Dashboard**<br/>![Full Stack](https://img.shields.io/badge/FULL_STACK-2563EB?style=flat-square) | Full-stack email campaign &amp; contact management dashboard with automated mail workflows | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/Professional-Email-Dashboard)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://professional-email-dashboard.vercel.app/) |
 
 <details>
-<summary><b>🔍 Click to Inspect System Architectures &amp; Engineering Highlights</b></summary>
+<summary><b>[ARCHITECTURES] Click to Inspect System Architectures &amp; Engineering Highlights</b></summary>
 <br/>
 
 - **ShadowPulse (`shadowpulse.in.net`)**: Mirrors live production traffic synchronously through a **NestJS Reverse Proxy Gateway** into **BullMQ + Redis** replay queues while keeping client response latency unaffected, runs in-memory Luhn-16/Bearer/email PII redaction, encrypts stored diffs with **AES-GCM-256** under **PostgreSQL 16 + pgvector + Row-Level Security (RLS)**, classifies semantic drift via a **FastAPI AI service**, streams telemetry over WebSockets to **Next.js 15 Studio**, and gates pull requests via `shadowpulse-gate.js`.
@@ -557,19 +557,19 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- RESUME, EDUCATION & CURRICULUM VITAE -->
 <a id="resume-cv"></a>
-## 📄 Resume, Education &amp; Curriculum Vitae
+## <img src="https://api.iconify.design/lucide/file-text.svg?color=%23E11D48" width="22" height="22" alt="" /> Resume, Education &amp; Curriculum Vitae
 
 > **Second-Year B.Tech Computer Science &amp; Engineering Undergraduate @ Adamas University (Expected Graduation: July 2029)** — Integrating Microcontrollers &amp; IoT Sensors (`ESP32` / `Arduino` / `LoRa`), Full-Stack TypeScript/Python, AI Agents &amp; API Observability.
 
 | Field | Details |
 | :--- | :--- |
-| **🎓 Degree &amp; University** | **Bachelor of Technology (B.Tech) in CSE (Core)** — Adamas University (Current Year: Second Year • Exp. **July 2029**) |
-| **📚 Relevant Coursework** | Data Structures &amp; Algorithms (`DSA`), Database Management Systems (`DBMS`), Principles of Programming Languages (`PPL`), C/C++ Programming, Digital Logic Design |
-| **🔌 Microcontrollers &amp; IoT** | `ESP32`, `Arduino (Uno / Nano)`, `LoRa Transceivers`, `VL53L0X` ToF Laser-Ranging Sensor, Ultrasonic (`HC-SR04`), `IR Sensors`, `DHT11`/`DHT22`, Gas Sensors (`MQ-7`, `MQ-9`, `MQ-135`) |
-| **💻 Core Software &amp; AI Stack** | `C`, `C++`, `Python`, `TypeScript`, `JavaScript`, `SQL`, `Next.js 15`, `React`, `NestJS`, `FastAPI`, `PyTorch`, `LangGraph`, `PostgreSQL (pgvector + RLS)`, `Docker`, `Cloudflare Workers` |
-| **🛠️ Tools &amp; Engineering Practices** | `Arduino IDE`, `VS Code`, `Git`, `GitHub`, Embedded Firmware, IoT Sensor Integration, API Observability, Data Science &amp; Computer Vision Fundamentals, UI/UX Design, DevOps Basics |
-| **🚀 CV Project Highlights** | **GEO-SHIELD** (`ESP32` + `VL53L0X` + `MQ-series` + `LoRa` telemetry + `Isolation Forest`/`TimesFM`), **ShadowPulse**, **TenderPulse AI**, **AutoMend**, **RESQNET**, **CYBERNEXUS**, **SMART_CAMPUS**, **Email Dashboard**, and academic repos (`DSA`, `DBMS`, `LogicLabs`) |
-| **📞 Direct Contact** | **Phone:** `+91 9382224718` • **Email:** `broy12345joy@gmail.com` • **LinkedIn:** [bijoy-roy-08976a36b](https://www.linkedin.com/in/bijoy-roy-08976a36b) |
+| **<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23E11D48" width="16" height="16" alt="" /> Degree &amp; University** | **Bachelor of Technology (B.Tech) in CSE (Core)** — Adamas University (Current Year: Second Year • Exp. **July 2029**) |
+| **<img src="https://api.iconify.design/lucide/book-open.svg?color=%23E11D48" width="16" height="16" alt="" /> Relevant Coursework** | Data Structures &amp; Algorithms (`DSA`), Database Management Systems (`DBMS`), Principles of Programming Languages (`PPL`), C/C++ Programming, Digital Logic Design |
+| **<img src="https://api.iconify.design/lucide/cpu.svg?color=%23E11D48" width="16" height="16" alt="" /> Microcontrollers &amp; IoT** | `ESP32`, `Arduino (Uno / Nano)`, `LoRa Transceivers`, `VL53L0X` ToF Laser-Ranging Sensor, Ultrasonic (`HC-SR04`), `IR Sensors`, `DHT11`/`DHT22`, Gas Sensors (`MQ-7`, `MQ-9`, `MQ-135`) |
+| **<img src="https://api.iconify.design/lucide/code-2.svg?color=%23E11D48" width="16" height="16" alt="" /> Core Software &amp; AI Stack** | `C`, `C++`, `Python`, `TypeScript`, `JavaScript`, `SQL`, `Next.js 15`, `React`, `NestJS`, `FastAPI`, `PyTorch`, `LangGraph`, `PostgreSQL (pgvector + RLS)`, `Docker`, `Cloudflare Workers` |
+| **<img src="https://api.iconify.design/lucide/wrench.svg?color=%23E11D48" width="16" height="16" alt="" /> Tools &amp; Engineering Practices** | `Arduino IDE`, `VS Code`, `Git`, `GitHub`, Embedded Firmware, IoT Sensor Integration, API Observability, Data Science &amp; Computer Vision Fundamentals, UI/UX Design, DevOps Basics |
+| **<img src="https://api.iconify.design/lucide/rocket.svg?color=%23E11D48" width="16" height="16" alt="" /> CV Project Highlights** | **GEO-SHIELD** (`ESP32` + `VL53L0X` + `MQ-series` + `LoRa` telemetry + `Isolation Forest`/`TimesFM`), **ShadowPulse**, **TenderPulse AI**, **AutoMend**, **RESQNET**, **CYBERNEXUS**, **SMART_CAMPUS**, **Email Dashboard**, and academic repos (`DSA`, `DBMS`, `LogicLabs`) |
+| **<img src="https://api.iconify.design/lucide/phone.svg?color=%23E11D48" width="16" height="16" alt="" /> Direct Contact** | **Phone:** `+91 9382224718` • **Email:** `broy12345joy@gmail.com` • **LinkedIn:** [bijoy-roy-08976a36b](https://www.linkedin.com/in/bijoy-roy-08976a36b) |
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/resume.html" target="_blank">
@@ -581,7 +581,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- Skills Section -->
 <a id="my-skills"></a>
-## My Skills <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="30" height="30" />
+## My Skills <img src="https://api.iconify.design/lucide/cpu.svg?color=%23E11D48" alt="Skills" width="24" height="24" />
 
 ### Languages <img src="https://img.icons8.com/?size=100&id=N5H8YRvduAGy&format=png&color=000000" alt="Code" width="30" height="30" />
 <table>
@@ -665,7 +665,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- GITHUB STATS (HIGH-CONTRAST WINE-RED EDITION) -->
 <a id="github-analytics"></a>
-## 📊 GitHub Analytics
+## <img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%23E11D48" width="22" height="22" alt="" /> GitHub Analytics
 <div align="center">
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BijoyRoyxxx&rank_icon=github&custom_title=Bijoy%20Roy%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&bg_color=0B0A0D&title_color=FAFAFA&icon_color=FB7185&text_color=D4D4D8&border_color=3B232D" alt="Bijoy Roy GitHub Stats"/>
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BijoyRoyxxx&layout=compact&langs_count=6&bg_color=0B0A0D&title_color=FAFAFA&text_color=D4D4D8&border_color=3B232D" alt="Bijoy Roy Top Languages"/>
@@ -697,7 +697,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- ECOSYSTEM MILESTONES -->
 <a id="ecosystem-milestones"></a>
-### 🏆 Ecosystem Highlights
+### <img src="https://api.iconify.design/lucide/award.svg?color=%23E11D48" width="20" height="20" alt="" /> Ecosystem Highlights
 
 <p align="center">
   <img src="./src/achievement-showcase.svg" alt="Interactive Ecosystem Highlights" width="100%" />
@@ -707,7 +707,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- CONTACT ME -->
 <a id="contact-me"></a>
-## 📬 Contact Me
+## <img src="https://api.iconify.design/lucide/send.svg?color=%23E11D48" width="22" height="22" alt="" /> Contact Me
 <table align="center">
   <tr>
     <td align="center" width="96">

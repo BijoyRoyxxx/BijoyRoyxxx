@@ -4,6 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Bijoy Roy • Wine-Red 2D Cyber Arcade (9 Games)</title>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="./icons.js"></script>
 <style>
   :root {
     --bg0: #09090B;
@@ -129,30 +131,30 @@
       </div>
     </div>
     <div class="nav-links">
-      <button class="pill-btn" id="soundBtn">🔊 SFX: ON</button>
-      <a class="pill-link highlight" href="./3d.html">🧊 3D Arcade (8 Games)</a>
-      <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
-      <a class="pill-link" href="./lab.html">🧪 100+ FX Lab</a>
-      <a class="pill-link" href="./atlas.html">🧭 7,026+ Atlas</a>
-      <a class="pill-link" href="./terminal.html">💻 Terminal</a>
-      <a class="pill-link" href="./demos.html">🔬 Demos</a>
-      <a class="pill-link" href="./algo.html">📊 Algo</a>
-      <a class="pill-link" href="./resume.html">📄 Resume</a>
-      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
-      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank">💻 GitHub</a>
+      <button class="pill-btn" id="soundBtn"><i data-lucide="volume-2"></i>SFX: ON</button>
+      <a class="pill-link highlight" href="./3d.html"><i data-lucide="box"></i>3D Arcade (8 Games)</a>
+      <a class="pill-link" href="./tools.html"><i data-lucide="wrench"></i>Dev Toolbox</a>
+      <a class="pill-link" href="./lab.html"><i data-lucide="flask-conical"></i>100+ FX Lab</a>
+      <a class="pill-link" href="./atlas.html"><i data-lucide="compass"></i>7,026+ Atlas</a>
+      <a class="pill-link" href="./terminal.html"><i data-lucide="terminal"></i>Terminal</a>
+      <a class="pill-link" href="./demos.html"><i data-lucide="microscope"></i>Demos</a>
+      <a class="pill-link" href="./algo.html"><i data-lucide="bar-chart-2"></i>Algo</a>
+      <a class="pill-link" href="./resume.html"><i data-lucide="file-text"></i>Resume</a>
+      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank"><i data-lucide="activity"></i>ShadowPulse</a>
+      <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank"><i data-lucide="git-branch"></i>GitHub</a>
     </div>
   </header>
 
   <nav class="tabs">
-    <button class="tab active" data-game="shooter"><strong>🚀 Drift Defender 2D</strong><small>SPACE SHOOTER • WAVES</small></button>
-    <button class="tab" data-game="snake"><strong>🐍 Crimson Serpent 2D</strong><small>NEON SNAKE • COMBOS</small></button>
-    <button class="tab" data-game="breaker"><strong>🧱 Wine Breaker 2D</strong><small>BRICK SMASHER • LEVELS</small></button>
-    <button class="tab" data-game="matrix"><strong>🕹️ Crimson Matrix 2D</strong><small>INSTANT VS AI / 2P</small></button>
-    <button class="tab" data-game="flappy"><strong>⚡ Flappy Pulse 2D</strong><small>LASER GATES • FLYER</small></button>
-    <button class="tab" data-game="g2048"><strong>🔢 Crimson 2048</strong><small>4x4 TILE PUZZLE</small></button>
-    <button class="tab" data-game="asteroids"><strong>☄️ Meteor Storm 2D</strong><small>360° VECTOR SHOOTER</small></button>
-    <button class="tab" data-game="memory"><strong>🧠 Neon Memory 2D</strong><small>CYBER PAIR MATCH</small></button>
-    <button class="tab" data-game="dodger"><strong>🏎️ Crimson Dodger 2D</strong><small>5-LANE HYPER RUNNER</small></button>
+    <button class="tab active" data-game="shooter"><strong><i data-lucide="crosshair"></i>Drift Defender 2D</strong><small>SPACE SHOOTER • WAVES</small></button>
+    <button class="tab" data-game="snake"><strong><i data-lucide="git-branch"></i>Crimson Serpent 2D</strong><small>NEON SNAKE • COMBOS</small></button>
+    <button class="tab" data-game="breaker"><strong><i data-lucide="grid-3x3"></i>Wine Breaker 2D</strong><small>BRICK SMASHER • LEVELS</small></button>
+    <button class="tab" data-game="matrix"><strong><i data-lucide="swords"></i>Crimson Matrix 2D</strong><small>INSTANT VS AI / 2P</small></button>
+    <button class="tab" data-game="flappy"><strong><i data-lucide="zap"></i>Flappy Pulse 2D</strong><small>LASER GATES • FLYER</small></button>
+    <button class="tab" data-game="g2048"><strong><i data-lucide="hash"></i>Crimson 2048</strong><small>4x4 TILE PUZZLE</small></button>
+    <button class="tab" data-game="asteroids"><strong><i data-lucide="sparkles"></i>Meteor Storm 2D</strong><small>360° VECTOR SHOOTER</small></button>
+    <button class="tab" data-game="memory"><strong><i data-lucide="cpu"></i>Neon Memory 2D</strong><small>CYBER PAIR MATCH</small></button>
+    <button class="tab" data-game="dodger"><strong><i data-lucide="gauge"></i>Crimson Dodger 2D</strong><small>5-LANE HYPER RUNNER</small></button>
   </nav>
 
   <main class="stage-card">
@@ -165,7 +167,7 @@
       </div>
       <div class="hud-actions">
         <button class="pill-btn" id="modeBtn" style="display:none;">MODE</button>
-        <button class="btn-primary" id="restartBtn">🔄 Restart / New Game</button>
+        <button class="btn-primary" id="restartBtn"><i data-lucide="rotate-ccw"></i>Restart / New Game</button>
       </div>
     </div>
 
@@ -176,11 +178,11 @@
     <div class="controls-bar">
       <div id="controlsHint">Controls: Move with Mouse / Touch / A-D / Arrows • Space or Click to Fire!</div>
       <div class="dpad" id="touchControls">
-        <button data-act="left">◀</button>
-        <button data-act="up">▲</button>
-        <button data-act="down">▼</button>
-        <button data-act="right">▶</button>
-        <button data-act="fire">⚡</button>
+        <button data-act="left"><i data-lucide="chevron-left"></i></button>
+        <button data-act="up"><i data-lucide="chevron-up"></i></button>
+        <button data-act="down"><i data-lucide="chevron-down"></i></button>
+        <button data-act="right"><i data-lucide="chevron-right"></i></button>
+        <button data-act="fire"><i data-lucide="crosshair"></i></button>
       </div>
     </div>
   </main>
@@ -223,7 +225,7 @@
       o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + dur);
     } catch {}
   }
-  soundBtn.onclick = () => { sfxOn = !sfxOn; soundBtn.textContent = sfxOn ? "🔊 SFX: ON" : "🔇 SFX: OFF"; };
+  soundBtn.onclick = () => { sfxOn = !sfxOn; soundBtn.innerHTML = sfxOn ? '<i data-lucide="volume-2"></i>SFX: ON' : '<i data-lucide="volume-x"></i>SFX: OFF'; if (window.hydrateIcons) window.hydrateIcons(); };
   function getBest(k) { return Number(localStorage.getItem("bijoy_arcade_" + k) || 0); }
   function setBest(k, v, lowerBetter = false) {
     const prev = getBest(k);
@@ -287,7 +289,7 @@
       this.x = W / 2; this.hp = 3; this.score = 0; this.wave = 1; this.over = false;
       this.bullets = []; this.enemies = []; this.orbs = []; this.spawnTimer = 25; this.shake = 0; particles = [];
       hudTitle.textContent = "DRIFT DEFENDER"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("shooter"));
-      hudExtra.textContent = "HP ♥♥♥ | WAVE 1"; controlsHint.textContent = "Move: Mouse / Touch / A-D / Arrows • Shoot: Space / Click"; modeBtn.style.display = "none";
+      hudExtra.textContent = "HP 3/3 | WAVE 1"; controlsHint.textContent = "Move: Mouse / Touch / A-D / Arrows • Shoot: Space / Click"; modeBtn.style.display = "none";
     },
     fire() {
       if (this.over || this.cd > 0) return;
@@ -316,7 +318,7 @@
               if (e.hp <= 0) {
                 this.score += e.pts; this.wave = 1 + Math.floor(this.score / 250);
                 hudScore.textContent = String(this.score); setBest("shooter", this.score);
-                hudExtra.textContent = `HP ${"♥".repeat(this.hp)} | WAVE ${this.wave}`;
+                hudExtra.textContent = `HP ${this.hp}/3 | WAVE ${this.wave}`;
                 spawnParticles(e.x, e.y, e.color, 18); beep(240, 0.1, "sawtooth", 0.08);
                 if (Math.random() < 0.25) this.orbs.push({ x: e.x, y: e.y, vy: 2.2 });
                 this.enemies.splice(i, 1);
@@ -326,7 +328,7 @@
           }
           if (this.enemies[i] && e.y > H - 20) {
             this.enemies.splice(i, 1); this.hp--; this.shake = 10; beep(120, 0.2, "sawtooth", 0.12);
-            hudExtra.textContent = `HP ${"♥".repeat(Math.max(0, this.hp))} | WAVE ${this.wave}`;
+            hudExtra.textContent = `HP ${Math.max(0, this.hp)}/3 | WAVE ${this.wave}`;
             if (this.hp <= 0) this.over = true;
           }
         }
@@ -335,7 +337,7 @@
           if (Math.hypot(o.x - this.x, o.y - this.y) < 30) {
             this.score += 40; if (this.hp < 3) this.hp++;
             hudScore.textContent = String(this.score); setBest("shooter", this.score);
-            hudExtra.textContent = `HP ${"♥".repeat(this.hp)} | WAVE ${this.wave}`;
+            hudExtra.textContent = `HP ${this.hp}/3 | WAVE ${this.wave}`;
             spawnParticles(o.x, o.y, "#4ADE80", 14); beep(880, 0.09, "sine", 0.08); this.orbs.splice(i, 1);
           } else if (o.y > H + 20) this.orbs.splice(i, 1);
         }
@@ -417,7 +419,7 @@
       this.px = W / 2; this.pw = 118; this.score = 0; this.lives = 3; this.level = 1; this.over = false;
       this.resetBall(); this.buildBricks(); particles = [];
       hudTitle.textContent = "WINE BREAKER"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("breaker"));
-      hudExtra.textContent = "LIVES ♥♥♥ | LVL 1"; controlsHint.textContent = "Paddle: Mouse / Touch / A-D / Arrows"; modeBtn.style.display = "none";
+      hudExtra.textContent = "LIVES 3/3 | LVL 1"; controlsHint.textContent = "Paddle: Mouse / Touch / A-D / Arrows"; modeBtn.style.display = "none";
     },
     resetBall() { this.balls = [{ x: this.px, y: H - 50, vx: (Math.random() > 0.5 ? 1 : -1) * 4.2, vy: -4.6 }]; },
     buildBricks() {
@@ -444,8 +446,8 @@
           }
           if (b.y > H + 12) this.balls.splice(i, 1);
         }
-        if (this.balls.length === 0) { this.lives--; beep(140, 0.2, "sawtooth", 0.1); hudExtra.textContent = `LIVES ${"♥".repeat(Math.max(0, this.lives))} | LVL ${this.level}`; if (this.lives <= 0) this.over = true; else this.resetBall(); }
-        if (this.bricks.length === 0) { this.level++; this.buildBricks(); this.resetBall(); hudExtra.textContent = `LIVES ${"♥".repeat(this.lives)} | LVL ${this.level}`; }
+        if (this.balls.length === 0) { this.lives--; beep(140, 0.2, "sawtooth", 0.1); hudExtra.textContent = `LIVES ${Math.max(0, this.lives)}/3 | LVL ${this.level}`; if (this.lives <= 0) this.over = true; else this.resetBall(); }
+        if (this.bricks.length === 0) { this.level++; this.buildBricks(); this.resetBall(); hudExtra.textContent = `LIVES ${this.lives}/3 | LVL ${this.level}`; }
       }
       drawBackdrop();
       for (const k of this.bricks) {
@@ -633,7 +635,7 @@
       this.hp = 3; this.score = 0; this.wave = 1; this.cd = 0; this.inv = 40; this.over = false; this.bullets = []; particles = [];
       this.spawnRocks(5);
       hudTitle.textContent = "METEOR STORM 2D"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("asteroids"));
-      hudExtra.textContent = "HP ♥♥♥ | WAVE 1"; controlsHint.textContent = "Rotate: A/D or Arrows • Thrust: W/Up • Shoot: Space / Click"; modeBtn.style.display = "none";
+      hudExtra.textContent = "HP 3/3 | WAVE 1"; controlsHint.textContent = "Rotate: A/D or Arrows • Thrust: W/Up • Shoot: Space / Click"; modeBtn.style.display = "none";
     },
     spawnRocks(n) {
       this.rocks = [];
@@ -673,13 +675,13 @@
                 this.rocks.push({ x: r.x, y: r.y, vx: (Math.random() - 0.5) * 3.4, vy: (Math.random() - 0.5) * 3.4, r: r.r * 0.56, rot: 0 });
                 this.rocks.push({ x: r.x, y: r.y, vx: (Math.random() - 0.5) * 3.4, vy: (Math.random() - 0.5) * 3.4, r: r.r * 0.56, rot: 1 });
               }
-              if (this.rocks.length === 0) { this.wave++; this.spawnRocks(4 + this.wave); hudExtra.textContent = `HP ${"♥".repeat(this.hp)} | WAVE ${this.wave}`; }
+              if (this.rocks.length === 0) { this.wave++; this.spawnRocks(4 + this.wave); hudExtra.textContent = `HP ${this.hp}/3 | WAVE ${this.wave}`; }
               break;
             }
           }
           if (this.rocks[i] && this.inv <= 0 && Math.hypot(this.x - r.x, this.y - r.y) < r.r + 12) {
             this.hp--; this.inv = 70; spawnParticles(this.x, this.y, "#FDE68A", 18); beep(120, 0.2, "sawtooth", 0.12);
-            hudExtra.textContent = `HP ${"♥".repeat(Math.max(0, this.hp))} | WAVE ${this.wave}`;
+            hudExtra.textContent = `HP ${Math.max(0, this.hp)}/3 | WAVE ${this.wave}`;
             if (this.hp <= 0) this.over = true;
           }
         }
@@ -706,7 +708,7 @@
   const memory = {
     cards: [], flipped: [], matched: 0, moves: 0, lock: false, over: false,
     init() {
-      const syms = ["🍷", "⚡", "🚀", "🛡️", "🤖", "🧬", "🔥", "💎"];
+      const syms = ["API", "SQL", "AST", "JWT", "RAG", "TLS", "K8S", "GIT"];
       const deck = [...syms, ...syms].sort(() => Math.random() - 0.5);
       this.cards = deck.map(sym => ({ sym, open: false, done: false }));
       this.flipped = []; this.matched = 0; this.moves = 0; this.lock = false; this.over = false; particles = [];
@@ -747,7 +749,7 @@
         ctx.strokeStyle = c.done ? "#4ADE80" : (c.open ? "#FDE68A" : "#6B2A3E"); ctx.lineWidth = 2;
         ctx.beginPath(); ctx.roundRect(cx, cy, w, h, 12); ctx.fill(); ctx.stroke();
         ctx.textAlign = "center";
-        if (c.open || c.done) { ctx.font = "36px system-ui"; ctx.fillText(c.sym, cx + w / 2, cy + h / 2 + 12); }
+        if (c.open || c.done) { ctx.fillStyle = c.done ? "#86EFAC" : "#FDE68A"; ctx.font = "bold 20px ui-monospace, Consolas, monospace"; ctx.fillText(c.sym, cx + w / 2, cy + h / 2 + 7); }
         else { ctx.fillStyle = "#E4E4E7"; ctx.font = "bold 20px monospace"; ctx.fillText("?", cx + w / 2, cy + h / 2 + 7); }
       }
       stepParticles(); if (this.over) overlayEnd("MEMORY MATRIX CLEARED!", `MOVES: ${this.moves} • Click Board to Play Again`);
@@ -760,7 +762,7 @@
     init() {
       this.lane = 2; this.lx = W / 2; this.items = []; this.score = 0; this.speed = 4.5; this.hp = 3; this.over = false; this.timer = 15; particles = [];
       hudTitle.textContent = "CRIMSON DODGER 2D"; hudScore.textContent = "0"; hudBest.textContent = String(getBest("dodger"));
-      hudExtra.textContent = "HP ♥♥♥"; controlsHint.textContent = "Shift Lanes: A/D, Arrows, or Click/Tap Lane • Dodge Blocks & Grab Gold!"; modeBtn.style.display = "none";
+      hudExtra.textContent = "HP 3/3"; controlsHint.textContent = "Shift Lanes: A/D, Arrows, or Click/Tap Lane • Dodge Blocks & Grab Gold!"; modeBtn.style.display = "none";
     },
     laneX(l) { return 180 + l * 100; },
     shift(d) { if (!this.over) { this.lane = Math.max(0, Math.min(4, this.lane + d)); beep(500, 0.03); } },
@@ -780,7 +782,7 @@
           if (Math.abs(it.y - (H - 56)) < 28 && Math.abs(ix - this.lx) < 34) {
             this.items.splice(i, 1);
             if (it.kind === "coin") { this.score += 50; spawnParticles(ix, H - 56, "#FDE68A", 12); beep(820, 0.07); }
-            else { this.hp--; spawnParticles(ix, H - 56, "#FB7185", 18); beep(130, 0.18, "sawtooth", 0.12); hudExtra.textContent = `HP ${"♥".repeat(Math.max(0, this.hp))}`; if (this.hp <= 0) this.over = true; }
+            else { this.hp--; spawnParticles(ix, H - 56, "#FB7185", 18); beep(130, 0.18, "sawtooth", 0.12); hudExtra.textContent = `HP ${Math.max(0, this.hp)}/3`; if (this.hp <= 0) this.over = true; }
             hudScore.textContent = String(this.score); setBest("dodger", this.score);
           } else if (it.y > H + 30) this.items.splice(i, 1);
         }

@@ -2053,15 +2053,15 @@ window.buildAtlasCatalog = function buildAtlasCatalog() {
     });
   });
 
-  const COMMIT_EMOJIS = [
-    ["✨ feat:", "New user-facing capability or module"], ["🐛 fix:", "Bug or race condition patch"],
-    ["🔒 sec:", "Security hardening, CSP, or secret scrubbing"], ["⚡ perf:", "Latency, bundle, or query optimization"],
-    ["🎨 ui:", "High-contrast visual or motion graphics polish"], ["♻️ refactor:", "Code cleanup preserving behavior"],
-    ["🧪 test:", "Unit, integration, or Playwright smoke suite"], ["📝 docs:", "README, architecture, or API docstring updates"],
-    ["🚀 deploy:", "Release bump, GitHub Pages, or build trigger"], ["🐳 docker:", "Container image, Compose, or healthcheck update"]
+  const COMMIT_PREFIXES = [
+    ["feat:", "New user-facing capability or module"], ["fix:", "Bug or race condition patch"],
+    ["sec:", "Security hardening, CSP, or secret scrubbing"], ["perf:", "Latency, bundle, or query optimization"],
+    ["ui:", "High-contrast visual or motion graphics polish"], ["refactor:", "Code cleanup preserving behavior"],
+    ["test:", "Unit, integration, or Playwright smoke suite"], ["docs:", "README, architecture, or API docstring updates"],
+    ["deploy:", "Release bump, GitHub Pages, or build trigger"], ["docker:", "Container image, Compose, or healthcheck update"]
   ];
-  COMMIT_EMOJIS.forEach(([pre, d]) => {
-    push("sym", "GIT • GITMOJI", `Commit "${pre}"`, d, { kind: "copy", out: `${pre} describe change concisely`, copy: `${pre} ` });
+  COMMIT_PREFIXES.forEach(([pre, d]) => {
+    push("sym", "GIT • COMMIT", `Commit "${pre}"`, d, { kind: "copy", out: `${pre} describe change concisely`, copy: `${pre} ` });
   });
 
   // 6I. Pairwise Common Engineering Ratios & Byte/Pixel/Rate Conversion Matrix (+500 clean structured calculators to surpass 6,850+ seamlessly!)
