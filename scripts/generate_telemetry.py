@@ -18,8 +18,11 @@ UPTIME_OUT_PATH = Path(__file__).resolve().parent.parent / "src" / "uptime-monit
 
 LIVE_ENDPOINTS: list[tuple[str, str, str]] = [
     ("ShadowPulse", "https://shadowpulse.in.net", "Flagship API Observability"),
+    ("TenderPulse AI", "https://tenderpulse-ai.tenderpulse-bijoy.workers.dev", "RAG Tender & RFP Matcher"),
     ("2D / 3D Cyber Arcade", "https://bijoyroyxxx.github.io/BijoyRoyxxx/", "17 Live Canvas Games"),
     ("Dev Utility Toolbox", "https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html", "6 Client-Side Tools"),
+    ("100+ FX Lab", "https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html", "100 Shaders, Audio & Tools"),
+    ("7,026+ Dev Atlas", "https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html", "7,026 Searchable Utilities"),
     ("GEO-SHIELD", "https://ai-enabled-low-cost-real-time-mine.vercel.app/", "Mine Subsidence AI"),
     ("Email Dashboard", "https://professional-email-dashboard.vercel.app/", "Campaign Mail Suite"),
     ("RESQNET", "https://resqnet-7w72.onrender.com/", "Disaster Coordination"),
@@ -300,7 +303,9 @@ def render_uptime_svg(synced_at: str) -> None:
             f"</g>"
         )
 
-    uptime_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 268" width="100%" fill="none">
+    rows = (len(LIVE_ENDPOINTS) + 2) // 3
+    svg_h = 84 + rows * 92
+    uptime_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 {svg_h}" width="100%" fill="none">
   <defs>
     <linearGradient id="upBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B0A0D"/>
@@ -313,7 +318,7 @@ def render_uptime_svg(synced_at: str) -> None:
       <stop offset="100%" stop-color="#3F232D"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="1098" height="266" rx="16" fill="url(#upBg)" stroke="url(#upBorder)" stroke-width="1.4"/>
+  <rect x="1" y="1" width="1098" height="{svg_h - 2}" rx="16" fill="url(#upBg)" stroke="url(#upBorder)" stroke-width="1.4"/>
   <path d="M 1 17 A 16 16 0 0 1 17 1 H 1083 A 16 16 0 0 1 1099 17 V 50 H 1 Z" fill="#161318"/>
   <line x1="1" y1="50" x2="1099" y2="50" stroke="#3B232D" stroke-width="1"/>
   <circle cx="26" cy="26" r="4.5" fill="#4ADE80">
