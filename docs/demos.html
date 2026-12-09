@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bijoy Roy • Live ShadowPulse &amp; TenderPulse AI Simulators</title>
+<style>
+  :root {
+    --bg0: #09090B;
+    --bg1: #110F13;
+    --panel: #151217;
+    --border: #3B232D;
+    --wine: #9F1239;
+    --wine-hi: #BE123C;
+    --rose: #FB7185;
+    --soft: #D4D4D8;
+    --gold: #FDE68A;
+    --text: #FAFAFA;
+    --muted: #A1A1AA;
+    --ok: #86EFAC;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background: radial-gradient(ellipse 920px 380px at 50% -10%, rgba(159, 18, 57, 0.2), transparent 70%), var(--bg0);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 20px 16px 52px;
+  }
+  .shell { width: 100%; max-width: 1120px; display: flex; flex-direction: column; gap: 15px; }
+  .topbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 14px 20px; border-radius: 14px;
+    background: var(--bg1); border: 1px solid var(--border);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .pulse-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--rose); animation: pulse 1.8s infinite; }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.3); opacity: 0.5; } }
+  .brand h1 { font-size: 17px; font-weight: 700; }
+  .brand span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--muted); }
+  .nav-links { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .pill-link {
+    text-decoration: none; color: var(--soft); background: #1A161C;
+    border: 1px solid var(--border); padding: 6px 11px; border-radius: 9px;
+    font-size: 12px; font-weight: 600; transition: all 0.15s ease;
+  }
+  .pill-link:hover { border-color: var(--wine); background: #27151D; color: #FFFFFF; }
+  .tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+  .tab {
+    background: var(--bg1); border: 1px solid var(--border); color: var(--soft);
+    border-radius: 12px; padding: 12px 16px; cursor: pointer; text-align: left;
+    display: flex; flex-direction: column; gap: 3px; transition: all 0.15s ease;
+  }
+  .tab strong { color: #FAFAFA; font-size: 14px; }
+  .tab span { font-family: ui-monospace, Consolas, monospace; font-size: 11px; color: var(--muted); }
+  .tab.active { border-color: var(--wine-hi); background: #26121A; box-shadow: inset 0 1px 0 rgba(255,255,255,0.1); }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+    padding: 20px; display: none; flex-direction: column; gap: 14px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
+  }
+  .card.active { display: flex; }
+  .card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+  .card-head h2 { font-size: 17px; color: #FAFAFA; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  label { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: var(--soft); display: block; margin-bottom: 6px; font-weight: 600; }
+  textarea, input[type="text"], input[type="number"] {
+    width: 100%; background: #0B0A0D; border: 1px solid var(--border); color: var(--text);
+    border-radius: 10px; padding: 10px 12px; font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; outline: none;
+  }
+  textarea { min-height: 155px; resize: vertical; line-height: 1.5; }
+  textarea:focus, input:focus { border-color: var(--rose); }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn-act {
+    background: #881337; color: #FFFFFF; border: 1px solid var(--wine-hi);
+    padding: 8px 14px; border-radius: 9px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+  }
+  .btn-act:hover { background: #9F1239; }
+  .btn-sec {
+    background: #1C1720; color: var(--soft); border: 1px solid var(--border);
+    padding: 8px 13px; border-radius: 9px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .btn-sec:hover { border-color: var(--rose); color: #FFFFFF; }
+  .out-box {
+    background: #0B0A0D; border: 1px solid #35232B; border-radius: 11px; padding: 14px;
+    font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; line-height: 1.55;
+    white-space: pre-wrap; word-break: break-word; color: #E4E4E7;
+  }
+  .tender-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; }
+  .t-card {
+    background: #0B0A0D; border: 1px solid #302229; border-radius: 10px; padding: 12px;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .t-score { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; font-weight: 700; color: var(--ok); }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="pulse-dot"></div>
+      <div>
+        <h1>BIJOY ROY // LIVE ARCHITECTURE &amp; AI SIMULATORS</h1>
+        <span>INTERACTIVE SHADOWPULSE DRIFT GATE &amp; TENDERPULSE RAG MATCHER</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a class="pill-link" href="./index.html">🕹️ 2D Arcade</a>
+      <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
+      <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
+      <a class="pill-link" href="./lab.html">🧪 100+ Lab</a>
+      <a class="pill-link" href="./atlas.html">🧭 7,026+ Atlas</a>
+      <a class="pill-link" href="./terminal.html">💻 Terminal</a>
+      <a class="pill-link" href="./algo.html">📊 Algo Lab</a>
+      <a class="pill-link" href="./resume.html">📄 Resume</a>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" data-demo="shadowpulse">
+      <strong>🍷 ShadowPulse — API Drift, PII Scrub &amp; CI Gate Simulator</strong>
+      <span>Prod vs. Staging Contract Diff + Luhn/Bearer Scrubber + Release Gate Verdict</span>
+    </button>
+    <button class="tab" data-demo="tenderpulse">
+      <strong>📄 TenderPulse AI — Vector RAG Tender Matcher Simulator</strong>
+      <span>Semantic Keyword Cosine Scoring + pgvector Top-K Ranking + Bid Brief Draft</span>
+    </button>
+  </div>
+
+  <!-- SIMULATOR 1: SHADOWPULSE -->
+  <section class="card active" id="panel-shadowpulse">
+    <div class="card-head">
+      <h2>ShadowPulse Production Traffic Shadow &amp; CI Gate Simulator</h2>
+      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">Launch Real App ↗ shadowpulse.in.net</a>
+    </div>
+    <div class="btn-row">
+      <button class="btn-sec sp-pre" data-pre="drift">Preset: Billing Drift</button>
+      <button class="btn-sec sp-pre" data-pre="pii">Preset: PII Leak Scrub</button>
+      <button class="btn-sec sp-pre" data-pre="latency">Preset: 21x Latency Spike</button>
+      <button class="btn-sec sp-pre" data-pre="clean">Preset: Clean Parity</button>
+    </div>
+    <div class="grid-2">
+      <div>
+        <label>PRODUCTION RESPONSE PAYLOAD (JSON)</label>
+        <textarea id="spProd"></textarea>
+      </div>
+      <div>
+        <label>STAGING SHADOW RESPONSE PAYLOAD (JSON)</label>
+        <textarea id="spStage"></textarea>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div>
+        <label>PROD P99 LATENCY (MS)</label>
+        <input type="number" id="spLatProd" value="42" />
+      </div>
+      <div>
+        <label>STAGING P99 LATENCY (MS)</label>
+        <input type="number" id="spLatStage" value="58" />
+      </div>
+    </div>
+    <div class="btn-row">
+      <button class="btn-act" id="btnRunSp">🚀 Run ShadowPulse CI Release Gate</button>
+    </div>
+    <div class="grid-2">
+      <div>
+        <label>IN-MEMORY SCRUBBED REPLAY (ZERO PII ON DISK)</label>
+        <div class="out-box" id="spScrubOut"></div>
+      </div>
+      <div>
+        <label>SHADOWPULSE-GATE.JS CI VERDICT &amp; DRIFT REPORT</label>
+        <div class="out-box" id="spGateOut"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMULATOR 2: TENDERPULSE AI -->
+  <section class="card" id="panel-tenderpulse">
+    <div class="card-head">
+      <h2>TenderPulse AI — RAG Tender &amp; RFP Matching Simulator</h2>
+      <a class="pill-link" href="https://tenderpulse-ai.tenderpulse-bijoy.workers.dev" target="_blank">Launch Live App ↗ Cloudflare Workers</a>
+    </div>
+    <div class="grid-2">
+      <div>
+        <label>COMPANY CAPABILITY / RFP SEARCH PROFILE</label>
+        <input type="text" id="tpQuery" value="fastapi pgvector ai security observability anomaly detection cloudflare" />
+      </div>
+      <div>
+        <label>MIN COSINE SIMILARITY THRESHOLD (0.05 – 0.90)</label>
+        <input type="number" id="tpThresh" step="0.05" min="0.05" max="0.90" value="0.15" />
+      </div>
+    </div>
+    <div class="btn-row">
+      <button class="btn-act" id="btnRunTp">🔍 Match B2B Tenders &amp; Generate Bid Brief</button>
+    </div>
+    <div class="tender-list" id="tpMatches"></div>
+    <div>
+      <label>GENERATED LLM EXECUTIVE BID BRIEF DRAFT</label>
+      <div class="out-box" id="tpBrief"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+(() => {
+  const tabs = document.querySelectorAll(".tab[data-demo]");
+  function openDemo(name) {
+    const id = name === "tenderpulse" ? "tenderpulse" : "shadowpulse";
+    tabs.forEach(t => t.classList.toggle("active", t.dataset.demo === id));
+    document.querySelectorAll(".card").forEach(c => c.classList.toggle("active", c.id === "panel-" + id));
+  }
+  tabs.forEach(t => t.addEventListener("click", () => openDemo(t.dataset.demo)));
+  openDemo(new URLSearchParams(location.search).get("demo") || "shadowpulse");
+
+  // ==================== SHADOWPULSE SIMULATOR ====================
+  const PRESETS = {
+    drift: {
+      prod: '{\n  "currency": "INR",\n  "amount": 1999,\n  "status": "ok",\n  "user_id": "usr_912"\n}',
+      stage: '{\n  "currency": "INR",\n  "amount": 19.99,\n  "status": "ok",\n  "extra_flag": true\n}',
+      lp: 42, ls: 48
+    },
+    pii: {
+      prod: '{\n  "email": "broy12345joy@gmail.com",\n  "card": "4111-1111-1111-1234",\n  "auth": "Bearer eyJhbGciOiJIUzI1NiJ9.secretPayload",\n  "status": "ok"\n}',
+      stage: '{\n  "email": "broy12345joy@gmail.com",\n  "card": "4111-1111-1111-1234",\n  "auth": "Bearer eyJhbGciOiJIUzI1NiJ9.secretPayload",\n  "status": "ok"\n}',
+      lp: 40, ls: 41
+    },
+    latency: {
+      prod: '{\n  "ok": true,\n  "items": 25\n}',
+      stage: '{\n  "ok": true,\n  "items": 25\n}',
+      lp: 42, ls: 890
+    },
+    clean: {
+      prod: '{\n  "service": "shadowpulse",\n  "healthy": true,\n  "version": "1.5.0"\n}',
+      stage: '{\n  "service": "shadowpulse",\n  "healthy": true,\n  "version": "1.5.0"\n}',
+      lp: 38, ls: 40
+    }
+  };
+
+  function scrubPii(txt) {
+    let n = 0;
+    const red = txt
+      .replace(/Bearer\s+[A-Za-z0-9._~+/-]+=*/gi, () => { n++; return "Bearer [REDACTED_BEARER]"; })
+      .replace(/\b(?:\d{4}[- ]?){3}\d{4}\b/g, () => { n++; return "[REDACTED_CC]"; })
+      .replace(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g, () => { n++; return "[REDACTED_EMAIL]"; });
+    return { red, count: n };
+  }
+
+  function diffJson(a, b, p = "") {
+    const res = [];
+    const keys = new Set([...Object.keys(a || {}), ...Object.keys(b || {})]);
+    for (const k of keys) {
+      const path = p ? `${p}.${k}` : k;
+      if (!(k in b)) res.push(`- BREAKING REMOVED: ${path}`);
+      else if (!(k in a)) res.push(`+ ADDED FIELD: ${path}`);
+      else if (typeof a[k] !== typeof b[k]) res.push(`! TYPE DRIFT: ${path} (${typeof a[k]} -> ${typeof b[k]})`);
+      else if (typeof a[k] === "object" && a[k] && b[k] && !Array.isArray(a[k])) res.push(...diffJson(a[k], b[k], path));
+      else if (JSON.stringify(a[k]) !== JSON.stringify(b[k])) {
+        const scaleRisk = (typeof a[k] === "number" && Number.isInteger(a[k]) && !Number.isInteger(b[k])) ? " [INT->FLOAT RISK]" : "";
+        res.push(`~ VALUE DRIFT: ${path}: ${JSON.stringify(a[k])} -> ${JSON.stringify(b[k])}${scaleRisk}`);
+      }
+    }
+    return res;
+  }
+
+  function runSp() {
+    const pTxt = document.getElementById("spProd").value;
+    const sTxt = document.getElementById("spStage").value;
+    const lp = Math.max(1, parseFloat(document.getElementById("spLatProd").value) || 42);
+    const ls = Math.max(1, parseFloat(document.getElementById("spLatStage").value) || 48);
+
+    const scrubbed = scrubPii(sTxt);
+    document.getElementById("spScrubOut").textContent =
+      `PII Patterns Masked: ${scrubbed.count} (AES-GCM-256 ready)\n` + scrubbed.red;
+
+    try {
+      const pa = JSON.parse(pTxt), pb = JSON.parse(sTxt);
+      const diffs = diffJson(pa, pb);
+      const ratio = ls / lp;
+      const latFail = ratio >= 3.0;
+      const breaking = diffs.some(d => d.includes("REMOVED") || d.includes("TYPE DRIFT") || d.includes("INT->FLOAT"));
+      const block = breaking || latFail;
+      const gate = {
+        gate: "shadowpulse-gate.js",
+        verdict: block ? "BLOCK_RELEASE" : "PASS",
+        exit_code: block ? 1 : 0,
+        pii_scrubbed_fields: scrubbed.count,
+        latency_p99_ratio: Number(ratio.toFixed(2)) + "x",
+        findings: diffs.length ? diffs : ["ZERO CONTRACT DRIFT"]
+      };
+      const el = document.getElementById("spGateOut");
+      el.textContent = JSON.stringify(gate, null, 2);
+      el.style.color = block ? "#FDA4AF" : "#86EFAC";
+    } catch (e) {
+      document.getElementById("spGateOut").textContent = `❌ Invalid JSON: ${e.message}`;
+    }
+  }
+
+  function loadSpPreset(name) {
+    const pr = PRESETS[name] || PRESETS.drift;
+    document.getElementById("spProd").value = pr.prod;
+    document.getElementById("spStage").value = pr.stage;
+    document.getElementById("spLatProd").value = pr.lp;
+    document.getElementById("spLatStage").value = pr.ls;
+    runSp();
+  }
+  document.querySelectorAll(".sp-pre").forEach(b => b.addEventListener("click", () => loadSpPreset(b.dataset.pre)));
+  document.getElementById("btnRunSp").addEventListener("click", runSp);
+  loadSpPreset("drift");
+
+  // ==================== TENDERPULSE AI SIMULATOR ====================
+  const TENDERS = [
+    { id: "RFP-2026-041", org: "FinCloud Regulatory Ops", budget: "$180K", tags: "fastapi pgvector ai security observability anomaly detection pii api contract", desc: "Real-time API traffic compliance, PII redaction & semantic regression monitoring portal." },
+    { id: "RFP-2026-088", org: "National Infrastructure Grid", budget: "$240K", tags: "iot timeseries anomaly detection python scikit-learn timesfm websocket dashboard", desc: "Real-time sensor subsidence & structural anomaly forecasting dashboard." },
+    { id: "RFP-2026-109", org: "Enterprise Procurement Hub", budget: "$125K", tags: "rag embeddings pgvector supabase fastapi b2b tender rfp matching cloudflare", desc: "Semantic procurement document matching using 768-dim vector search & automated briefs." },
+    { id: "RFP-2026-142", org: "Civic Emergency Directorate", budget: "$95K", tags: "multilingual leaflet react typescript fastapi postgresql emergency dispatch", desc: "Multilingual incident triage map portal with local LLM entity extraction." },
+    { id: "RFP-2026-177", org: "DevSecOps Automation Lab", budget: "$150K", tags: "langgraph docker sandbox ast python automated testing github pr ci", desc: "Autonomous repository triage, sandbox patch reproduction & automated pull request bot." },
+    { id: "RFP-2026-205", org: "FinServe Digital Marketing", budget: "$60K", tags: "react email campaign crm automation workflow javascript python analytics", desc: "Multi-tenant email campaign builder and contact lifecycle dashboard." }
+  ];
+
+  function tokenize(s) {
+    return new Set(s.toLowerCase().split(/[^a-z0-9]+/).filter(x => x.length >= 2));
+  }
+
+  function runTp() {
+    const qToks = tokenize(document.getElementById("tpQuery").value);
+    const minScore = parseFloat(document.getElementById("tpThresh").value) || 0.15;
+    const scored = TENDERS.map(t => {
+      const dToks = tokenize(t.tags + " " + t.desc + " " + t.org);
+      let inter = 0;
+      qToks.forEach(w => { if (dToks.has(w)) inter++; });
+      const cos = qToks.size ? inter / Math.sqrt(qToks.size * dToks.size) : 0;
+      const overlap = [...qToks].filter(w => dToks.has(w));
+      return { ...t, score: cos, overlap };
+    }).filter(x => x.score >= minScore).sort((a, b) => b.score - a.score);
+
+    const listEl = document.getElementById("tpMatches");
+    listEl.innerHTML = scored.length ? scored.map(m => `
+      <div class="t-card">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+          <strong style="color:#FAFAFA;font-size:13.5px;">${m.id}: ${m.org}</strong>
+          <span class="t-score" style="white-space:nowrap;flex-shrink:0;">cos ${(m.score).toFixed(3)} • ${m.budget}</span>
+        </div>
+        <div style="font-size:12px;color:#D4D4D8;">${m.desc}</div>
+        <div style="font-family:ui-monospace,monospace;font-size:11px;color:#FDE68A;">Matched terms: ${m.overlap.join(", ") || "none"}</div>
+      </div>`).join("") : `<div class="t-card" style="color:#FDA4AF;">No tenders matched above threshold ${minScore.toFixed(2)}. Try lowering threshold or adding keywords.</div>`;
+
+    const top = scored[0];
+    document.getElementById("tpBrief").textContent = top
+      ? `EXECUTIVE BID BRIEF • TARGET ${top.id} (${top.org})\nCosine Relevance: ${top.score.toFixed(3)} | Estimated Budget: ${top.budget}\nAligned Stack: ${top.overlap.join(", ")}\nRecommended Action: Assemble technical proposal emphasizing production FastAPI + pgvector HNSW retrieval and automated compliance telemetry.`
+      : "Enter broader keywords or lower similarity threshold to draft an automated bid brief.";
+  }
+
+  document.getElementById("btnRunTp").addEventListener("click", runTp);
+  document.getElementById("tpQuery").addEventListener("input", runTp);
+  document.getElementById("tpThresh").addEventListener("input", runTp);
+  runTp();
+})();
+</script>
+</body>
+</html>

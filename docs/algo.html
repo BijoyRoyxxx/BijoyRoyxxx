@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bijoy Roy • Algorithm &amp; Vector Search Visualizer</title>
+<style>
+  :root {
+    --bg0: #09090B;
+    --bg1: #110F13;
+    --panel: #151217;
+    --border: #3B232D;
+    --wine: #9F1239;
+    --wine-hi: #BE123C;
+    --rose: #FB7185;
+    --soft: #D4D4D8;
+    --gold: #FDE68A;
+    --text: #FAFAFA;
+    --muted: #A1A1AA;
+    --ok: #86EFAC;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background: radial-gradient(ellipse 920px 380px at 50% -10%, rgba(159, 18, 57, 0.2), transparent 70%), var(--bg0);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 20px 16px 48px;
+  }
+  .shell { width: 100%; max-width: 1120px; display: flex; flex-direction: column; gap: 15px; }
+  .topbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 14px 20px; border-radius: 14px;
+    background: var(--bg1); border: 1px solid var(--border);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .pulse-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--rose); animation: pulse 1.8s infinite; }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.3); opacity: 0.5; } }
+  .brand h1 { font-size: 17px; font-weight: 700; }
+  .brand span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--muted); }
+  .nav-links { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .pill-link {
+    text-decoration: none; color: var(--soft); background: #1A161C;
+    border: 1px solid var(--border); padding: 6px 11px; border-radius: 9px;
+    font-size: 12px; font-weight: 600; transition: all 0.15s ease;
+  }
+  .pill-link:hover { border-color: var(--wine); background: #27151D; color: #FFFFFF; }
+  .mode-tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .mode-btn {
+    background: var(--bg1); border: 1px solid var(--border); color: var(--soft);
+    border-radius: 11px; padding: 11px 14px; text-align: left; cursor: pointer;
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .mode-btn strong { color: #FAFAFA; font-size: 13.5px; }
+  .mode-btn span { font-family: ui-monospace, Consolas, monospace; font-size: 11px; color: var(--muted); }
+  .mode-btn.active { border-color: var(--wine-hi); background: #26121A; }
+  .stage-card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+    padding: 16px; display: flex; flex-direction: column; gap: 12px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
+  }
+  .hud {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+    padding: 10px 14px; border-radius: 10px; background: #0B0A0D; border: 1px solid #2D2228;
+    font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--soft);
+  }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  select, button.act, button.sec {
+    background: #1C1720; border: 1px solid var(--border); color: #FAFAFA;
+    border-radius: 8px; padding: 7px 12px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  button.act { background: #881337; border-color: var(--wine-hi); }
+  button.act:hover { background: #9F1239; }
+  button.sec:hover { border-color: var(--rose); }
+  canvas#algoCanvas {
+    width: 100%; height: auto; aspect-ratio: 960 / 440; display: block;
+    background: #09090B; border-radius: 12px; border: 1px solid #35232B; cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="pulse-dot"></div>
+      <div>
+        <h1>BIJOY ROY // ALGORITHM &amp; VECTOR SEARCH LAB</h1>
+        <span>60-FPS PATHFINDING (A* / BFS / DIJKSTRA) • SORTING • 2D K-NN PGVECTOR SIMILARITY</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a class="pill-link" href="./index.html">🕹️ 2D Arcade</a>
+      <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
+      <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
+      <a class="pill-link" href="./lab.html">🧪 100+ Lab</a>
+      <a class="pill-link" href="./atlas.html">🧭 7,026+ Atlas</a>
+      <a class="pill-link" href="./terminal.html">💻 Terminal</a>
+      <a class="pill-link" href="./demos.html">🔬 Live Demos</a>
+      <a class="pill-link" href="./resume.html">📄 Resume</a>
+    </div>
+  </header>
+
+  <div class="mode-tabs">
+    <button class="mode-btn active" data-mode="path"><strong>🗺️ Graph Pathfinding (A* / Dijkstra / BFS)</strong><span>Click canvas to toggle Wine-Red walls</span></button>
+    <button class="mode-btn" data-mode="sort"><strong>📶 Sorting Algorithms (Quick / Merge / Insertion)</strong><span>Animated bar comparisons &amp; swap counters</span></button>
+    <button class="mode-btn" data-mode="knn"><strong>🧠 2D k-NN &amp; Vector Similarity</strong><span>Move/click query point across 3 clusters</span></button>
+  </div>
+
+  <main class="stage-card">
+    <div class="hud">
+      <div class="controls">
+        <select id="algoVariant"></select>
+        <button class="act" id="btnRunAlgo">▶ Run Visualization</button>
+        <button class="sec" id="btnResetAlgo">🔄 Randomize / Reset</button>
+      </div>
+      <div id="algoStats">STATUS: READY</div>
+    </div>
+    <canvas id="algoCanvas"></canvas>
+  </main>
+</div>
+
+<script>
+(() => {
+  const canvas = document.getElementById("algoCanvas");
+  const ctx = canvas.getContext("2d");
+  const W = 960, H = 440;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+  canvas.width = Math.round(W * dpr);
+  canvas.height = Math.round(H * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+  const variantEl = document.getElementById("algoVariant");
+  const statsEl = document.getElementById("algoStats");
+  let mode = "path", runId = 0;
+
+  // ==================== 1. PATHFINDING GRID (32x15) ====================
+  const COLS = 32, ROWS = 15, CW = W / COLS, CH = H / ROWS;
+  let walls = new Set(), visited = new Set(), pathCells = [];
+  const START = [3, 7], GOAL = [28, 7];
+
+  function initWalls() {
+    walls.clear(); visited.clear(); pathCells = [];
+    for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
+      if ((c !== START[0] || r !== START[1]) && (c !== GOAL[0] || r !== GOAL[1]) && Math.random() < 0.24) {
+        walls.add(`${c},${r}`);
+      }
+    }
+    statsEl.textContent = "Click cells to toggle walls • Press Run Visualization";
+  }
+
+  async function runPath() {
+    const id = ++runId;
+    visited.clear(); pathCells = [];
+    const kind = variantEl.value;
+    const pq = [[0, START[0], START[1]]];
+    const dist = { [`${START[0]},${START[1]}`]: 0 };
+    const parent = {};
+
+    while (pq.length && runId === id) {
+      if (kind !== "bfs") pq.sort((a, b) => a[0] - b[0]);
+      const [, x, y] = pq.shift();
+      const key = `${x},${y}`;
+      if (visited.has(key)) continue;
+      visited.add(key);
+
+      if (x === GOAL[0] && y === GOAL[1]) {
+        let cur = key;
+        while (cur) { const [cx, cy] = cur.split(",").map(Number); pathCells.unshift([cx, cy]); cur = parent[cur]; }
+        statsEl.textContent = `${kind.toUpperCase()} DONE • Visited ${visited.size} cells • Shortest Path: ${pathCells.length} steps`;
+        return;
+      }
+
+      for (const [dx, dy] of [[1,0],[-1,0],[0,1],[0,-1]]) {
+        const nx = x + dx, ny = y + dy, nk = `${nx},${ny}`;
+        if (nx < 0 || ny < 0 || nx >= COLS || ny >= ROWS || walls.has(nk) || visited.has(nk)) continue;
+        const ng = dist[key] + 1;
+        if (dist[nk] === undefined || ng < dist[nk]) {
+          dist[nk] = ng; parent[nk] = key;
+          const h = kind === "astar" ? Math.abs(nx - GOAL[0]) + Math.abs(ny - GOAL[1]) : 0;
+          pq.push([ng + h, nx, ny]);
+        }
+      }
+      statsEl.textContent = `Exploring (${x},${y}) • Visited ${visited.size}`;
+      await new Promise(r => setTimeout(r, 12));
+    }
+    if (runId === id) statsEl.textContent = "NO PATH REACHABLE — Remove blocking walls!";
+  }
+
+  // ==================== 2. SORTING VISUALIZER ====================
+  let bars = [], hiA = -1, hiB = -1, comps = 0, swaps = 0;
+  function initBars() {
+    bars = Array.from({ length: 56 }, () => 25 + Math.floor(Math.random() * 380));
+    hiA = hiB = -1; comps = swaps = 0;
+    statsEl.textContent = "56 Bars Shuffled • Ready";
+  }
+
+  async function runSort() {
+    const id = ++runId;
+    comps = swaps = 0;
+    const kind = variantEl.value;
+    const step = async (a, b) => {
+      hiA = a; hiB = b; comps++;
+      statsEl.textContent = `${kind.toUpperCase()} • Comparisons: ${comps} • Swaps: ${swaps}`;
+      await new Promise(r => setTimeout(r, 14));
+      return runId === id;
+    };
+
+    if (kind === "insertion") {
+      for (let i = 1; i < bars.length; i++) {
+        let j = i;
+        while (j > 0 && bars[j - 1] > bars[j]) {
+          [bars[j - 1], bars[j]] = [bars[j], bars[j - 1]]; swaps++;
+          if (!(await step(j - 1, j))) return;
+          j--;
+        }
+      }
+    } else if (kind === "quick") {
+      async function qs(lo, hi) {
+        if (lo >= hi || runId !== id) return;
+        const piv = bars[hi]; let i = lo;
+        for (let j = lo; j < hi; j++) {
+          if (bars[j] < piv) { [bars[i], bars[j]] = [bars[j], bars[i]]; swaps++; i++; }
+          if (!(await step(j, hi))) return;
+        }
+        [bars[i], bars[hi]] = [bars[hi], bars[i]]; swaps++;
+        await qs(lo, i - 1); await qs(i + 1, hi);
+      }
+      await qs(0, bars.length - 1);
+    } else {
+      async function ms(l, r) {
+        if (l >= r || runId !== id) return;
+        const m = (l + r) >> 1;
+        await ms(l, m); await ms(m + 1, r);
+        const tmp = []; let i = l, j = m + 1;
+        while (i <= m && j <= r) {
+          if (!(await step(i, j))) return;
+          tmp.push(bars[i] <= bars[j] ? bars[i++] : (swaps++, bars[j++]));
+        }
+        while (i <= m) tmp.push(bars[i++]);
+        while (j <= r) tmp.push(bars[j++]);
+        for (let k = 0; k < tmp.length; k++) bars[l + k] = tmp[k];
+      }
+      await ms(0, bars.length - 1);
+    }
+    if (runId === id) { hiA = hiB = -1; statsEl.textContent = `SORT COMPLETE • ${comps} Comparisons, ${swaps} Swaps`; }
+  }
+
+  // ==================== 3. 2D K-NN & VECTOR CLUSTERS ====================
+  const CENTERS = [[240, 140, "#FB7185", "API Contract"], [700, 145, "#FDE68A", "RAG / pgvector"], [480, 325, "#86EFAC", "Infra / Security"]];
+  let pts = [], qx = W / 2, qy = H / 2;
+  function initKnn() {
+    pts = [];
+    CENTERS.forEach(([cx, cy, col, label]) => {
+      for (let i = 0; i < 16; i++) {
+        pts.push({ x: cx + (Math.random() - 0.5) * 210, y: cy + (Math.random() - 0.5) * 140, col, label });
+      }
+    });
+    statsEl.textContent = "Move/click anywhere on canvas to run live K-NN classification";
+  }
+
+  function setMode(m) {
+    runId++;
+    mode = m;
+    document.querySelectorAll(".mode-btn").forEach(b => b.classList.toggle("active", b.dataset.mode === m));
+    if (m === "path") {
+      variantEl.innerHTML = `<option value="astar">A* (Manhattan Heuristic)</option><option value="dijkstra">Dijkstra (Uniform)</option><option value="bfs">Breadth-First Search (BFS)</option>`;
+      initWalls();
+    } else if (m === "sort") {
+      variantEl.innerHTML = `<option value="quick">QuickSort O(n log n)</option><option value="merge">MergeSort O(n log n)</option><option value="insertion">InsertionSort O(n^2)</option>`;
+      initBars();
+    } else {
+      variantEl.innerHTML = `<option value="3">k = 3 Nearest Vectors</option><option value="5">k = 5 Nearest Vectors</option><option value="7">k = 7 Nearest Vectors</option>`;
+      initKnn();
+    }
+  }
+
+  document.querySelectorAll(".mode-btn").forEach(b => b.onclick = () => setMode(b.dataset.mode));
+  document.getElementById("btnRunAlgo").onclick = () => {
+    if (mode === "path") runPath();
+    else if (mode === "sort") runSort();
+  };
+  document.getElementById("btnResetAlgo").onclick = () => setMode(mode);
+
+  canvas.addEventListener("click", e => {
+    const r = canvas.getBoundingClientRect();
+    const x = (e.clientX - r.left) * (W / r.width);
+    const y = (e.clientY - r.top) * (H / r.height);
+    if (mode === "path") {
+      const c = Math.floor(x / CW), row = Math.floor(y / CH), k = `${c},${row}`;
+      if ((c === START[0] && row === START[1]) || (c === GOAL[0] && row === GOAL[1])) return;
+      if (walls.has(k)) walls.delete(k); else walls.add(k);
+    } else if (mode === "knn") {
+      qx = x; qy = y;
+    }
+  });
+  canvas.addEventListener("mousemove", e => {
+    if (mode !== "knn") return;
+    const r = canvas.getBoundingClientRect();
+    qx = (e.clientX - r.left) * (W / r.width);
+    qy = (e.clientY - r.top) * (H / r.height);
+  });
+
+  function draw() {
+    requestAnimationFrame(draw);
+    ctx.fillStyle = "#09090B"; ctx.fillRect(0, 0, W, H);
+    if (mode === "path") {
+      for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
+        const k = `${c},${r}`;
+        ctx.strokeStyle = "#1E161B"; ctx.lineWidth = 1;
+        ctx.strokeRect(c * CW, r * CH, CW, CH);
+        if (walls.has(k)) { ctx.fillStyle = "#881337"; ctx.fillRect(c * CW + 2, r * CH + 2, CW - 4, CH - 4); }
+        else if (visited.has(k)) { ctx.fillStyle = "rgba(190, 18, 60, 0.35)"; ctx.fillRect(c * CW + 3, r * CH + 3, CW - 6, CH - 6); }
+      }
+      if (pathCells.length > 1) {
+        ctx.strokeStyle = "#FDE68A"; ctx.lineWidth = 4; ctx.lineCap = "round"; ctx.beginPath();
+        pathCells.forEach(([c, r], i) => {
+          const px = c * CW + CW / 2, py = r * CH + CH / 2;
+          i === 0 ? ctx.moveTo(px, py) : ctx.lineTo(px, py);
+        });
+        ctx.stroke();
+      }
+      ctx.fillStyle = "#4ADE80"; ctx.fillRect(START[0] * CW + 4, START[1] * CH + 4, CW - 8, CH - 8);
+      ctx.fillStyle = "#FB7185"; ctx.fillRect(GOAL[0] * CW + 4, GOAL[1] * CH + 4, CW - 8, CH - 8);
+    } else if (mode === "sort") {
+      const bw = W / bars.length;
+      bars.forEach((v, i) => {
+        ctx.fillStyle = i === hiA ? "#FDE68A" : i === hiB ? "#86EFAC" : "#BE123C";
+        ctx.fillRect(i * bw + 2, H - v, Math.max(3, bw - 4), v);
+      });
+    } else {
+      const kVal = parseInt(variantEl.value, 10) || 3;
+      const ranked = [...pts].map(p => ({ ...p, d: Math.hypot(p.x - qx, p.y - qy) })).sort((a, b) => a.d - b.d);
+      const top = ranked.slice(0, kVal);
+      const rad = top[top.length - 1]?.d || 40;
+      ctx.strokeStyle = "rgba(253, 230, 138, 0.35)"; ctx.setLineDash([5, 5]); ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.arc(qx, qy, rad, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
+      const tally = {};
+      top.forEach(n => {
+        tally[n.label] = (tally[n.label] || 0) + 1;
+        ctx.strokeStyle = n.col; ctx.lineWidth = 1.6;
+        ctx.beginPath(); ctx.moveTo(qx, qy); ctx.lineTo(n.x, n.y); ctx.stroke();
+      });
+      pts.forEach(p => {
+        ctx.fillStyle = p.col; ctx.beginPath(); ctx.arc(p.x, p.y, 5, 0, Math.PI * 2); ctx.fill();
+      });
+      ctx.fillStyle = "#FFFFFF"; ctx.strokeStyle = "#FB7185"; ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.arc(qx, qy, 7, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      const pred = Object.entries(tally).sort((a, b) => b[1] - a[1])[0]?.[0] || "—";
+      statsEl.textContent = `QUERY (${Math.round(qx)}, ${Math.round(qy)}) • Predicted Cluster (k=${kVal}): ${pred}`;
+    }
+  }
+
+  setMode(new URLSearchParams(location.search).get("algo") || "path");
+  requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>

@@ -9,12 +9,13 @@ import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 OWNER = os.environ.get("GITHUB_OWNER", "BijoyRoyxxx")
 OUT_PATH = Path(__file__).resolve().parent.parent / "src" / "live-telemetry.svg"
 UPTIME_OUT_PATH = Path(__file__).resolve().parent.parent / "src" / "uptime-monitor.svg"
+RHYTHM_OUT_PATH = Path(__file__).resolve().parent.parent / "src" / "activity-rhythm.svg"
 
 LIVE_ENDPOINTS: list[tuple[str, str, str]] = [
     ("ShadowPulse", "https://shadowpulse.in.net", "Flagship API Observability"),
@@ -47,7 +48,10 @@ LANG_COLORS: dict[str, str] = {
 
 
 def github_get(url: str) -> object:
-    """Fetch JSON from the GitHub REST API with optional token auth."""
+    """Fetch JSON from the GitHub REST API with optional token auth and transient retries."""
+    import time
+    import urllib.error
+
     headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": f"{OWNER}-profile-telemetry",
@@ -55,9 +59,18 @@ def github_get(url: str) -> object:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+
+    last_err: Exception | None = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except (TimeoutError, urllib.error.URLError, OSError) as exc:
+            last_err = exc
+            if attempt < 2:
+                time.sleep(1.5 * (attempt + 1))
+    raise last_err if last_err else RuntimeError("github_get failed")
 
 
 def truncate(text: str, limit: int) -> str:
@@ -250,6 +263,7 @@ def main() -> None:
     OUT_PATH.write_text(svg, encoding="utf-8")
     print(f"Wrote {OUT_PATH} ({public_repos_count} repos, {total_stars} stars, {lang_count} langs)")
     render_uptime_svg(synced_at)
+    render_activity_svg(recent_projects, synced_at)
 
 
 def probe_url(url: str) -> tuple[int, int]:
@@ -333,6 +347,95 @@ def render_uptime_svg(synced_at: str) -> None:
 """
     UPTIME_OUT_PATH.write_text(uptime_svg, encoding="utf-8")
     print(f"Wrote {UPTIME_OUT_PATH} ({online_count}/{len(LIVE_ENDPOINTS)} online)")
+
+
+def render_activity_svg(recent_projects: list[dict], synced_at: str) -> None:
+    """Render IST coding cadence & latest commit stream into src/activity-rhythm.svg."""
+    buckets = [0] * 6
+    bucket_labels = ["00–04", "04–08", "08–12", "12–16", "16–20", "20–24"]
+    commits: list[tuple[str, str, str]] = []
+    ist_tz = timezone(timedelta(hours=5, minutes=30))
+
+    try:
+        events = github_get(f"https://api.github.com/users/{OWNER}/events/public?per_page=100")
+    except Exception:
+        events = []
+
+    if isinstance(events, list):
+        for ev in events:
+            ts = str(ev.get("created_at") or "")
+            if ts:
+                try:
+                    dt = datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(ist_tz)
+                    buckets[min(5, dt.hour // 4)] += 1
+                except ValueError:
+                    pass
+            if ev.get("type") == "PushEvent":
+                repo_name = str((ev.get("repo") or {}).get("name", "")).split("/")[-1]
+                for c in (ev.get("payload") or {}).get("commits") or []:
+                    msg = str(c.get("message") or "").splitlines()[0]
+                    if msg and not msg.startswith("chore: refresh live"):
+                        commits.append((repo_name, msg, ts[:10]))
+
+    if not commits:
+        for r in recent_projects[:4]:
+            commits.append((str(r.get("name", "")), f"Updated {r.get('default_branch', 'main')} branch", str(r.get("pushed_at", ""))[:10]))
+
+    peak = max(max(buckets), 1)
+    bars_svg = []
+    for i, count in enumerate(buckets):
+        bx = 42 + i * 74
+        bh = max(12, int((count / peak) * 68))
+        by = 196 - bh
+        bars_svg.append(
+            f'<rect x="{bx}" y="{by}" width="44" height="{bh}" rx="6" fill="#9F1239" stroke="#FB7185" stroke-opacity="0.45"/>'
+            f'<text x="{bx + 22}" y="{by - 7}" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">{count}</text>'
+            f'<text x="{bx + 22}" y="218" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">{bucket_labels[i]}</text>'
+        )
+
+    commits_svg = []
+    for i, (rname, msg, dt_str) in enumerate(commits[:4]):
+        cy = 112 + i * 33
+        commits_svg.append(
+            f'<rect x="528" y="{cy - 18}" width="532" height="25" rx="6" fill="#151217" stroke="#3B232D"/>'
+            f'<text x="540" y="{cy - 1}" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185">{html.escape(truncate(rname, 16))}</text>'
+            f'<text x="670" y="{cy - 1}" font-family="system-ui, sans-serif" font-size="11.5" fill="#E4E4E7">{html.escape(truncate(msg, 34))}</text>'
+            f'<text x="1048" y="{cy - 1}" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">{html.escape(dt_str)}</text>'
+        )
+
+    rhythm_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 266" width="100%" fill="none">
+  <defs>
+    <linearGradient id="ryBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0A0D"/>
+      <stop offset="55%" stop-color="#110F14"/>
+      <stop offset="100%" stop-color="#171115"/>
+    </linearGradient>
+    <linearGradient id="ryBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B232D"/>
+      <stop offset="50%" stop-color="#9F1239"/>
+      <stop offset="100%" stop-color="#3F232D"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1098" height="264" rx="16" fill="url(#ryBg)" stroke="url(#ryBorder)" stroke-width="1.4"/>
+  <path d="M 1 17 A 16 16 0 0 1 17 1 H 1083 A 16 16 0 0 1 1099 17 V 50 H 1 Z" fill="#161318"/>
+  <line x1="1" y1="50" x2="1099" y2="50" stroke="#3B232D" stroke-width="1"/>
+  <circle cx="26" cy="26" r="4.5" fill="#FB7185"/>
+  <text x="42" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#FAFAFA">
+    CODING CADENCE (IST HOURS) &amp; LIVE COMMIT STREAM
+  </text>
+  <text x="1076" y="30" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#A1A1AA">SYNCED: <tspan fill="#E4E4E7">{synced_at}</tspan></text>
+
+  <rect x="22" y="64" width="474" height="180" rx="12" fill="#121015" stroke="#3B232D"/>
+  <text x="42" y="84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#D4D4D8">PUBLIC EVENTS BY HOUR (IST • UTC+05:30)</text>
+  {''.join(bars_svg)}
+
+  <rect x="512" y="64" width="564" height="180" rx="12" fill="#121015" stroke="#3B232D"/>
+  <text x="530" y="84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#D4D4D8">LATEST ENGINEERING ACTIVITY</text>
+  {''.join(commits_svg)}
+</svg>
+"""
+    RHYTHM_OUT_PATH.write_text(rhythm_svg, encoding="utf-8")
+    print(f"Wrote {RHYTHM_OUT_PATH} ({sum(buckets)} events mapped)")
 
 
 if __name__ == "__main__":

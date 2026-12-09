@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 266" width="100%" fill="none">
+  <defs>
+    <linearGradient id="ryBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0A0D"/>
+      <stop offset="55%" stop-color="#110F14"/>
+      <stop offset="100%" stop-color="#171115"/>
+    </linearGradient>
+    <linearGradient id="ryBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B232D"/>
+      <stop offset="50%" stop-color="#9F1239"/>
+      <stop offset="100%" stop-color="#3F232D"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1098" height="264" rx="16" fill="url(#ryBg)" stroke="url(#ryBorder)" stroke-width="1.4"/>
+  <path d="M 1 17 A 16 16 0 0 1 17 1 H 1083 A 16 16 0 0 1 1099 17 V 50 H 1 Z" fill="#161318"/>
+  <line x1="1" y1="50" x2="1099" y2="50" stroke="#3B232D" stroke-width="1"/>
+  <circle cx="26" cy="26" r="4.5" fill="#FB7185"/>
+  <text x="42" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#FAFAFA">
+    CODING CADENCE (IST HOURS) &amp; LIVE COMMIT STREAM
+  </text>
+  <text x="1076" y="30" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#A1A1AA">SYNCED: <tspan fill="#E4E4E7">2026-12-09 17:11 UTC</tspan></text>
+
+  <rect x="22" y="64" width="474" height="180" rx="12" fill="#121015" stroke="#3B232D"/>
+  <text x="42" y="84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#D4D4D8">PUBLIC EVENTS BY HOUR (IST • UTC+05:30)</text>
+  <rect x="42" y="159" width="44" height="37" rx="6" fill="#9F1239" stroke="#FB7185" stroke-opacity="0.45"/><text x="64" y="152" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">10</text><text x="64" y="218" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">00–04</text><rect x="116" y="184" width="44" height="12" rx="6" fill="#9F1239" stroke="#FB7185" stroke-opacity="0.45"/><text x="138" y="177" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">0</text><text x="138" y="218" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">04–08</text><rect x="190" y="166" width="44" height="30" rx="6" fill="#9F1239" stroke="#FB7185" stroke-opacity="0.45"/><text x="212" y="159" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">8</text><text x="212" y="218" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">08–12</text><rect x="264" y="128" width="44" height="68" rx="6" fill="#9F1239" stroke="#FB7185" stroke-opacity="0.45"/><text x="286" y="121" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">18</text><text x="286" y="218" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">12–16</text><rect x="338" y="181" width="44" height="15" rx="6" fill="#9F1239" stroke="#FB7185" stroke-opacity="0.45"/><text x="360" y="174" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">4</text><text x="360" y="218" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">16–20</text><rect x="412" y="128" width="44" height="68" rx="6" fill="#9F1239" stroke="#FB7185" stroke-opacity="0.45"/><text x="434" y="121" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE68A">18</text><text x="434" y="218" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">20–24</text>
+
+  <rect x="512" y="64" width="564" height="180" rx="12" fill="#121015" stroke="#3B232D"/>
+  <text x="530" y="84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#D4D4D8">LATEST ENGINEERING ACTIVITY</text>
+  <rect x="528" y="94" width="532" height="25" rx="6" fill="#151217" stroke="#3B232D"/><text x="540" y="111" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185">tenderpulseAI</text><text x="670" y="111" font-family="system-ui, sans-serif" font-size="11.5" fill="#E4E4E7">Updated main branch</text><text x="1048" y="111" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">2026-12-04</text><rect x="528" y="127" width="532" height="25" rx="6" fill="#151217" stroke="#3B232D"/><text x="540" y="144" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185">AutoMend</text><text x="670" y="144" font-family="system-ui, sans-serif" font-size="11.5" fill="#E4E4E7">Updated main branch</text><text x="1048" y="144" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">2026-11-29</text><rect x="528" y="160" width="532" height="25" rx="6" fill="#151217" stroke="#3B232D"/><text x="540" y="177" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185">Professional-Em…</text><text x="670" y="177" font-family="system-ui, sans-serif" font-size="11.5" fill="#E4E4E7">Updated main branch</text><text x="1048" y="177" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">2026-11-16</text><rect x="528" y="193" width="532" height="25" rx="6" fill="#151217" stroke="#3B232D"/><text x="540" y="210" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185">CYBERNEXUS</text><text x="670" y="210" font-family="system-ui, sans-serif" font-size="11.5" fill="#E4E4E7">Updated main branch</text><text x="1048" y="210" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">2026-11-14</text>
+</svg>

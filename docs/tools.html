@@ -111,7 +111,7 @@
       <div class="pulse-dot"></div>
       <div>
         <h1>BIJOY ROY // DEV UTILITY TOOLBOX</h1>
-        <span>100% CLIENT-SIDE • PRIVATE • WINE-RED EDITION</span>
+        <span>100% CLIENT-SIDE • PRIVATE • WINE-RED EDITION (8 DEV UTILITIES)</span>
       </div>
     </div>
     <div class="nav-links">
@@ -119,6 +119,10 @@
       <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
       <a class="pill-link" href="./lab.html">🧪 100+ FX Lab</a>
       <a class="pill-link" href="./atlas.html">🧭 7,026+ Atlas</a>
+      <a class="pill-link" href="./terminal.html">💻 Terminal</a>
+      <a class="pill-link" href="./demos.html">🔬 Demos</a>
+      <a class="pill-link" href="./algo.html">📊 Algo</a>
+      <a class="pill-link" href="./resume.html">📄 Resume</a>
       <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
       <a class="pill-link" href="https://github.com/BijoyRoyxxx" target="_blank">💻 GitHub</a>
     </div>
@@ -131,6 +135,8 @@
     <button class="tab" data-tool="hash"><strong>🛡️ SHA-256 &amp; Base64</strong><small>WEBCRYPTO ENCODER</small></button>
     <button class="tab" data-tool="badge"><strong>🏷️ Wine-Red Badge Maker</strong><small>SHIELDS.IO MARKDOWN</small></button>
     <button class="tab" data-tool="time"><strong>⏱️ Epoch &amp; Cron Helper</strong><small>UTC / IST / CRON</small></button>
+    <button class="tab" data-tool="http"><strong>🌐 HTTP Request Probe</strong><small>LIVE FETCH + RTT MS</small></button>
+    <button class="tab" data-tool="md"><strong>📝 Markdown Studio</strong><small>LIVE PREVIEW + EXPORT</small></button>
   </nav>
 
   <!-- 1. JSON & CONTRACT DIFF -->
@@ -233,6 +239,44 @@
 • "0 0 * * *"    → Daily at 00:00 UTC / 05:30 IST (Snake Animation)
 • "*/15 * * * *" → Every 15 minutes
 • "0 9 * * 1"    → Every Monday at 09:00 UTC</div>
+  </section>
+
+  <!-- 7. HTTP REQUEST PROBE -->
+  <section class="card" id="tool-http">
+    <h2>🌐 Live Browser HTTP / REST Request Probe</h2>
+    <div class="grid-2">
+      <div><label>HTTP METHOD</label><select id="httpMethod"><option value="GET">GET</option><option value="POST">POST</option><option value="PUT">PUT</option><option value="PATCH">PATCH</option><option value="DELETE">DELETE</option></select></div>
+      <div><label>TARGET CORS-ENABLED URL</label><input type="text" id="httpUrl" value="https://api.github.com/users/BijoyRoyxxx" /></div>
+    </div>
+    <div class="grid-2" style="margin-top:8px;">
+      <div><label>REQUEST HEADERS (JSON)</label><textarea id="httpHdrs" style="min-height:90px;">{"Accept": "application/json"}</textarea></div>
+      <div><label>REQUEST BODY (POST/PUT/PATCH ONLY)</label><textarea id="httpBody" style="min-height:90px;">{"ping": true}</textarea></div>
+    </div>
+    <div class="btn-row"><button class="act" id="btnHttpSend">🌐 Send Live Request</button></div>
+    <div class="out-box" id="httpOut">Click "Send Live Request" to inspect status code, RTT latency ms, headers, and formatted JSON response.</div>
+  </section>
+
+  <!-- 8. MARKDOWN STUDIO -->
+  <section class="card" id="tool-md">
+    <h2>📝 Live Markdown Previewer &amp; Exporter</h2>
+    <div class="grid-2">
+      <div>
+        <label>MARKDOWN SOURCE</label>
+        <textarea id="mdIn"># ShadowPulse Architecture
+**Zero-latency API mirroring** backed by `FastAPI` + `PostgreSQL pgvector`.
+
+- Mirror HTTP ingress synchronously into Redis BullMQ
+- Scrub `Bearer` tokens &amp; PAN cards in memory
+- Explore live: [shadowpulse.in.net](https://shadowpulse.in.net)</textarea>
+      </div>
+      <div>
+        <label>SAFE RENDERED PREVIEW</label>
+        <div class="out-box" id="mdPreview" style="min-height:175px;white-space:normal;font-family:system-ui,sans-serif;line-height:1.6;"></div>
+      </div>
+    </div>
+    <div class="btn-row">
+      <button class="act" id="btnMdCopy">📋 Copy Markdown Source</button>
+    </div>
   </section>
 </div>
 
@@ -369,6 +413,52 @@
   document.getElementById("btnTsNow").onclick = () => { tsIn.value = String(Math.floor(Date.now() / 1000)); convTs(); };
   document.getElementById("btnTsConv").onclick = convTs;
   document.getElementById("btnTsNow").click();
+
+  // 7. HTTP Request Probe
+  document.getElementById("btnHttpSend").onclick = async () => {
+    const m = document.getElementById("httpMethod").value;
+    const u = document.getElementById("httpUrl").value.trim();
+    const out = document.getElementById("httpOut");
+    if (!/^https?:\/\//i.test(u)) { out.textContent = "❌ Enter a valid http:// or https:// URL."; return; }
+    out.textContent = `Fetching ${m} ${u}...`;
+    const t0 = performance.now();
+    try {
+      const hdrs = JSON.parse(document.getElementById("httpHdrs").value || "{}");
+      const opts = { method: m, headers: hdrs };
+      if (["POST", "PUT", "PATCH"].includes(m)) opts.body = document.getElementById("httpBody").value;
+      const resp = await fetch(u, opts);
+      const ms = Math.round(performance.now() - t0);
+      const raw = await resp.text();
+      let fmt = raw;
+      try { fmt = JSON.stringify(JSON.parse(raw), null, 2); } catch {}
+      out.textContent = `HTTP ${resp.status} ${resp.statusText} • RTT ${ms} ms\n\n${fmt.slice(0, 3500)}`;
+    } catch (e) {
+      out.textContent = `⚠️ Request failed or blocked by browser CORS policy (${e.message}). Public CORS APIs like api.github.com work directly.`;
+    }
+  };
+
+  // 8. Safe Markdown Studio
+  const mdIn = document.getElementById("mdIn"), mdPreview = document.getElementById("mdPreview");
+  const escH = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  function renderMd() {
+    const lines = mdIn.value.split(/\r?\n/);
+    mdPreview.innerHTML = lines.map(ln => {
+      let s = escH(ln);
+      s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+           .replace(/`([^`]+)`/g, '<code style="background:#261820;padding:1px 5px;border-radius:4px;color:#FDE68A;">$1</code>')
+           .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" style="color:#FB7185;">$1</a>');
+      if (s.startsWith("### ")) return `<h4 style="color:#FB7185;margin:6px 0;">${s.slice(4)}</h4>`;
+      if (s.startsWith("## ")) return `<h3 style="color:#FAFAFA;margin:8px 0;">${s.slice(3)}</h3>`;
+      if (s.startsWith("# ")) return `<h2 style="color:#FAFAFA;margin:8px 0;">${s.slice(2)}</h2>`;
+      if (s.startsWith("- ")) return `<div style="margin-left:14px;">• ${s.slice(2)}</div>`;
+      return `<div>${s || "&nbsp;"}</div>`;
+    }).join("");
+  }
+  mdIn.addEventListener("input", renderMd);
+  document.getElementById("btnMdCopy").onclick = async () => {
+    try { await navigator.clipboard.writeText(mdIn.value); document.getElementById("btnMdCopy").textContent = "✅ Copied!"; setTimeout(() => { document.getElementById("btnMdCopy").textContent = "📋 Copy Markdown Source"; }, 1500); } catch {}
+  };
+  renderMd();
 })();
 </script>
 </body>

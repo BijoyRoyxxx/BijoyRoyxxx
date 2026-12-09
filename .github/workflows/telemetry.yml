@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/live-telemetry.svg src/uptime-monitor.svg
+          git add src/live-telemetry.svg src/uptime-monitor.svg src/activity-rhythm.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh live GitHub telemetry & uptime HUD [skip ci]"
             git push

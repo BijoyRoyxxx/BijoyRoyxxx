@@ -24,9 +24,13 @@
 [![TenderPulse AI Live](https://img.shields.io/badge/TENDERPULSE_AI-LIVE_APP-B45309?style=for-the-badge&labelColor=18181B)](https://tenderpulse-ai.tenderpulse-bijoy.workers.dev)
 [![2D Arcade Live](https://img.shields.io/badge/2D_ARCADE-PLAY_9_GAMES-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
 [![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_8_GAMES-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
-[![Dev Toolbox](https://img.shields.io/badge/DEV_TOOLBOX-6_UTILITIES-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
+[![Dev Toolbox](https://img.shields.io/badge/DEV_TOOLBOX-8_UTILITIES-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
 [![Motion Lab](https://img.shields.io/badge/MOTION_LAB-100+_MODULES-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
 [![Dev Atlas](https://img.shields.io/badge/DEV_ATLAS-7%2C026_TOOLS-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html)
+[![Live Simulators](https://img.shields.io/badge/SIMULATORS-SHADOW_%26_TENDER-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html)
+[![Portfolio Terminal](https://img.shields.io/badge/TERMINAL-BIJOYSH_CLI-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/terminal.html)
+[![Algo Lab](https://img.shields.io/badge/ALGO_LAB-PATH_%26_VECTOR-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/algo.html)
+[![Interactive Resume](https://img.shields.io/badge/RESUME-INTERACTIVE_CV-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/resume.html)
 
 <br/>
 
@@ -34,14 +38,19 @@
 [![TenderPulse](https://img.shields.io/badge/TenderPulse_AI-B45309?style=flat-square)](https://tenderpulse-ai.tenderpulse-bijoy.workers.dev)
 [![2D Arcade](https://img.shields.io/badge/2D_Web_Arcade-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/)
 [![3D Arcade](https://img.shields.io/badge/3D_Web_Arcade-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
-[![Toolbox](https://img.shields.io/badge/Dev_Toolbox-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
+[![Toolbox](https://img.shields.io/badge/8_Browser_Tools-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
 [![FX Lab](https://img.shields.io/badge/100+_FX_Lab-881337?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
 [![Dev Atlas](https://img.shields.io/badge/7%2C026+_Atlas-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html)
+[![Live Demos](https://img.shields.io/badge/Simulators-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html)
+[![Terminal](https://img.shields.io/badge/CLI_Terminal-881337?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/terminal.html)
+[![Algo Lab](https://img.shields.io/badge/Algo_&_Vector-9F123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/algo.html)
+[![Resume](https://img.shields.io/badge/Resume_CV-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/resume.html)
 [![Cockpit](https://img.shields.io/badge/Cockpit-27272A?style=flat-square)](#developer-cockpit)
 [![Capabilities](https://img.shields.io/badge/Capabilities-27272A?style=flat-square)](#engineering-capabilities)
 [![Playables](https://img.shields.io/badge/In--README_Games-27272A?style=flat-square)](#interactive-playables)
 [![Arena](https://img.shields.io/badge/Crimson_Arena-27272A?style=flat-square)](#crimson-matrix-arena)
 [![Telemetry](https://img.shields.io/badge/Telemetry_HUD-27272A?style=flat-square)](#live-telemetry)
+[![Cadence](https://img.shields.io/badge/Commit_Cadence-27272A?style=flat-square)](#activity-rhythm)
 [![Uptime](https://img.shields.io/badge/Live_Uptime-27272A?style=flat-square)](#live-uptime)
 [![Projects](https://img.shields.io/badge/Projects-27272A?style=flat-square)](#featured-projects)
 [![Skills](https://img.shields.io/badge/Tech_Stack-27272A?style=flat-square)](#my-skills)
@@ -70,7 +79,30 @@
 <div align="center">
 
 [![Visit Live App](https://img.shields.io/badge/LAUNCH-SHADOWPULSE.IN.NET-881337?style=for-the-badge&labelColor=18181B)](https://shadowpulse.in.net)
-[![ShadowPulse Repo](https://img.shields.io/badge/VIEW_REPOSITORY-SHADOWPULSE-3F3F46?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=18181B)](https://github.com/BijoyRoyxxx/SHADOWPULSE)
+[![Try Live Simulator](https://img.shields.io/badge/TRY_SIMULATOR-CONTRACT_DRIFT_%26_PII-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html?demo=shadowpulse)
+[![ShadowPulse Private Repo](https://img.shields.io/badge/SOURCE-PRIVATE_REPO-3F3F46?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=18181B)](https://github.com/BijoyRoyxxx/SHADOWPULSE)
+
+<sub><i>Note: The ShadowPulse source repository is currently private; explore the live production deployment at <a href="https://shadowpulse.in.net">shadowpulse.in.net</a> or run contract drift &amp; PII redaction in the interactive simulator.</i></sub>
+
+</div>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- FLAGSHIP SPOTLIGHT: TENDERPULSE AI -->
+<a id="flagship-tenderpulse"></a>
+## 📄 Flagship Release: **TENDERPULSE AI**
+
+<p align="center">
+  <a href="https://tenderpulse-ai.tenderpulse-bijoy.workers.dev" target="_blank">
+    <img src="./src/tenderpulse-spotlight.svg" alt="TenderPulse AI — RAG & pgvector B2B Bid Matcher Architecture" width="100%" />
+  </a>
+</p>
+
+<div align="center">
+
+[![Visit Live App](https://img.shields.io/badge/LAUNCH-TENDERPULSE_AI-B45309?style=for-the-badge&labelColor=18181B)](https://tenderpulse-ai.tenderpulse-bijoy.workers.dev)
+[![Try RAG Simulator](https://img.shields.io/badge/TRY_SIMULATOR-VECTOR_MATCH_%26_BRIEF-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html?demo=tenderpulse)
+[![TenderPulse Repo](https://img.shields.io/badge/VIEW_REPOSITORY-TENDERPULSE_AI-3F3F46?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=18181B)](https://github.com/BijoyRoyxxx/tenderpulseAI)
 
 </div>
 
@@ -175,13 +207,13 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- WINE-RED DEVELOPER UTILITY TOOLBOX -->
 <a id="dev-toolbox"></a>
-## 🧰 Wine-Red Developer Utility Toolbox — *6 Zero-Install Browser Utilities*
+## 🧰 Wine-Red Developer Utility Toolbox — *8 Zero-Install Browser Utilities*
 
-> **Runs 100% client-side in your browser — payloads, JWTs, secrets, and regex tests never leave your device.**
+> **Runs 100% client-side in your browser — payloads, JWTs, secrets, Markdown drafts, and regex tests never leave your device.**
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html" target="_blank">
-    <img src="https://img.shields.io/badge/DEV_TOOLBOX-LAUNCH_6_TOOLS-9F1239?style=for-the-badge&labelColor=18181B" alt="Launch Dev Toolbox" />
+    <img src="https://img.shields.io/badge/DEV_TOOLBOX-LAUNCH_8_TOOLS-9F1239?style=for-the-badge&labelColor=18181B" alt="Launch Dev Toolbox" />
   </a>
 </p>
 
@@ -193,6 +225,8 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 | **🛡️ SHA-256 &amp; Base64** | Computes WebCrypto `SHA-256` digests and encodes/decodes UTF-8 Base64 strings | [Open Hash Tool](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=hash) |
 | **🏷️ Wine-Red Badge Maker** | Generates matching Burgundy/Wine-Red `shields.io` badges &amp; Markdown with clipboard copy | [Open Badge Maker](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=badge) |
 | **⏱️ Epoch &amp; Cron Helper** | Bidirectional Unix `s`/`ms` ↔ UTC, ISO &amp; IST converter + GitHub Actions cron reference | [Open Time Helper](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=time) |
+| **🌐 HTTP Request Probe** | Sends live browser `fetch()` calls (`GET`/`POST`/`PUT`/`DELETE`/`HEAD`), times latency &amp; inspects response headers | [Open HTTP Probe](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=http) |
+| **📝 Markdown Studio** | Live Obsidian/Wine-Red GFM previewer with XSS-safe rendering, table/badge snippets &amp; `.html`/`.md` copy | [Open Markdown Studio](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html?tool=md) |
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
@@ -466,6 +500,18 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
   <sub><i>Self-updating Wine-Red HUD powered by <a href="./.github/workflows/telemetry.yml">GitHub Actions</a> — synced directly from the GitHub API.</i></sub>
 </p>
 
+<!-- CODING CADENCE & RECENT COMMIT STREAM -->
+<a id="activity-rhythm"></a>
+### 🔥 Coding Cadence &amp; Recent Commit Stream
+
+<p align="center">
+  <img src="./src/activity-rhythm.svg" alt="Coding Cadence and Recent Commit Stream" width="100%" />
+</p>
+
+<p align="center">
+  <sub><i>Public GitHub event cadence across 4-hour IST windows &amp; latest commit stream, updated every 6 hours by <a href="./.github/workflows/telemetry.yml">GitHub Actions</a>.</i></sub>
+</p>
+
 <!-- LIVE DEPLOYMENT HEALTH & LATENCY MONITOR -->
 <a id="live-uptime"></a>
 ### 🟢 Live Deployment Health &amp; Latency Monitor
@@ -475,7 +521,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 </p>
 
 <p align="center">
-  <sub><i>Automated HTTP health &amp; response-latency checks across live deployments, refreshed every 6 hours by <a href="./.github/workflows/telemetry.yml">GitHub Actions</a>.</i></sub>
+  <sub><i>Automated HTTP health &amp; response-latency checks across 9 live endpoints &amp; deployments, refreshed every 6 hours by <a href="./.github/workflows/telemetry.yml">GitHub Actions</a>.</i></sub>
 </p>
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
@@ -486,11 +532,11 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 | Project | Summary | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🍷 ShadowPulse**<br/>![Flagship](https://img.shields.io/badge/FLAGSHIP-BE123C?style=flat-square) | Production API traffic mirroring, real-time contract &amp; latency drift detection, PII scrubbing &amp; automated CI/CD release gates | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/SHADOWPULSE)<br/>[![Live Site](https://img.shields.io/badge/LIVE_SITE-E11D48?style=flat-square&logo=vercel&logoColor=white)](https://shadowpulse.in.net) |
+| **🍷 ShadowPulse**<br/>![Flagship](https://img.shields.io/badge/FLAGSHIP-BE123C?style=flat-square) | Production API traffic mirroring, real-time contract &amp; latency drift detection, PII scrubbing &amp; automated CI/CD release gates | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | [![Private Repo](https://img.shields.io/badge/Private_Repo-3F3F46?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/SHADOWPULSE)<br/>[![Live Site](https://img.shields.io/badge/LIVE_SITE-E11D48?style=flat-square&logo=vercel&logoColor=white)](https://shadowpulse.in.net)<br/>[![Live Simulator](https://img.shields.io/badge/LIVE_SIMULATOR-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html?demo=shadowpulse) |
 | **🤖 AutoMend**<br/>![AI Agent](https://img.shields.io/badge/AI_AGENT-7C3AED?style=flat-square) | Autonomous multi-agent bug hunter &amp; auto-PR engine with Tree-sitter AST indexing, Docker sandboxes &amp; SSE streaming | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![LangGraph](https://img.shields.io/badge/LangGraph-6D28D9?style=flat-square&logo=langchain&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/AutoMend) |
 | **🛡️ CYBERNEXUS**<br/>![Security](https://img.shields.io/badge/SECURITY-0284C7?style=flat-square) | Passive, explainable website &amp; message trust intelligence combining heuristics, DNS/TLS checks, ML &amp; LLM explanations | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/CYBERNEXUS) |
 | **🚨 RESQNET**<br/>![Civic Tech](https://img.shields.io/badge/CIVIC_TECH-059669?style=flat-square) | Multilingual (EN/BN/HI) disaster-report &amp; emergency coordination portal with Leaflet maps &amp; local Gemma/Ollama extraction | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/RESQNET)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-10B981?style=flat-square&logo=render&logoColor=white)](https://resqnet-7w72.onrender.com/) |
-| **📄 TenderPulse AI**<br/>![RAG AI](https://img.shields.io/badge/RAG_AI-D97706?style=flat-square) | Automated B2B tender, RFP &amp; grant matcher using `nomic-embed-text-v1.5`, Supabase `pgvector` &amp; LLM bid briefs | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/tenderpulseAI)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-B45309?style=flat-square&logo=cloudflareworkers&logoColor=white)](https://tenderpulse-ai.tenderpulse-bijoy.workers.dev) |
+| **📄 TenderPulse AI**<br/>![RAG AI](https://img.shields.io/badge/RAG_AI-D97706?style=flat-square) | Automated B2B tender, RFP &amp; grant matcher using `nomic-embed-text-v1.5`, Supabase `pgvector` &amp; LLM bid briefs | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/tenderpulseAI)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-B45309?style=flat-square&logo=cloudflareworkers&logoColor=white)](https://tenderpulse-ai.tenderpulse-bijoy.workers.dev)<br/>[![RAG Simulator](https://img.shields.io/badge/RAG_DEMO-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html?demo=tenderpulse) |
 | **⛏️ GEO-SHIELD**<br/>![IoT + ML](https://img.shields.io/badge/IOT_+_ML-DB2777?style=flat-square) | Real-time mine subsidence monitoring, Isolation Forest anomaly detection &amp; TimesFM forecasting early-warning dashboard | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/AI-enabled-Low-Cost-Real-Time-Mine-Subsidence-Monitoring-Prediction-and-Early-Warning-System-)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-F59E0B?style=flat-square&logo=vercel&logoColor=black)](https://ai-enabled-low-cost-real-time-mine.vercel.app/) |
 | **✉️ Email Dashboard**<br/>![Full Stack](https://img.shields.io/badge/FULL_STACK-2563EB?style=flat-square) | Full-stack email campaign &amp; contact management dashboard with automated mail workflows | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BijoyRoyxxx/Professional-Email-Dashboard)<br/>[![Live App](https://img.shields.io/badge/LIVE_APP-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://professional-email-dashboard.vercel.app/) |
 
@@ -689,8 +735,20 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
   <a href="https://github.com/BijoyRoyxxx/BijoyRoyxxx/issues/new?title=COLLAB%3A+Let%27s+Build+Together&body=Hi%20Bijoy%2C%0A%0AI%27d%20love%20to%20collaborate%20on..." target="_blank">
     <img src="https://img.shields.io/badge/1--CLICK_COLLABORATION-OPEN_INQUIRY-881337?style=for-the-badge&labelColor=18181B" alt="1-Click Collaboration Inquiry" />
   </a>
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/resume.html" target="_blank">
+    <img src="https://img.shields.io/badge/INTERACTIVE_RESUME-PRINTABLE_CV-BE123C?style=for-the-badge&labelColor=18181B" alt="Open Interactive Resume" />
+  </a>
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/terminal.html" target="_blank">
+    <img src="https://img.shields.io/badge/OPEN_TERMINAL-BIJOYSH_CLI-881337?style=for-the-badge&labelColor=18181B" alt="Open Portfolio Terminal" />
+  </a>
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html" target="_blank">
+    <img src="https://img.shields.io/badge/LIVE_SIMULATORS-SHADOW_%26_TENDER-9F1239?style=for-the-badge&labelColor=18181B" alt="Open Live Simulators" />
+  </a>
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/algo.html" target="_blank">
+    <img src="https://img.shields.io/badge/ALGO_LAB-PATH_%26_VECTOR-9F1239?style=for-the-badge&labelColor=18181B" alt="Open Algorithm Lab" />
+  </a>
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html" target="_blank">
-    <img src="https://img.shields.io/badge/OPEN_DEV_TOOLBOX-6_BROWSER_TOOLS-9F1239?style=for-the-badge&labelColor=18181B" alt="Open Dev Toolbox" />
+    <img src="https://img.shields.io/badge/OPEN_DEV_TOOLBOX-8_BROWSER_TOOLS-9F1239?style=for-the-badge&labelColor=18181B" alt="Open Dev Toolbox" />
   </a>
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html" target="_blank">
     <img src="https://img.shields.io/badge/OPEN_MOTION_LAB-100+_FX_%26_SHADERS-BE123C?style=for-the-badge&labelColor=18181B" alt="Open 100+ Motion Lab" />

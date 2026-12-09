@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bijoy Roy • Interactive Technical Resume</title>
+<style>
+  :root {
+    --bg0: #09090B;
+    --bg1: #110F13;
+    --panel: #151217;
+    --border: #3B232D;
+    --wine: #9F1239;
+    --wine-hi: #BE123C;
+    --rose: #FB7185;
+    --soft: #D4D4D8;
+    --gold: #FDE68A;
+    --text: #FAFAFA;
+    --muted: #A1A1AA;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background: radial-gradient(ellipse 920px 380px at 50% -10%, rgba(159, 18, 57, 0.2), transparent 70%), var(--bg0);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 20px 16px 56px;
+  }
+  .shell { width: 100%; max-width: 960px; display: flex; flex-direction: column; gap: 16px; }
+  .topbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 14px 18px; border-radius: 14px; background: var(--bg1); border: 1px solid var(--border);
+  }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 7px; }
+  .pill-link, button.act {
+    text-decoration: none; color: var(--soft); background: #1A161C; border: 1px solid var(--border);
+    padding: 6px 11px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  button.act { background: #881337; border-color: var(--wine-hi); color: #FFFFFF; }
+  .sheet {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+    padding: 28px 30px; display: flex; flex-direction: column; gap: 20px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
+  }
+  .cv-head { border-bottom: 1px solid var(--border); padding-bottom: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  .cv-head h1 { font-size: 28px; font-weight: 800; color: #FAFAFA; }
+  .cv-head p { color: var(--rose); font-weight: 600; margin-top: 4px; font-size: 14px; }
+  .cv-contact { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--soft); line-height: 1.65; }
+  .cv-contact a { color: var(--gold); text-decoration: none; }
+  h2 { font-size: 14px; letter-spacing: 1px; text-transform: uppercase; color: var(--rose); border-bottom: 1px solid #2A1D24; padding-bottom: 6px; margin-bottom: 10px; }
+  .proj { margin-bottom: 12px; }
+  .proj-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 14px; font-weight: 700; color: #FAFAFA; }
+  .proj-top span { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: var(--gold); font-weight: 500; }
+  .proj p { font-size: 13px; color: var(--soft); line-height: 1.5; margin-top: 4px; }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; font-size: 13px; color: var(--soft); line-height: 1.5; }
+  .toast { position: fixed; bottom: 20px; right: 20px; background: #881337; color: #FFF; padding: 9px 14px; border-radius: 9px; font-size: 12px; opacity: 0; pointer-events: none; transition: opacity .2s; }
+  .toast.show { opacity: 1; }
+  @media print {
+    body { background: #FFFFFF !important; color: #111827 !important; padding: 0; }
+    .topbar, .no-print { display: none !important; }
+    .sheet { background: #FFFFFF !important; border: none !important; box-shadow: none !important; padding: 12px !important; }
+    .cv-head h1, .proj-top, strong { color: #09090B !important; }
+    .cv-head p, h2 { color: #881337 !important; }
+    .proj p, .cv-contact, .skills-grid { color: #374151 !important; }
+    .cv-contact a, .proj-top span { color: #881337 !important; }
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar no-print">
+    <div class="nav-links">
+      <a class="pill-link" href="./index.html">🕹️ 2D Arcade</a>
+      <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
+      <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
+      <a class="pill-link" href="./lab.html">🧪 100+ Lab</a>
+      <a class="pill-link" href="./atlas.html">🧭 7,026+ Atlas</a>
+      <a class="pill-link" href="./terminal.html">💻 Terminal</a>
+      <a class="pill-link" href="./demos.html">🔬 Demos</a>
+      <a class="pill-link" href="./algo.html">📊 Algo</a>
+    </div>
+    <div class="nav-links">
+      <button class="act" onclick="window.print()">🖨️ Print / Save PDF</button>
+      <button class="pill-link" id="btnCopyMd">📋 Copy Markdown CV</button>
+    </div>
+  </header>
+
+  <article class="sheet" id="cvSheet">
+    <div class="cv-head">
+      <div>
+        <h1>BIJOY ROY</h1>
+        <p>Full-Stack Developer • AI Agents &amp; Observability Systems Builder</p>
+      </div>
+      <div class="cv-contact">
+        India • B.Tech Computer Science &amp; Engineering<br/>
+        Email: <a href="mailto:broy12345joy@gmail.com">broy12345joy@gmail.com</a><br/>
+        GitHub: <a href="https://github.com/BijoyRoyxxx" target="_blank">github.com/BijoyRoyxxx</a><br/>
+        Live Flagships: <a href="https://shadowpulse.in.net" target="_blank">shadowpulse.in.net</a> • <a href="https://tenderpulse-ai.tenderpulse-bijoy.workers.dev" target="_blank">tenderpulse-ai.tenderpulse-bijoy.workers.dev</a>
+      </div>
+    </div>
+
+    <section>
+      <h2>Summary</h2>
+      <p style="font-size:13.5px;color:var(--soft);line-height:1.55;">
+        B.Tech CSE engineer specializing in end-to-end TypeScript/Python web systems, multi-agent AI workflows, semantic vector search, and high-throughput API observability with clean UI craftsmanship.
+      </p>
+    </section>
+
+    <section>
+      <h2>Featured Engineering Projects</h2>
+      <div class="proj">
+        <div class="proj-top">ShadowPulse — API Change &amp; Latency Observability <span>Next.js 15 • NestJS • FastAPI • PostgreSQL 16 + pgvector • Redis • BullMQ</span></div>
+        <p>Mirrors production HTTP traffic asynchronously with zero response overhead, redacts PII (Luhn-16, Bearer, email) in memory, encrypts diffs via AES-GCM-256 under Postgres RLS, classifies drift with FastAPI, streams telemetry via WebSockets, and gates pull requests through <code>shadowpulse-gate.js</code> (Live: shadowpulse.in.net).</p>
+      </div>
+      <div class="proj">
+        <div class="proj-top">TenderPulse AI — Automated B2B Tender &amp; RFP Matcher <span>Python • PyTorch • FastAPI • Supabase pgvector • Cloudflare Workers</span></div>
+        <p>Computes 768-dim <code>nomic-embed-text-v1.5</code> embeddings (8,192-token context) in a thread-safe CPU singleton, matches tenders via pgvector RPC cosine search, drafts bid briefs using <code>Qwen/Qwen3-4B</code>, sends Resend digests, and verifies Razorpay/Stripe HMAC webhooks (Live: tenderpulse-ai.tenderpulse-bijoy.workers.dev).</p>
+      </div>
+      <div class="proj">
+        <div class="proj-top">AutoMend — Autonomous Multi-Agent Bug Hunter <span>Python • LangGraph • FastAPI • Next.js • Docker</span></div>
+        <p>Cyclic LangGraph state machine (Planner → Reproducer → Coder → Verifier) over Tree-sitter ASTs with network-isolated Docker verification sandboxes (512m RAM cap, 30s timeout) and SSE live UI streaming.</p>
+      </div>
+      <div class="proj">
+        <div class="proj-top">CYBERNEXUS, RESQNET, GEO-SHIELD &amp; Interactive Developer Ecosystem <span>React • TypeScript • Solidity • TimesFM • HTML5 Canvas</span></div>
+        <p>Built explainable URL/message trust analysis (CYBERNEXUS), multilingual disaster triage with Leaflet + local Gemma/Ollama (RESQNET), mine-subsidence anomaly/TimesFM forecasting (GEO-SHIELD), plus a 7,026+ developer Atlas, 100+ shader/audio Lab, 8-app Toolbox, and 17-game Web Arcade.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div><strong>Languages:</strong> Python, TypeScript, JavaScript, C, C++, SQL, Solidity, HTML, CSS</div>
+        <div><strong>Backend &amp; Frontend:</strong> Next.js 15, React, NestJS, FastAPI, Node.js, Express, Tailwind CSS, Prisma</div>
+        <div><strong>AI, ML &amp; Databases:</strong> PyTorch, LangGraph, Scikit-Learn, PostgreSQL (pgvector + RLS), Supabase, Redis, MongoDB</div>
+        <div><strong>Cloud &amp; DevOps:</strong> Docker, Cloudflare Workers, Vercel, Render, GitHub Actions, Git, Linux</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Coding Profiles</h2>
+      <p style="font-size:13px;color:var(--soft);line-height:1.55;">
+        <strong>B.Tech in Computer Science &amp; Engineering</strong> — India<br/>
+        Profiles: HackerRank (broy12345joy) • CodeChef (broy12345joy) • LinkedIn (/in/bijoy-roy-08976a36b)
+      </p>
+    </section>
+  </article>
+</div>
+<div class="toast" id="toast">Copied Markdown CV!</div>
+<script>
+(() => {
+  const md = `# Bijoy Roy — Full-Stack Developer & AI Systems Builder\n- India • B.Tech CSE • broy12345joy@gmail.com • https://github.com/BijoyRoyxxx\n\n## Projects\n- **ShadowPulse** (https://shadowpulse.in.net): NestJS traffic mirroring, BullMQ+Redis, in-mem PII scrubbing, AES-GCM-256 + pgvector RLS, FastAPI drift scorer, CI PR gates.\n- **TenderPulse AI** (https://tenderpulse-ai.tenderpulse-bijoy.workers.dev): nomic-embed-text-v1.5 + pgvector RFP matching, Qwen/Qwen3-4B bid briefs, Cloudflare Workers.\n- **AutoMend**: LangGraph AST bug hunter with isolated Docker sandboxes & SSE streaming.\n- **CYBERNEXUS / RESQNET / GEO-SHIELD**: Trust intelligence, multilingual disaster dispatch, Isolation Forest & TimesFM forecasting.\n\n## Core Stack\nPython, TypeScript, JavaScript, Next.js 15, React, NestJS, FastAPI, PostgreSQL (pgvector + RLS), Redis, Docker, PyTorch, Cloudflare Workers.`;
+  document.getElementById("btnCopyMd").onclick = async () => {
+    try { await navigator.clipboard.writeText(md); const t = document.getElementById("toast"); t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 1800); } catch {}
+  };
+})();
+</script>
+</body>
+</html>
