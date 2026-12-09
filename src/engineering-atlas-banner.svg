@@ -21,10 +21,10 @@
     <animate attributeName="r" values="3.8;5.2;3.8" dur="1.8s" repeatCount="indefinite"/>
   </circle>
   <text x="45" y="30" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#FAFAFA">
-    ENGINEERING &amp; DEV ATLAS // 5,684 SEARCHABLE INTERACTIVE UTILITIES
+    ENGINEERING &amp; DEV ATLAS // 7,026 SEARCHABLE INTERACTIVE UTILITIES
   </text>
   <rect x="812" y="13" width="266" height="26" rx="8" fill="#881337" stroke="#BE123C"/>
-  <text x="945" y="30" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FFFFFF">OPEN 5,684+ ATLAS ↗ 0ms</text>
+  <text x="945" y="30" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FFFFFF">OPEN 7,026+ ATLAS ↗ 0ms</text>
 
   <!-- 5 Vertical Pillars -->
   <g transform="translate(22, 66)">
@@ -32,7 +32,7 @@
     <line x1="10" y1="1" x2="188" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
     <rect x="14" y="16" width="170" height="58" rx="8" fill="#0B0A0D" stroke="#2D2329"/>
     <text x="26" y="42" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">CONVERTERS</text>
-    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FB7185">1,451</text>
+    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FB7185">1,638</text>
     <text x="14" y="102" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">Units &amp; Net</text>
     <text x="14" y="122" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#D4D4D8">CIDR /0-/32 • chmod</text>
     <text x="14" y="140" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">SI • Speed • px/rem/vw</text>
@@ -45,9 +45,9 @@
     <line x1="10" y1="1" x2="188" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
     <rect x="14" y="16" width="170" height="58" rx="8" fill="#0B0A0D" stroke="#2D2329"/>
     <text x="26" y="42" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">CLI &amp; SQL</text>
-    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FDE68A">758</text>
+    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FDE68A">898</text>
     <text x="14" y="102" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">DevOps Builders</text>
-    <text x="14" y="122" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#D4D4D8">Git • Docker • K8s</text>
+    <text x="14" y="122" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#D4D4D8">Git • Terraform • PromQL</text>
     <text x="14" y="140" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">pgvector • Redis • cURL</text>
     <rect x="14" y="156" width="170" height="16" rx="4" fill="#2E1C07" stroke="#6B4412"/>
     <text x="99" y="168" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#FDE68A">PARAM COMMANDS</text>
@@ -58,9 +58,9 @@
     <line x1="10" y1="1" x2="188" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
     <rect x="14" y="16" width="170" height="58" rx="8" fill="#0B0A0D" stroke="#2D2329"/>
     <text x="26" y="42" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">REFERENCE</text>
-    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#86EFAC">808</text>
+    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#86EFAC">980</text>
     <text x="14" y="102" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">Regex &amp; Specs</text>
-    <text x="14" y="122" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#D4D4D8">30+ Live Regex • Ports</text>
+    <text x="14" y="122" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#D4D4D8">45+ Regex • SQLSTATE</text>
     <text x="14" y="140" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">HTTP • MIME • W3C/WCAG</text>
     <rect x="14" y="156" width="170" height="16" rx="4" fill="#0F291E" stroke="#1F593D"/>
     <text x="99" y="168" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#86EFAC">INSTANT MATCHERS</text>
@@ -71,7 +71,7 @@
     <line x1="10" y1="1" x2="188" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
     <rect x="14" y="16" width="170" height="58" rx="8" fill="#0B0A0D" stroke="#2D2329"/>
     <text x="26" y="42" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">AI / SRE / CS</text>
-    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FB7185">825</text>
+    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FB7185">1,077</text>
     <text x="14" y="102" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">VRAM &amp; Math</text>
     <text x="14" y="122" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#D4D4D8">LLM GPU Mem • SLA Nines</text>
     <text x="14" y="140" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">JWT • Base64 • ASCII/Bytes</text>
@@ -84,7 +84,7 @@
     <line x1="10" y1="1" x2="190" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
     <rect x="14" y="16" width="172" height="58" rx="8" fill="#0B0A0D" stroke="#2D2329"/>
     <text x="26" y="42" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">ASSETS &amp; TOKENS</text>
-    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FAFAFA">1,842</text>
+    <text x="26" y="64" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FAFAFA">2,433</text>
     <text x="14" y="102" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">Icons &amp; CSS</text>
     <text x="14" y="122" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#D4D4D8">Math • Box • Greek • Arrows</text>
     <text x="14" y="140" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#A1A1AA">Tailwind • Wine Gradients</text>
@@ -95,6 +95,6 @@
   <!-- Bottom Count Strip -->
   <rect x="22" y="262" width="1056" height="26" rx="7" fill="#151217" stroke="#3B232D"/>
   <text x="550" y="279" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#D4D4D8">
-    TOTAL SUITE COVERAGE: <tspan fill="#FAFAFA" font-weight="700">5,684 ENGINEERING TOOLS</tspan> + <tspan fill="#FB7185" font-weight="700">100 FX LAB</tspan> + <tspan fill="#FDE68A" font-weight="700">17 ARCADE GAMES</tspan> + <tspan fill="#86EFAC" font-weight="700">6 DEV APPS</tspan>
+    TOTAL SUITE COVERAGE: <tspan fill="#FAFAFA" font-weight="700">7,026 ENGINEERING TOOLS</tspan> + <tspan fill="#FB7185" font-weight="700">100 FX LAB</tspan> + <tspan fill="#FDE68A" font-weight="700">17 ARCADE GAMES</tspan> + <tspan fill="#86EFAC" font-weight="700">6 DEV APPS</tspan>
   </text>
 </svg>
