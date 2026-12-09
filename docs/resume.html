@@ -49,21 +49,26 @@
   .cv-contact { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--soft); line-height: 1.65; }
   .cv-contact a { color: var(--gold); text-decoration: none; }
   h2 { font-size: 14px; letter-spacing: 1px; text-transform: uppercase; color: var(--rose); border-bottom: 1px solid #2A1D24; padding-bottom: 6px; margin-bottom: 10px; }
-  .proj { margin-bottom: 12px; }
+  .proj { margin-bottom: 12px; break-inside: avoid; }
   .proj-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 14px; font-weight: 700; color: #FAFAFA; }
   .proj-top span { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: var(--gold); font-weight: 500; }
   .proj p { font-size: 13px; color: var(--soft); line-height: 1.5; margin-top: 4px; }
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; font-size: 13px; color: var(--soft); line-height: 1.5; }
+  .edu-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 13.5px; color: #FAFAFA; font-weight: 700; }
+  .edu-row span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--gold); font-weight: 600; }
+  .edu-sub { font-size: 13px; color: var(--soft); line-height: 1.55; margin-top: 4px; }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 10px 16px; font-size: 13px; color: var(--soft); line-height: 1.5; }
+  .skills-grid strong { color: #FAFAFA; }
   .toast { position: fixed; bottom: 20px; right: 20px; background: #881337; color: #FFF; padding: 9px 14px; border-radius: 9px; font-size: 12px; opacity: 0; pointer-events: none; transition: opacity .2s; }
   .toast.show { opacity: 1; }
+  @page { margin: 11mm; }
   @media print {
     body { background: #FFFFFF !important; color: #111827 !important; padding: 0; }
     .topbar, .no-print { display: none !important; }
-    .sheet { background: #FFFFFF !important; border: none !important; box-shadow: none !important; padding: 12px !important; }
-    .cv-head h1, .proj-top, strong { color: #09090B !important; }
+    .sheet { background: #FFFFFF !important; border: none !important; box-shadow: none !important; padding: 6px !important; gap: 14px; }
+    .cv-head h1, .proj-top, .edu-row, strong { color: #09090B !important; }
     .cv-head p, h2 { color: #881337 !important; }
-    .proj p, .cv-contact, .skills-grid { color: #374151 !important; }
-    .cv-contact a, .proj-top span { color: #881337 !important; }
+    .proj p, .cv-contact, .skills-grid, .edu-sub { color: #374151 !important; }
+    .cv-contact a, .proj-top span, .edu-row span { color: #881337 !important; }
   }
 </style>
 </head>
@@ -90,58 +95,80 @@
     <div class="cv-head">
       <div>
         <h1>BIJOY ROY</h1>
-        <p>Full-Stack Developer • AI Agents &amp; Observability Systems Builder</p>
+        <p>Computer Science &amp; Engineering Undergraduate • Software Development, Embedded Systems &amp; AI</p>
       </div>
       <div class="cv-contact">
-        India • B.Tech Computer Science &amp; Engineering<br/>
-        Email: <a href="mailto:broy12345joy@gmail.com">broy12345joy@gmail.com</a><br/>
-        GitHub: <a href="https://github.com/BijoyRoyxxx" target="_blank">github.com/BijoyRoyxxx</a><br/>
+        Adamas University, India • B.Tech CSE (Second Year)<br/>
+        Phone: <a href="tel:+919382224718">+91 9382224718</a> • Email: <a href="mailto:broy12345joy@gmail.com">broy12345joy@gmail.com</a><br/>
+        GitHub: <a href="https://github.com/BijoyRoyxxx" target="_blank">github.com/BijoyRoyxxx</a> • LinkedIn: <a href="https://www.linkedin.com/in/bijoy-roy-08976a36b" target="_blank">linkedin.com/in/bijoy-roy-08976a36b</a><br/>
         Live Flagships: <a href="https://shadowpulse.in.net" target="_blank">shadowpulse.in.net</a> • <a href="https://tenderpulse-ai.tenderpulse-bijoy.workers.dev" target="_blank">tenderpulse-ai.tenderpulse-bijoy.workers.dev</a>
       </div>
     </div>
 
     <section>
-      <h2>Summary</h2>
+      <h2>Career Objective &amp; Summary</h2>
       <p style="font-size:13.5px;color:var(--soft);line-height:1.55;">
-        B.Tech CSE engineer specializing in end-to-end TypeScript/Python web systems, multi-agent AI workflows, semantic vector search, and high-throughput API observability with clean UI craftsmanship.
+        Second-year Computer Science and Engineering undergraduate at <strong>Adamas University</strong> seeking remote internship and engineering roles in Software Development, Embedded Systems, Data Science, or Computer Vision. Experienced in integrating microcontrollers (<code>ESP32</code>, <code>Arduino</code>, <code>LoRa</code>), environmental and laser-ranging sensors, end-to-end TypeScript/Python web systems, semantic <code>pgvector</code> search, multi-agent AI workflows, and production API observability.
       </p>
     </section>
 
     <section>
-      <h2>Featured Engineering Projects</h2>
+      <h2>Education</h2>
+      <div class="edu-row">
+        Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering (Core)
+        <span>Expected Graduation: July 2029</span>
+      </div>
+      <p class="edu-sub">
+        <strong>Adamas University</strong> | Current Academic Year: Second Year<br/>
+        <strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms (DSA), Database Management Systems (DBMS), Principles of Programming Languages (PPL), C/C++ Programming, and Digital Logic Design.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div><strong>Programming Languages:</strong> C, C++, Python, TypeScript, JavaScript, SQL, Solidity, HTML, CSS</div>
+        <div><strong>Backend &amp; Frontend:</strong> Next.js 15, React, NestJS, FastAPI, Node.js, Express, Tailwind CSS, Prisma</div>
+        <div><strong>AI, ML &amp; Databases:</strong> PyTorch, LangGraph, Scikit-Learn, TimesFM, PostgreSQL (pgvector + RLS), Supabase, Redis, MongoDB</div>
+        <div><strong>Microcontrollers &amp; Hardware:</strong> ESP32, Arduino (Uno / Nano), LoRa Transceivers</div>
+        <div><strong>Sensors &amp; Peripherals:</strong> VL53L0X Time-of-Flight (ToF) Laser-Ranging Sensor, Ultrasonic Sensors (HC-SR04), IR Sensors, DHT11/DHT22 (Temperature &amp; Humidity), Gas Sensors (MQ-7, MQ-9, MQ-135)</div>
+        <div><strong>Software Tools, Cloud &amp; IDEs:</strong> Arduino IDE, Visual Studio Code (VS Code), Git, GitHub, Docker, Cloudflare Workers, Vercel, Render, GitHub Actions, Linux</div>
+        <div><strong>Domains &amp; Practices:</strong> Embedded Systems &amp; Firmware Development, IoT Sensor Integration, API Observability, Data Science &amp; Computer Vision Fundamentals, UI/UX Design, DevOps Basics</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical &amp; Engineering Projects</h2>
+      <div class="proj">
+        <div class="proj-top">GEO-SHIELD — AI-Enabled Low-Cost Real-Time Mine Subsidence Monitoring &amp; Early Warning System <span>ESP32 • VL53L0X • MQ-Series • LoRa • Python • FastAPI • Isolation Forest • TimesFM</span></div>
+        <p>Designed a real-time ground movement and environmental monitoring architecture using ESP32 microcontrollers, VL53L0X Time-of-Flight laser-ranging sensors, gas sensors (MQ-7/MQ-9/MQ-135), and LoRa wireless communication; structured continuous sensor telemetry pipelines paired with Isolation Forest anomaly detection and TimesFM forecasting for predictive early-warning in hazardous mining environments (Live: ai-enabled-low-cost-real-time-mine.vercel.app).</p>
+      </div>
       <div class="proj">
         <div class="proj-top">ShadowPulse — API Change &amp; Latency Observability <span>Next.js 15 • NestJS • FastAPI • PostgreSQL 16 + pgvector • Redis • BullMQ</span></div>
-        <p>Mirrors production HTTP traffic asynchronously with zero response overhead, redacts PII (Luhn-16, Bearer, email) in memory, encrypts diffs via AES-GCM-256 under Postgres RLS, classifies drift with FastAPI, streams telemetry via WebSockets, and gates pull requests through <code>shadowpulse-gate.js</code> (Live: shadowpulse.in.net).</p>
+        <p>Mirrors production HTTP traffic asynchronously with zero response overhead, redacts PII (Luhn-16, Bearer, email) in memory, encrypts diffs via AES-GCM-256 under Postgres RLS, classifies semantic drift with FastAPI, streams telemetry via WebSockets, and gates pull requests via modular <code>shadowpulse-gate.js</code> workflows maintained with Git version control (Live: shadowpulse.in.net).</p>
       </div>
       <div class="proj">
         <div class="proj-top">TenderPulse AI — Automated B2B Tender &amp; RFP Matcher <span>Python • PyTorch • FastAPI • Supabase pgvector • Cloudflare Workers</span></div>
-        <p>Computes 768-dim <code>nomic-embed-text-v1.5</code> embeddings (8,192-token context) in a thread-safe CPU singleton, matches tenders via pgvector RPC cosine search, drafts bid briefs using <code>Qwen/Qwen3-4B</code>, sends Resend digests, and verifies Razorpay/Stripe HMAC webhooks (Live: tenderpulse-ai.tenderpulse-bijoy.workers.dev).</p>
+        <p>Computes 768-dim <code>nomic-embed-text-v1.5</code> embeddings (8,192-token context) in a thread-safe CPU singleton, matches tenders via <code>pgvector</code> RPC cosine search, drafts structured executive bid briefs using <code>Qwen/Qwen3-4B</code>, delivers Resend digests, and verifies Razorpay/Stripe HMAC webhooks (Live: tenderpulse-ai.tenderpulse-bijoy.workers.dev).</p>
       </div>
       <div class="proj">
         <div class="proj-top">AutoMend — Autonomous Multi-Agent Bug Hunter <span>Python • LangGraph • FastAPI • Next.js • Docker</span></div>
-        <p>Cyclic LangGraph state machine (Planner → Reproducer → Coder → Verifier) over Tree-sitter ASTs with network-isolated Docker verification sandboxes (512m RAM cap, 30s timeout) and SSE live UI streaming.</p>
+        <p>Cyclic LangGraph state machine (Planner → Reproducer → Coder → Verifier) over Tree-sitter ASTs with network-isolated Docker verification sandboxes (512m RAM cap, 30s timeout), clean UI feedback, and real-time SSE streaming to streamline bug diagnostics and pull request generation.</p>
       </div>
       <div class="proj">
-        <div class="proj-top">CYBERNEXUS, RESQNET, GEO-SHIELD &amp; Interactive Developer Ecosystem <span>React • TypeScript • Solidity • TimesFM • HTML5 Canvas</span></div>
-        <p>Built explainable URL/message trust analysis (CYBERNEXUS), multilingual disaster triage with Leaflet + local Gemma/Ollama (RESQNET), mine-subsidence anomaly/TimesFM forecasting (GEO-SHIELD), plus a 7,026+ developer Atlas, 100+ shader/audio Lab, 8-app Toolbox, and 17-game Web Arcade.</p>
+        <div class="proj-top">RESQNET &amp; CYBERNEXUS — Safety Alerts, Emergency Coordination &amp; Trust Intel <span>TypeScript • React • Python • FastAPI • Leaflet • Gemma/Ollama • Solidity</span></div>
+        <p>Developed connected safety and alert workflows focused on rapid communication, real-time monitoring, and resilient data transmission (RESQNET multilingual portal with Leaflet + local Gemma/Ollama), plus explainable URL/message diagnostics (CYBERNEXUS) using modular software components and hardware-software interfacing logic.</p>
+      </div>
+      <div class="proj">
+        <div class="proj-top">SMART_CAMPUS, Professional-Email-Dashboard &amp; Academic Repositories <span>React • JavaScript • Python • ERD / DBMS • DSA • LogicLabs</span></div>
+        <p>Created a smart campus utility framework and responsive email management dashboard emphasizing clean layout and usability (Live: professional-email-dashboard.vercel.app); practiced structured database schema design (ERD) and core algorithmic problem-solving across academic repositories (<code>DSA</code>, <code>DBMS</code>, <code>LogicLabs</code>), alongside the 7,026+ Atlas, 100+ Lab, 8-app Toolbox, and 17-game Web Arcade.</p>
       </div>
     </section>
 
     <section>
-      <h2>Technical Stack</h2>
-      <div class="skills-grid">
-        <div><strong>Languages:</strong> Python, TypeScript, JavaScript, C, C++, SQL, Solidity, HTML, CSS</div>
-        <div><strong>Backend &amp; Frontend:</strong> Next.js 15, React, NestJS, FastAPI, Node.js, Express, Tailwind CSS, Prisma</div>
-        <div><strong>AI, ML &amp; Databases:</strong> PyTorch, LangGraph, Scikit-Learn, PostgreSQL (pgvector + RLS), Supabase, Redis, MongoDB</div>
-        <div><strong>Cloud &amp; DevOps:</strong> Docker, Cloudflare Workers, Vercel, Render, GitHub Actions, Git, Linux</div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Education &amp; Coding Profiles</h2>
+      <h2>Coding Profiles &amp; Portfolio Ecosystem</h2>
       <p style="font-size:13px;color:var(--soft);line-height:1.55;">
-        <strong>B.Tech in Computer Science &amp; Engineering</strong> — India<br/>
-        Profiles: HackerRank (broy12345joy) • CodeChef (broy12345joy) • LinkedIn (/in/bijoy-roy-08976a36b)
+        HackerRank: <a href="https://www.hackerrank.com/profile/broy12345joy" target="_blank" style="color:var(--gold);text-decoration:none;">broy12345joy</a> • CodeChef: <a href="https://www.codechef.com/users/broy12345joy" target="_blank" style="color:var(--gold);text-decoration:none;">broy12345joy</a> • GitHub: <a href="https://github.com/BijoyRoyxxx" target="_blank" style="color:var(--gold);text-decoration:none;">BijoyRoyxxx</a> • LinkedIn: <a href="https://www.linkedin.com/in/bijoy-roy-08976a36b" target="_blank" style="color:var(--gold);text-decoration:none;">bijoy-roy-08976a36b</a>
       </p>
     </section>
   </article>
@@ -149,7 +176,32 @@
 <div class="toast" id="toast">Copied Markdown CV!</div>
 <script>
 (() => {
-  const md = `# Bijoy Roy — Full-Stack Developer & AI Systems Builder\n- India • B.Tech CSE • broy12345joy@gmail.com • https://github.com/BijoyRoyxxx\n\n## Projects\n- **ShadowPulse** (https://shadowpulse.in.net): NestJS traffic mirroring, BullMQ+Redis, in-mem PII scrubbing, AES-GCM-256 + pgvector RLS, FastAPI drift scorer, CI PR gates.\n- **TenderPulse AI** (https://tenderpulse-ai.tenderpulse-bijoy.workers.dev): nomic-embed-text-v1.5 + pgvector RFP matching, Qwen/Qwen3-4B bid briefs, Cloudflare Workers.\n- **AutoMend**: LangGraph AST bug hunter with isolated Docker sandboxes & SSE streaming.\n- **CYBERNEXUS / RESQNET / GEO-SHIELD**: Trust intelligence, multilingual disaster dispatch, Isolation Forest & TimesFM forecasting.\n\n## Core Stack\nPython, TypeScript, JavaScript, Next.js 15, React, NestJS, FastAPI, PostgreSQL (pgvector + RLS), Redis, Docker, PyTorch, Cloudflare Workers.`;
+  const md = `# Bijoy Roy — CSE Undergraduate | Software Development, Embedded Systems & AI
+- Adamas University, India • B.Tech CSE (Second Year, Expected Graduation: July 2029)
+- Phone: +91 9382224718 • Email: broy12345joy@gmail.com
+- GitHub: https://github.com/BijoyRoyxxx • LinkedIn: https://www.linkedin.com/in/bijoy-roy-08976a36b
+
+## Career Objective
+Second-year CSE undergraduate at Adamas University seeking opportunities in Software Development, Embedded Systems, Data Science, or Computer Vision — combining ESP32/Arduino/LoRa sensor hardware with full-stack TypeScript/Python, pgvector RAG, and API observability.
+
+## Education
+- **B.Tech in Computer Science & Engineering (Core)** — Adamas University (Expected Graduation: July 2029, Second Year)
+- **Relevant Coursework:** Data Structures & Algorithms (DSA), Database Management Systems (DBMS), Principles of Programming Languages (PPL), C/C++ Programming, Digital Logic Design.
+
+## Technical Skills
+- **Languages:** C, C++, Python, TypeScript, JavaScript, SQL, Solidity, HTML, CSS
+- **Microcontrollers & Hardware:** ESP32, Arduino (Uno / Nano), LoRa Transceivers
+- **Sensors & Peripherals:** VL53L0X ToF Laser-Ranging Sensor, Ultrasonic (HC-SR04), IR Sensors, DHT11/DHT22, Gas Sensors (MQ-7, MQ-9, MQ-135)
+- **Backend, Frontend & AI/Data:** Next.js 15, React, NestJS, FastAPI, Node.js, PyTorch, LangGraph, Scikit-Learn, TimesFM, PostgreSQL (pgvector + RLS), Supabase, Redis, MongoDB
+- **Tools & Domains:** Arduino IDE, VS Code, Git, GitHub, Docker, Cloudflare Workers, Vercel, Embedded Firmware, IoT Sensor Integration, API Observability, Computer Vision Fundamentals, UI/UX, DevOps Basics
+
+## Technical & Engineering Projects
+- **GEO-SHIELD (Mine Subsidence Monitoring & Early Warning):** ESP32, VL53L0X laser-ranging, MQ-series gas sensors, LoRa wireless telemetry + FastAPI, Isolation Forest & TimesFM forecasting (https://ai-enabled-low-cost-real-time-mine.vercel.app/).
+- **ShadowPulse (https://shadowpulse.in.net):** NestJS traffic mirroring, BullMQ+Redis, in-mem PII scrubbing, AES-GCM-256 + pgvector RLS, FastAPI drift scorer, shadowpulse-gate.js CI release gates.
+- **TenderPulse AI (https://tenderpulse-ai.tenderpulse-bijoy.workers.dev):** nomic-embed-text-v1.5 + pgvector RFP matching, Qwen/Qwen3-4B bid briefs, Resend digests, Razorpay/Stripe HMAC webhooks.
+- **AutoMend:** LangGraph AST bug hunter with isolated Docker sandboxes & SSE streaming.
+- **RESQNET & CYBERNEXUS:** Connected emergency/safety alert workflows, resilient data transmission, explainable trust diagnostics, modular software & hardware-software interfacing.
+- **SMART_CAMPUS, Email Dashboard & Academic Repos:** Responsive UI/UX campus & email workflows plus ERD database design & algorithmic problem solving (DSA, DBMS, LogicLabs).`;
   document.getElementById("btnCopyMd").onclick = async () => {
     try { await navigator.clipboard.writeText(md); const t = document.getElementById("toast"); t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 1800); } catch {}
   };

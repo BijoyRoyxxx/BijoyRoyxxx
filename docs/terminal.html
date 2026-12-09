@@ -221,7 +221,7 @@
   fortune | date       Dev axiom or UTC/IST clock
   clear                Clear terminal buffer`, "gold");
     } else if (lc === "whoami") {
-      print("Bijoy Roy (@BijoyRoyxxx) — B.Tech CSE Student, India\nCreator of ShadowPulse (shadowpulse.in.net) & TenderPulse AI.\nFocus: Production API observability, multi-agent AI tools, pgvector RAG, and clean full-stack systems.\nEmail: broy12345joy@gmail.com | GitHub: https://github.com/BijoyRoyxxx", "ok");
+      print("Bijoy Roy (@BijoyRoyxxx) — Second-Year B.Tech CSE (Core), Adamas University (Exp. July 2029)\nCreator of ShadowPulse (shadowpulse.in.net) & TenderPulse AI.\nFocus: Full-Stack TypeScript/Python, Embedded Systems (ESP32/Arduino/LoRa), pgvector RAG & API observability.\nPhone: +91 9382224718 | Email: broy12345joy@gmail.com | GitHub: https://github.com/BijoyRoyxxx", "ok");
     } else if (lc === "projects") {
       printHtml(
 `Featured Deployments:
@@ -229,11 +229,11 @@
   2. TenderPulse AI  — nomic-embed + pgvector B2B RFP Matcher  (<a href="https://tenderpulse-ai.tenderpulse-bijoy.workers.dev" target="_blank">Cloudflare Workers</a>)
   3. AutoMend        — LangGraph Multi-Agent Bug & PR Engine   (<a href="https://github.com/BijoyRoyxxx/AutoMend" target="_blank">GitHub</a>)
   4. CYBERNEXUS      — Explainable Web & Msg Trust Intel       (<a href="https://github.com/BijoyRoyxxx/CYBERNEXUS" target="_blank">GitHub</a>)
-  5. GEO-SHIELD      — Mine Subsidence Isolation Forest/TimesFM(<a href="https://ai-enabled-low-cost-real-time-mine.vercel.app/" target="_blank">Vercel</a>)
+  5. GEO-SHIELD      — ESP32/VL53L0X/LoRa + Isolation Forest   (<a href="https://ai-enabled-low-cost-real-time-mine.vercel.app/" target="_blank">Vercel</a>)
   6. RESQNET         — Multilingual Emergency Portal           (<a href="https://github.com/BijoyRoyxxx/RESQNET" target="_blank">GitHub</a>)
-  7. Email Dashboard — Campaign & Contact Workflows            (<a href="https://professional-email-dashboard.vercel.app/" target="_blank">Vercel</a>)`);
+  7. Email Dashboard & SMART_CAMPUS — Responsive UI & Workflows (<a href="https://professional-email-dashboard.vercel.app/" target="_blank">Vercel</a>)`);
     } else if (lc === "stack") {
-      print("Languages:  Python, TypeScript, JavaScript, C, C++, SQL, Solidity, HTML, CSS\nFrameworks: Next.js 15, React, NestJS, FastAPI, Node.js, Vite, Tailwind CSS, Prisma\nAI / Data:  PyTorch, LangGraph, pgvector (PostgreSQL 16 + RLS), Supabase, Redis, TimesFM, Scikit-Learn\nInfra:      Docker, Cloudflare Workers, Vercel, GitHub Actions, Git");
+      print("Languages:  C, C++, Python, TypeScript, JavaScript, SQL, Solidity, HTML, CSS\nFrameworks: Next.js 15, React, NestJS, FastAPI, Node.js, Vite, Tailwind CSS, Prisma\nAI / Data:  PyTorch, LangGraph, pgvector (PostgreSQL 16 + RLS), Supabase, Redis, TimesFM, Scikit-Learn\nHardware:   ESP32, Arduino Uno/Nano, LoRa, VL53L0X ToF Laser-Ranging, HC-SR04, IR, DHT11/22, MQ-7/9/135\nInfra/IDEs: Docker, Cloudflare Workers, Vercel, GitHub Actions, Git, VS Code, Arduino IDE");
     } else if (parts[0] === "arch" || parts[0] === "architecture") {
       const k = (parts[1] || "shadowpulse").replace(/[^a-z]/g, "");
       if (ARCHS[k]) print(ARCHS[k], "gold");
