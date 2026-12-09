@@ -44,7 +44,7 @@
 [![Live Demos](https://img.shields.io/badge/Simulators-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/demos.html)
 [![Terminal](https://img.shields.io/badge/CLI_Terminal-881337?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/terminal.html)
 [![Algo Lab](https://img.shields.io/badge/Algo_&_Vector-9F123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/algo.html)
-[![Resume](https://img.shields.io/badge/Resume_CV-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/resume.html)
+[![Resume](https://img.shields.io/badge/Resume_CV-BE123C?style=flat-square)](#resume-cv)
 [![Cockpit](https://img.shields.io/badge/Cockpit-27272A?style=flat-square)](#developer-cockpit)
 [![Capabilities](https://img.shields.io/badge/Capabilities-27272A?style=flat-square)](#engineering-capabilities)
 [![Playables](https://img.shields.io/badge/In--README_Games-27272A?style=flat-square)](#interactive-playables)
@@ -552,6 +552,30 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 - **GEO-SHIELD**: Replaces iframe polling with native Leaflet marker mutations, Plotly.js `Plotly.react` updates, `/ws/telemetry` 5-second WebSocket streaming, Isolation Forest anomaly scoring, and TimesFM 8-hour forward confidence intervals ($p_{10}, p_{50}, p_{90}$).
 
 </details>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- RESUME, EDUCATION & CURRICULUM VITAE -->
+<a id="resume-cv"></a>
+## 📄 Resume, Education &amp; Curriculum Vitae
+
+> **Second-Year B.Tech Computer Science &amp; Engineering Undergraduate @ Adamas University (Expected Graduation: July 2029)** — Integrating Microcontrollers &amp; IoT Sensors (`ESP32` / `Arduino` / `LoRa`), Full-Stack TypeScript/Python, AI Agents &amp; API Observability.
+
+| Field | Details |
+| :--- | :--- |
+| **🎓 Degree &amp; University** | **Bachelor of Technology (B.Tech) in CSE (Core)** — Adamas University (Current Year: Second Year • Exp. **July 2029**) |
+| **📚 Relevant Coursework** | Data Structures &amp; Algorithms (`DSA`), Database Management Systems (`DBMS`), Principles of Programming Languages (`PPL`), C/C++ Programming, Digital Logic Design |
+| **🔌 Microcontrollers &amp; IoT** | `ESP32`, `Arduino (Uno / Nano)`, `LoRa Transceivers`, `VL53L0X` ToF Laser-Ranging Sensor, Ultrasonic (`HC-SR04`), `IR Sensors`, `DHT11`/`DHT22`, Gas Sensors (`MQ-7`, `MQ-9`, `MQ-135`) |
+| **💻 Core Software &amp; AI Stack** | `C`, `C++`, `Python`, `TypeScript`, `JavaScript`, `SQL`, `Next.js 15`, `React`, `NestJS`, `FastAPI`, `PyTorch`, `LangGraph`, `PostgreSQL (pgvector + RLS)`, `Docker`, `Cloudflare Workers` |
+| **🛠️ Tools &amp; Engineering Practices** | `Arduino IDE`, `VS Code`, `Git`, `GitHub`, Embedded Firmware, IoT Sensor Integration, API Observability, Data Science &amp; Computer Vision Fundamentals, UI/UX Design, DevOps Basics |
+| **🚀 CV Project Highlights** | **GEO-SHIELD** (`ESP32` + `VL53L0X` + `MQ-series` + `LoRa` telemetry + `Isolation Forest`/`TimesFM`), **ShadowPulse**, **TenderPulse AI**, **AutoMend**, **RESQNET**, **CYBERNEXUS**, **SMART_CAMPUS**, **Email Dashboard**, and academic repos (`DSA`, `DBMS`, `LogicLabs`) |
+| **📞 Direct Contact** | **Phone:** `+91 9382224718` • **Email:** `broy12345joy@gmail.com` • **LinkedIn:** [bijoy-roy-08976a36b](https://www.linkedin.com/in/bijoy-roy-08976a36b) |
+
+<p align="center">
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/resume.html" target="_blank">
+    <img src="https://img.shields.io/badge/OPEN_FULL_RESUME-INTERACTIVE_%26_PRINT_PDF-BE123C?style=for-the-badge&labelColor=18181B" alt="Open Full Interactive and Printable PDF Resume" />
+  </a>
+</p>
 
 <p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
 
