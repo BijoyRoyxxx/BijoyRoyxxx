@@ -73,7 +73,7 @@
     padding: 20px; display: none; flex-direction: column; gap: 14px;
   }
   .card.active { display: flex; }
-  .card h2 { font-size: 16.5px; font-weight: 700; color: var(--text); font-family: ui-monospace, Consolas, monospace; }
+  .card h2 { font-size: 16.5px; font-weight: 700; color: var(--text); }
   .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   @media (max-width: 720px) { .grid-2 { grid-template-columns: 1fr; } }
   textarea, input[type="text"], input[type="number"], select {
@@ -112,7 +112,7 @@
     <div class="brand">
       <div class="pulse-dot"></div>
       <div>
-        <h1>BIJOY ROY // DEV UTILITY TOOLBOX</h1>
+        <h1>Bɪᴊᴏʏ Rᴏʏ // Dᴇᴠ Uᴛɪʟɪᴛʏ Tᴏᴏʟʙᴏx</h1>
         <span>100% CLIENT-SIDE • PRIVATE • WINE-RED EDITION (8 DEV UTILITIES)</span>
       </div>
     </div>
@@ -143,7 +143,7 @@
 
   <!-- 1. JSON & CONTRACT DIFF -->
   <section class="card active" id="tool-json">
-    <h2><i data-lucide="zap"></i>JSON Formatter &amp; API Contract Drift Diff</h2>
+    <h2><i data-lucide="zap"></i>JSON Fᴏʀᴍᴀᴛᴛᴇʀ &amp; API Cᴏɴᴛʀᴀᴄᴛ Dʀɪꜰᴛ Dɪꜰꜰ</h2>
     <div class="grid-2">
       <div>
         <label>PRODUCTION PAYLOAD (JSON A)</label>
@@ -176,7 +176,7 @@
 
   <!-- 2. JWT INSPECTOR -->
   <section class="card" id="tool-jwt">
-    <h2><i data-lucide="key-round"></i>Client-Side JWT Token Decoder</h2>
+    <h2><i data-lucide="key-round"></i>Cʟɪᴇɴᴛ-Sɪᴅᴇ JWT Tᴏᴋᴇɴ Dᴇᴄᴏᴅᴇʀ</h2>
     <label>PASTE JWT (NEVER LEAVES YOUR BROWSER)</label>
     <textarea id="jwtIn" style="min-height:90px;">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJCaWpveVJveXh4eCIsInJvbGUiOiJGdWxsU3RhY2tBSV9EZXZlbG9wZXIiLCJmbGFnc2hpcCI6IlNoYWRvd1B1bHNlIiwiaWF0IjoxNzk2NzAwMDAwLCJleHAiOjE4OTY3MDAwMDB9.signature_placeholder</textarea>
     <div class="btn-row"><button class="act" id="btnJwt"><i data-lucide="unlock"></i>Decode JWT</button></div>
@@ -185,7 +185,7 @@
 
   <!-- 3. REGEX & PII TESTER -->
   <section class="card" id="tool-regex">
-    <h2><i data-lucide="search"></i>Regex &amp; PII Redaction Tester</h2>
+    <h2><i data-lucide="search"></i>Rᴇɢᴇx &amp; PII Rᴇᴅᴀᴄᴛɪᴏɴ Tᴇꜱᴛᴇʀ</h2>
     <div class="grid-2">
       <div><label>REGEX PATTERN</label><input type="text" id="rxPat" value="\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b|\b4[0-9]{12}(?:[0-9]{3})?\b" /></div>
       <div><label>FLAGS</label><input type="text" id="rxFlags" value="g" /></div>
@@ -201,7 +201,7 @@
 
   <!-- 4. SHA-256 & BASE64 -->
   <section class="card" id="tool-hash">
-    <h2><i data-lucide="shield-check"></i>WebCrypto SHA-256 Hash &amp; Base64 Encoder</h2>
+    <h2><i data-lucide="shield-check"></i>WᴇʙCʀʏᴘᴛᴏ SHA-256 Hᴀꜱʜ &amp; Bᴀꜱᴇ64 Eɴᴄᴏᴅᴇʀ</h2>
     <label>INPUT STRING</label>
     <textarea id="hashIn" style="min-height:100px;">ShadowPulse — Mirror live traffic. Catch contract drift.</textarea>
     <div class="btn-row">
@@ -213,7 +213,7 @@
 
   <!-- 5. BADGE MAKER -->
   <section class="card" id="tool-badge">
-    <h2><i data-lucide="tag"></i>Wine-Red GitHub Badge Generator</h2>
+    <h2><i data-lucide="tag"></i>Wɪɴᴇ-Rᴇᴅ GɪᴛHᴜʙ Bᴀᴅɢᴇ Gᴇɴᴇʀᴀᴛᴏʀ</h2>
     <div class="grid-2">
       <div><label>LEFT LABEL</label><input type="text" id="bLabel" value="SHADOWPULSE" /></div>
       <div><label>RIGHT MESSAGE</label><input type="text" id="bMsg" value="LIVE_APP" /></div>
@@ -229,7 +229,7 @@
 
   <!-- 6. EPOCH & CRON -->
   <section class="card" id="tool-time">
-    <h2><i data-lucide="clock"></i>Unix Epoch ↔ UTC / IST Converter &amp; Cron Cheat Sheet</h2>
+    <h2><i data-lucide="clock"></i>Uɴɪx Eᴘᴏᴄʜ ↔ UTC / IST Cᴏɴᴠᴇʀᴛᴇʀ &amp; Cʀᴏɴ Cʜᴇᴀᴛ Sʜᴇᴇᴛ</h2>
     <div class="grid-2">
       <div><label>UNIX TIMESTAMP (SECONDS OR MS)</label><input type="text" id="tsIn" /></div>
       <div style="display:flex;align-items:flex-end;"><button class="act" id="btnTsNow"><i data-lucide="clock"></i>Load Current Timestamp</button></div>
@@ -245,7 +245,7 @@
 
   <!-- 7. HTTP REQUEST PROBE -->
   <section class="card" id="tool-http">
-    <h2><i data-lucide="globe"></i>Live Browser HTTP / REST Request Probe</h2>
+    <h2><i data-lucide="globe"></i>Lɪᴠᴇ Bʀᴏᴡꜱᴇʀ HTTP / REST Rᴇǫᴜᴇꜱᴛ Pʀᴏʙᴇ</h2>
     <div class="grid-2">
       <div><label>HTTP METHOD</label><select id="httpMethod"><option value="GET">GET</option><option value="POST">POST</option><option value="PUT">PUT</option><option value="PATCH">PATCH</option><option value="DELETE">DELETE</option></select></div>
       <div><label>TARGET CORS-ENABLED URL</label><input type="text" id="httpUrl" value="https://api.github.com/users/BijoyRoyxxx" /></div>
@@ -260,7 +260,7 @@
 
   <!-- 8. MARKDOWN STUDIO -->
   <section class="card" id="tool-md">
-    <h2><i data-lucide="pen-tool"></i>Live Markdown Previewer &amp; Exporter</h2>
+    <h2><i data-lucide="pen-tool"></i>Lɪᴠᴇ Mᴀʀᴋᴅᴏᴡɴ Pʀᴇᴠɪᴇᴡᴇʀ &amp; Exᴘᴏʀᴛᴇʀ</h2>
     <div class="grid-2">
       <div>
         <label>MARKDOWN SOURCE</label>

@@ -68,7 +68,7 @@
 
 <!-- FLAGSHIP SPOTLIGHT: SHADOWPULSE -->
 <a id="flagship-shadowpulse"></a>
-## <img src="https://api.iconify.design/lucide/activity.svg?color=%23E11D48" width="22" height="22" alt="" /> Flagship Release: **SHADOWPULSE**
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%23E11D48" width="22" height="22" alt="" /> Fʟᴀɢꜱʜɪᴘ Rᴇʟᴇᴀꜱᴇ: **SHADOWPULSE**
 
 <p align="center">
   <a href="https://shadowpulse.in.net" target="_blank">
@@ -90,7 +90,7 @@
 
 <!-- FLAGSHIP SPOTLIGHT: TENDERPULSE AI -->
 <a id="flagship-tenderpulse"></a>
-## <img src="https://api.iconify.design/lucide/file-text.svg?color=%23E11D48" width="22" height="22" alt="" /> Flagship Release: **TENDERPULSE AI**
+## <img src="https://api.iconify.design/lucide/file-text.svg?color=%23E11D48" width="22" height="22" alt="" /> Fʟᴀɢꜱʜɪᴘ Rᴇʟᴇᴀꜱᴇ: **TENDERPULSE AI**
 
 <p align="center">
   <a href="https://tenderpulse-ai.tenderpulse-bijoy.workers.dev" target="_blank">
@@ -110,7 +110,7 @@
 
 <!-- 2D CYBER ARCADE BANNER -->
 <a id="web-arcade-2d"></a>
-## <img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23E11D48" width="22" height="22" alt="" /> 2D Cyber Arcade — *9 Live 60-FPS Playable 2D Games!*
+## <img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23E11D48" width="22" height="22" alt="" /> 2D Cʏʙᴇʀ Aʀᴄᴀᴅᴇ — *9 Lɪᴠᴇ 60-FPS Pʟᴀʏᴀʙʟᴇ 2D Gᴀᴍᴇꜱ!*
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/" target="_blank">
@@ -139,7 +139,7 @@
 
 <!-- 3D CYBER ARCADE BANNER -->
 <a id="web-arcade-3d"></a>
-## <img src="https://api.iconify.design/lucide/box.svg?color=%23E11D48" width="22" height="22" alt="" /> 3D Cyber Arcade — *8 Live 60-FPS Playable 3D Games!*
+## <img src="https://api.iconify.design/lucide/box.svg?color=%23E11D48" width="22" height="22" alt="" /> 3D Cʏʙᴇʀ Aʀᴄᴀᴅᴇ — *8 Lɪᴠᴇ 60-FPS Pʟᴀʏᴀʙʟᴇ 3D Gᴀᴍᴇꜱ!*
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html" target="_blank">
@@ -167,7 +167,7 @@
 
 <!-- DEVELOPER COCKPIT -->
 <a id="developer-cockpit"></a>
-## <img src="https://api.iconify.design/lucide/terminal.svg?color=%23E11D48" width="22" height="22" alt="" /> Developer Cockpit &amp; System Architecture
+## <img src="https://api.iconify.design/lucide/terminal.svg?color=%23E11D48" width="22" height="22" alt="" /> Dᴇᴠᴇʟᴏᴘᴇʀ Cᴏᴄᴋᴘɪᴛ &amp; Sʏꜱᴛᴇᴍ Aʀᴄʜɪᴛᴇᴄᴛᴜʀᴇ
 
 <p align="center">
   <img src="./src/developer-cockpit.svg" alt="Developer Terminal Profile and System Architecture Map" width="100%" />
@@ -197,7 +197,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- ENGINEERING CAPABILITIES MATRIX -->
 <a id="engineering-capabilities"></a>
-### <img src="https://api.iconify.design/lucide/wrench.svg?color=%23E11D48" width="20" height="20" alt="" /> What I Build — Engineering Capabilities
+### <img src="https://api.iconify.design/lucide/wrench.svg?color=%23E11D48" width="20" height="20" alt="" /> Wʜᴀᴛ I Bᴜɪʟᴅ — Eɴɢɪɴᴇᴇʀɪɴɢ Cᴀᴘᴀʙɪʟɪᴛɪᴇꜱ
 
 <p align="center">
   <img src="./src/engineering-matrix.svg" alt="Engineering Capabilities and Production Stack" width="100%" />
@@ -207,7 +207,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- WINE-RED DEVELOPER UTILITY TOOLBOX -->
 <a id="dev-toolbox"></a>
-## <img src="https://api.iconify.design/lucide/wrench.svg?color=%23E11D48" width="22" height="22" alt="" /> Wine-Red Developer Utility Toolbox — *8 Zero-Install Browser Utilities*
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%23E11D48" width="22" height="22" alt="" /> Wɪɴᴇ-Rᴇᴅ Dᴇᴠᴇʟᴏᴘᴇʀ Uᴛɪʟɪᴛʏ Tᴏᴏʟʙᴏx — *8 Zᴇʀᴏ-Iɴꜱᴛᴀʟʟ Bʀᴏᴡꜱᴇʀ Uᴛɪʟɪᴛɪᴇꜱ*
 
 > **Runs 100% client-side in your browser — payloads, JWTs, secrets, Markdown drafts, and regex tests never leave your device.**
 
@@ -232,7 +232,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- 100+ MOTION GRAPHICS, SHADERS & MICRO-APPS LAB -->
 <a id="motion-lab"></a>
-## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%23E11D48" width="22" height="22" alt="" /> 100+ Motion Graphics, Shaders &amp; Interactive Lab
+## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%23E11D48" width="22" height="22" alt="" /> 100+ Mᴏᴛɪᴏɴ Gʀᴀᴘʜɪᴄꜱ, Sʜᴀᴅᴇʀꜱ &amp; Iɴᴛᴇʀᴀᴄᴛɪᴠᴇ Lᴀʙ
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html" target="_blank">
@@ -258,7 +258,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- 7,026+ ENGINEERING & DEV UTILITY ATLAS -->
 <a id="dev-atlas"></a>
-## <img src="https://api.iconify.design/lucide/compass.svg?color=%23E11D48" width="22" height="22" alt="" /> Engineering &amp; Developer Utility Atlas — *7,026 Searchable Live Tools!*
+## <img src="https://api.iconify.design/lucide/compass.svg?color=%23E11D48" width="22" height="22" alt="" /> Eɴɢɪɴᴇᴇʀɪɴɢ &amp; Dᴇᴠᴇʟᴏᴘᴇʀ Uᴛɪʟɪᴛʏ Aᴛʟᴀꜱ — *7,026 Sᴇᴀʀᴄʜᴀʙʟᴇ Lɪᴠᴇ Tᴏᴏʟꜱ!*
 
 <p align="center">
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html" target="_blank">
@@ -284,7 +284,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- INTERACTIVE IN-README PLAYABLE GAMES -->
 <a id="interactive-playables"></a>
-## <img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23E11D48" width="22" height="22" alt="" /> In-README 2D Playables — *Play Right Here on GitHub!*
+## <img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23E11D48" width="22" height="22" alt="" /> Iɴ-README 2D Pʟᴀʏᴀʙʟᴇꜱ — *Pʟᴀʏ Rɪɢʜᴛ Hᴇʀᴇ ᴏɴ GɪᴛHᴜʙ!*
 
 > **Two zero-login interactive games built directly into Markdown &amp; SVG — click to play instantly!**
 
@@ -460,7 +460,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- PLAYABLE #2: LIVE GITHUB ACTIONS CRIMSON MATRIX ARENA -->
 <a id="crimson-matrix-arena"></a>
-## <img src="https://api.iconify.design/lucide/swords.svg?color=%23E11D48" width="22" height="22" alt="" /> Crimson Matrix Arena — *Challenge BijoyAI Live!*
+## <img src="https://api.iconify.design/lucide/swords.svg?color=%23E11D48" width="22" height="22" alt="" /> Cʀɪᴍꜱᴏɴ Mᴀᴛʀɪx Aʀᴇɴᴀ — *Cʜᴀʟʟᴇɴɢᴇ BɪᴊᴏʏAI Lɪᴠᴇ!*
 
 <!-- ARENA_SVG_START -->
 <p align="center">
@@ -490,7 +490,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- AUTO-UPDATING LIVE TELEMETRY HUD -->
 <a id="live-telemetry"></a>
-## <img src="https://api.iconify.design/lucide/radar.svg?color=%23E11D48" width="22" height="22" alt="" /> Live GitHub Telemetry HUD
+## <img src="https://api.iconify.design/lucide/radar.svg?color=%23E11D48" width="22" height="22" alt="" /> Lɪᴠᴇ GɪᴛHᴜʙ Tᴇʟᴇᴍᴇᴛʀʏ HUD
 
 <p align="center">
   <img src="./src/live-telemetry.svg" alt="Auto-Updating Live GitHub Telemetry HUD" width="100%" />
@@ -502,7 +502,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- CODING CADENCE & RECENT COMMIT STREAM -->
 <a id="activity-rhythm"></a>
-### <img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%23E11D48" width="20" height="20" alt="" /> Coding Cadence &amp; Recent Commit Stream
+### <img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%23E11D48" width="20" height="20" alt="" /> Cᴏᴅɪɴɢ Cᴀᴅᴇɴᴄᴇ &amp; Rᴇᴄᴇɴᴛ Cᴏᴍᴍɪᴛ Sᴛʀᴇᴀᴍ
 
 <p align="center">
   <img src="./src/activity-rhythm.svg" alt="Coding Cadence and Recent Commit Stream" width="100%" />
@@ -514,7 +514,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- LIVE DEPLOYMENT HEALTH & LATENCY MONITOR -->
 <a id="live-uptime"></a>
-### <img src="https://api.iconify.design/lucide/server.svg?color=%234ADE80" width="20" height="20" alt="" /> Live Deployment Health &amp; Latency Monitor
+### <img src="https://api.iconify.design/lucide/server.svg?color=%234ADE80" width="20" height="20" alt="" /> Lɪᴠᴇ Dᴇᴘʟᴏʏᴍᴇɴᴛ Hᴇᴀʟᴛʜ &amp; Lᴀᴛᴇɴᴄʏ Mᴏɴɪᴛᴏʀ
 
 <p align="center">
   <img src="./src/uptime-monitor.svg" alt="Live Deployment Health and Latency Monitor" width="100%" />
@@ -528,7 +528,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- COLORFUL FEATURED PROJECTS -->
 <a id="featured-projects"></a>
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23E11D48" width="22" height="22" alt="" /> Featured Projects
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23E11D48" width="22" height="22" alt="" /> Fᴇᴀᴛᴜʀᴇᴅ Pʀᴏᴊᴇᴄᴛꜱ
 
 | Project | Summary | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -557,7 +557,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- RESUME, EDUCATION & CURRICULUM VITAE -->
 <a id="resume-cv"></a>
-## <img src="https://api.iconify.design/lucide/file-text.svg?color=%23E11D48" width="22" height="22" alt="" /> Resume, Education &amp; Curriculum Vitae
+## <img src="https://api.iconify.design/lucide/file-text.svg?color=%23E11D48" width="22" height="22" alt="" /> Rᴇꜱᴜᴍᴇ, Eᴅᴜᴄᴀᴛɪᴏɴ &amp; Cᴜʀʀɪᴄᴜʟᴜᴍ Vɪᴛᴀᴇ
 
 > **Second-Year B.Tech Computer Science &amp; Engineering Undergraduate @ Adamas University (Expected Graduation: July 2029)** — Integrating Microcontrollers &amp; IoT Sensors (`ESP32` / `Arduino` / `LoRa`), Full-Stack TypeScript/Python, AI Agents &amp; API Observability.
 
@@ -581,9 +581,9 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- Skills Section -->
 <a id="my-skills"></a>
-## My Skills <img src="https://api.iconify.design/lucide/cpu.svg?color=%23E11D48" alt="Skills" width="24" height="24" />
+## Mʏ Sᴋɪʟʟꜱ <img src="https://api.iconify.design/lucide/cpu.svg?color=%23E11D48" alt="Skills" width="24" height="24" />
 
-### Languages <img src="https://img.icons8.com/?size=100&id=N5H8YRvduAGy&format=png&color=000000" alt="Code" width="30" height="30" />
+### Lᴀɴɢᴜᴀɢᴇꜱ <img src="https://img.icons8.com/?size=100&id=N5H8YRvduAGy&format=png&color=000000" alt="Code" width="30" height="30" />
 <table>
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></td>
@@ -598,7 +598,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
   </tr>
 </table>
 
-### Frameworks &amp; Libraries <img src="https://img.icons8.com/?size=100&id=DvUq7gVLNGVC&format=png&color=000000" alt="Framework" width="30" height="30" />
+### Fʀᴀᴍᴇᴡᴏʀᴋꜱ &amp; Lɪʙʀᴀʀɪᴇꜱ <img src="https://img.icons8.com/?size=100&id=DvUq7gVLNGVC&format=png&color=000000" alt="Framework" width="30" height="30" />
 <table>
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js"/><br/><sub><b>Next.js</b></sub></td>
@@ -624,7 +624,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
   </tr>
 </table>
 
-### Tools &amp; Cloud
+### Tᴏᴏʟꜱ &amp; Cʟᴏᴜᴅ
 <table>
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
@@ -640,7 +640,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
   </tr>
 </table>
 
-### AI Tools
+### AI Tᴏᴏʟꜱ
 <table>
   <tr>
     <td align="center" width="96"><img src="https://img.icons8.com/?size=100&id=FBO05Dys9QCg&format=png&color=000000" width="48" height="48" alt="ChatGPT"/><br/><sub><b>ChatGPT</b></sub></td>
@@ -650,7 +650,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
   </tr>
 </table>
 
-### Other Tools in Use
+### Oᴛʜᴇʀ Tᴏᴏʟꜱ ɪɴ Uꜱᴇ
 <table>
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
@@ -665,7 +665,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- GITHUB STATS (HIGH-CONTRAST WINE-RED EDITION) -->
 <a id="github-analytics"></a>
-## <img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%23E11D48" width="22" height="22" alt="" /> GitHub Analytics
+## <img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%23E11D48" width="22" height="22" alt="" /> GɪᴛHᴜʙ Aɴᴀʟʏᴛɪᴄꜱ
 <div align="center">
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BijoyRoyxxx&rank_icon=github&custom_title=Bijoy%20Roy%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&bg_color=0B0A0D&title_color=FAFAFA&icon_color=FB7185&text_color=D4D4D8&border_color=3B232D" alt="Bijoy Roy GitHub Stats"/>
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BijoyRoyxxx&layout=compact&langs_count=6&bg_color=0B0A0D&title_color=FAFAFA&text_color=D4D4D8&border_color=3B232D" alt="Bijoy Roy Top Languages"/>
@@ -697,7 +697,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- ECOSYSTEM MILESTONES -->
 <a id="ecosystem-milestones"></a>
-### <img src="https://api.iconify.design/lucide/award.svg?color=%23E11D48" width="20" height="20" alt="" /> Ecosystem Highlights
+### <img src="https://api.iconify.design/lucide/award.svg?color=%23E11D48" width="20" height="20" alt="" /> Eᴄᴏꜱʏꜱᴛᴇᴍ Hɪɢʜʟɪɢʜᴛꜱ
 
 <p align="center">
   <img src="./src/achievement-showcase.svg" alt="Interactive Ecosystem Highlights" width="100%" />
@@ -707,7 +707,7 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG tender & RFP
 
 <!-- CONTACT ME -->
 <a id="contact-me"></a>
-## <img src="https://api.iconify.design/lucide/send.svg?color=%23E11D48" width="22" height="22" alt="" /> Contact Me
+## <img src="https://api.iconify.design/lucide/send.svg?color=%23E11D48" width="22" height="22" alt="" /> Cᴏɴᴛᴀᴄᴛ Mᴇ
 <table align="center">
   <tr>
     <td align="center" width="96">
