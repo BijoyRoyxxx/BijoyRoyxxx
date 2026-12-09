@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 136" width="100%" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 130" width="100%" fill="none">
   <defs>
     <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#181216" stop-opacity="0.95"/>
@@ -10,70 +10,42 @@
       <stop offset="50%" stop-color="#171115"/>
       <stop offset="100%" stop-color="#0B0A0D"/>
     </linearGradient>
-    <linearGradient id="crestRose" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4C0519" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#9F1239" stop-opacity="0.92"/>
-      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.98"/>
-      <stop offset="78%" stop-color="#9F1239" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#4C0519" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="crestGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0"/>
-      <stop offset="28%" stop-color="#FDE68A" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#FFFBEB" stop-opacity="0.95"/>
-      <stop offset="72%" stop-color="#FDE68A" stop-opacity="0.72"/>
-      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
+    <linearGradient id="crest" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#522737" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#9F1239" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#FB7185" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#522737" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="footerClip">
-      <rect x="0" y="0" width="1400" height="136" rx="14"/>
+      <rect x="0" y="0" width="1400" height="130" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#footerClip)">
     <path fill="url(#wave1)">
-      <animate attributeName="d" dur="9.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
-        M 0 54 C 240 16, 460 66, 700 42 C 940 18, 1160 66, 1400 38 V 136 H 0 Z;
-        M 0 38 C 240 66, 460 18, 700 50 C 940 72, 1160 22, 1400 54 V 136 H 0 Z;
-        M 0 54 C 240 16, 460 66, 700 42 C 940 18, 1160 66, 1400 38 V 136 H 0 Z"/>
+      <animate attributeName="d" dur="10s" repeatCount="indefinite" values="
+        M 0 54 Q 350 16 700 46 T 1400 38 V 130 H 0 Z;
+        M 0 38 Q 350 70 700 34 T 1400 54 V 130 H 0 Z;
+        M 0 54 Q 350 16 700 46 T 1400 38 V 130 H 0 Z"/>
     </path>
     <path fill="url(#wave2)">
-      <animate attributeName="d" dur="7.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
-        M 0 68 C 250 32, 470 84, 700 58 C 930 32, 1150 82, 1400 52 V 136 H 0 Z;
-        M 0 52 C 250 82, 470 32, 700 66 C 930 88, 1150 34, 1400 68 V 136 H 0 Z;
-        M 0 68 C 250 32, 470 84, 700 58 C 930 32, 1150 82, 1400 52 V 136 H 0 Z"/>
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+        M 0 68 Q 350 36 700 62 T 1400 52 V 130 H 0 Z;
+        M 0 54 Q 350 84 700 48 T 1400 68 V 130 H 0 Z;
+        M 0 68 Q 350 36 700 62 T 1400 52 V 130 H 0 Z"/>
+    </path>
+    <path stroke="url(#crest)" stroke-width="1.8" fill="none">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+        M 0 68 Q 350 36 700 62 T 1400 52;
+        M 0 54 Q 350 84 700 48 T 1400 68;
+        M 0 68 Q 350 36 700 62 T 1400 52"/>
     </path>
 
-    <!-- Catmull Elastic Ribbon Aura, Rose Body & Lagging Gold Filament along crest -->
-    <path stroke="#881337" stroke-opacity="0.32" stroke-width="11" stroke-linecap="round" fill="none">
-      <animate attributeName="d" dur="7.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
-        M 0 68 C 250 32, 470 84, 700 58 C 930 32, 1150 82, 1400 52;
-        M 0 52 C 250 82, 470 32, 700 66 C 930 88, 1150 34, 1400 68;
-        M 0 68 C 250 32, 470 84, 700 58 C 930 32, 1150 82, 1400 52"/>
-    </path>
-    <path stroke="url(#crestRose)" stroke-width="4.4" stroke-linecap="round" fill="none">
-      <animate attributeName="d" dur="7.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
-        M 0 68 C 250 32, 470 84, 700 58 C 930 32, 1150 82, 1400 52;
-        M 0 52 C 250 82, 470 32, 700 66 C 930 88, 1150 34, 1400 68;
-        M 0 68 C 250 32, 470 84, 700 58 C 930 32, 1150 82, 1400 52"/>
-    </path>
-    <path stroke="url(#crestGold)" stroke-width="1.6" stroke-linecap="round" fill="none">
-      <animate attributeName="d" dur="8.1s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
-        M 0 66 C 260 36, 480 80, 700 57 C 920 35, 1140 78, 1400 54;
-        M 0 54 C 260 78, 480 35, 700 64 C 920 84, 1140 38, 1400 65;
-        M 0 66 C 260 36, 480 80, 700 57 C 920 35, 1140 78, 1400 54"/>
-    </path>
-    <g>
-      <circle r="7" fill="none" stroke="#FDE68A" stroke-opacity="0.55" stroke-width="1.2"/>
-      <circle r="3.4" fill="#FB7185"/>
-      <circle r="1.5" fill="#FFFBEB"/>
-      <animateMotion dur="6.4s" repeatCount="indefinite" path="M 30 66 C 270 36, 480 80, 700 58 C 920 36, 1130 78, 1370 54"/>
-    </g>
-
-    <text x="700" y="96" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#E4E4E7">
+    <text x="700" y="92" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#E4E4E7">
       ENGINEERED BY <tspan fill="#FAFAFA">BIJOY ROY</tspan>  <tspan fill="#FB7185">•</tspan>  SHADOWPULSE &amp; FULL-STACK AI
     </text>
-    <text x="700" y="118" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#A1A1AA">
-      Catmull Elastic Ribbon UI active across live pages • Explore the 2D/3D Arcade, Toolbox &amp; 100+ Lab
+    <text x="700" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#A1A1AA">
+      Play the Crimson Matrix above or explore the Dev Utility Toolbox if you enjoyed stopping by
     </text>
   </g>
 </svg>

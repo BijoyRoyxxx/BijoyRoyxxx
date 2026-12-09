@@ -47,37 +47,25 @@
     <text x="14" y="166" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">Torus • 4D Cube • Boids</text>
   </g>
 
-  <!-- Panel 2: #014 Catmull Elastic Ribbon Preview -->
+  <!-- Panel 2: Harmonic Lissajous Waveform -->
   <g transform="translate(292, 66)">
-    <rect width="248" height="184" rx="11" fill="#151217" stroke="#522737" stroke-width="1.2"/>
+    <rect width="248" height="184" rx="11" fill="#151217" stroke="#3B232D" stroke-width="1.2"/>
     <line x1="10" y1="1" x2="238" y2="1" stroke="#FFFFFF" stroke-opacity="0.08"/>
     <rect x="14" y="14" width="220" height="110" rx="8" fill="#0B0A0D" stroke="#2D2329"/>
-    <path stroke="#881337" stroke-opacity="0.34" stroke-width="10" stroke-linecap="round" fill="none">
-      <animate attributeName="d" dur="3.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
-        M 26 76 C 72 24, 118 112, 164 62 C 188 38, 206 52, 222 68;
-        M 26 60 C 72 110, 118 26, 164 76 C 188 96, 206 82, 222 64;
-        M 26 76 C 72 24, 118 112, 164 62 C 188 38, 206 52, 222 68"/>
+    <path stroke="#FB7185" stroke-width="2" fill="none">
+      <animate attributeName="d" dur="3.6s" repeatCount="indefinite" values="
+        M 28 69 Q 78 24 124 69 T 220 69;
+        M 28 69 Q 78 114 124 69 T 220 69;
+        M 28 69 Q 78 24 124 69 T 220 69"/>
     </path>
-    <path stroke="#FB7185" stroke-width="3.6" stroke-linecap="round" fill="none">
-      <animate attributeName="d" dur="3.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
-        M 26 76 C 72 24, 118 112, 164 62 C 188 38, 206 52, 222 68;
-        M 26 60 C 72 110, 118 26, 164 76 C 188 96, 206 82, 222 64;
-        M 26 76 C 72 24, 118 112, 164 62 C 188 38, 206 52, 222 68"/>
+    <path stroke="#FDE68A" stroke-width="1.6" fill="none">
+      <animate attributeName="d" dur="2.8s" repeatCount="indefinite" values="
+        M 28 69 Q 78 106 124 69 T 220 69;
+        M 28 69 Q 78 32 124 69 T 220 69;
+        M 28 69 Q 78 106 124 69 T 220 69"/>
     </path>
-    <path stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round" fill="none">
-      <animate attributeName="d" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="
-        M 26 74 C 76 30, 122 106, 164 64 C 188 42, 206 55, 222 67;
-        M 26 62 C 76 104, 122 32, 164 74 C 188 92, 206 79, 222 65;
-        M 26 74 C 76 30, 122 106, 164 64 C 188 42, 206 55, 222 67"/>
-    </path>
-    <circle r="3.4" fill="#FB7185">
-      <animateMotion dur="2.6s" repeatCount="indefinite" path="M 26 76 C 72 24, 118 112, 164 62 C 188 38, 206 52, 222 68"/>
-    </circle>
-    <circle r="1.5" fill="#FFFBEB">
-      <animateMotion dur="2.6s" repeatCount="indefinite" path="M 26 76 C 72 24, 118 112, 164 62 C 188 38, 206 52, 222 68"/>
-    </circle>
-    <text x="14" y="146" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FAFAFA">Catmull Ribbon &amp; FX</text>
-    <text x="14" y="166" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">Spring Spline • 20 Motion FX</text>
+    <text x="14" y="146" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FAFAFA">20 CSS / SVG Primitives</text>
+    <text x="14" y="166" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#A1A1AA">Inspect &amp; Copy Motion FX</text>
   </g>
 
   <!-- Panel 3: Orbital Radar Sweep -->

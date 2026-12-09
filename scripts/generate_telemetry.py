@@ -233,23 +233,9 @@ def main() -> None:
   <!-- Bottom Pulse & Engineering Milestones -->
   <g transform="translate(22, 348)">
     <rect width="1056" height="28" rx="8" fill="#151217" stroke="#3B232D" stroke-width="1"/>
-    <path stroke="#9F1239" stroke-opacity="0.45" stroke-width="4.2" stroke-linecap="round" fill="none">
-      <animate attributeName="d" dur="3.6s" repeatCount="indefinite" values="
-        M 14 14 C 42 5, 68 23, 94 14 C 112 8, 126 20, 140 14;
-        M 14 14 C 42 23, 68 5, 94 14 C 112 20, 126 8, 140 14;
-        M 14 14 C 42 5, 68 23, 94 14 C 112 8, 126 20, 140 14"/>
-    </path>
-    <path stroke="#FB7185" stroke-width="2" stroke-linecap="round" fill="none">
-      <animate attributeName="d" dur="3.6s" repeatCount="indefinite" values="
-        M 14 14 C 42 5, 68 23, 94 14 C 112 8, 126 20, 140 14;
-        M 14 14 C 42 23, 68 5, 94 14 C 112 20, 126 8, 140 14;
-        M 14 14 C 42 5, 68 23, 94 14 C 112 8, 126 20, 140 14"/>
-    </path>
-    <path stroke="#FDE68A" stroke-width="1.1" stroke-linecap="round" fill="none">
-      <animate attributeName="d" dur="4.0s" repeatCount="indefinite" values="
-        M 14 14 C 45 7, 70 21, 94 14 C 112 10, 126 18, 140 14;
-        M 14 14 C 45 21, 70 7, 94 14 C 112 18, 126 10, 140 14;
-        M 14 14 C 45 7, 70 21, 94 14 C 112 10, 126 18, 140 14"/>
+    <path d="M 14 14 H 54 L 62 6 L 70 22 L 78 9 L 86 19 L 94 14 H 140" stroke="#6B2A3E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 14 14 H 54 L 62 6 L 70 22 L 78 9 L 86 19 L 94 14 H 140" stroke="#FB7185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="28 140">
+      <animate attributeName="stroke-dashoffset" values="168;0" dur="2.4s" repeatCount="indefinite"/>
     </path>
     <text x="156" y="18" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185">FLAGSHIP:</text>
     <text x="234" y="18" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#E4E4E7">ShadowPulse (shadowpulse.in.net)  •  Multi-Agent AI  •  Full-Stack TS/React  •  FastAPI + pgvector</text>
