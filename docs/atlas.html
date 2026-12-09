@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bijoy Roy • 5,600+ Developer &amp; Engineering Utility Atlas</title>
+<style>
+  :root {
+    --bg0: #09090B;
+    --bg1: #110F13;
+    --panel: #151217;
+    --border: #3B232D;
+    --wine: #9F1239;
+    --wine-hi: #BE123C;
+    --rose: #FB7185;
+    --soft: #D4D4D8;
+    --gold: #FDE68A;
+    --text: #FAFAFA;
+    --muted: #A1A1AA;
+    --ok: #86EFAC;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse 980px 420px at 50% -10%, rgba(159, 18, 57, 0.18), transparent 70%),
+      var(--bg0);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 20px 16px 56px;
+  }
+  .shell { width: 100%; max-width: 1160px; display: flex; flex-direction: column; gap: 15px; }
+  .topbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 15px 20px; border-radius: 14px;
+    background: var(--bg1); border: 1px solid var(--border);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .pulse-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--rose); animation: dotP 1.8s infinite ease-in-out; }
+  @keyframes dotP { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.3); opacity: 0.55; } }
+  .brand h1 { font-size: 17px; font-weight: 700; letter-spacing: 0.4px; }
+  .brand span { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--muted); }
+  .nav-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pill-link {
+    text-decoration: none; color: var(--soft); background: #1A161C;
+    border: 1px solid var(--border); padding: 7px 12px; border-radius: 9px;
+    font-size: 12.5px; font-weight: 600; transition: all 0.15s ease;
+  }
+  .pill-link:hover { border-color: var(--wine); background: #27151D; color: #FFFFFF; }
+  .stats-row {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px;
+  }
+  .stat-card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+    padding: 12px 14px; display: flex; flex-direction: column; gap: 4px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+  .stat-k { font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; color: var(--muted); letter-spacing: 0.6px; }
+  .stat-v { font-size: 20px; font-weight: 800; color: var(--text); }
+  .controls-bar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+  }
+  .cats { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cat-btn {
+    background: var(--bg1); border: 1px solid var(--border); color: var(--soft);
+    border-radius: 9px; padding: 8px 13px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .cat-btn:hover { border-color: #6B2A3E; color: #FFFFFF; }
+  .cat-btn.active { background: #881337; border-color: var(--wine-hi); color: #FFFFFF; }
+  .search-box {
+    background: #0B0A0D; border: 1px solid var(--border); color: var(--text);
+    border-radius: 9px; padding: 9px 13px; font-size: 12.5px; flex: 1 1 320px; min-width: 260px; max-width: 100%; outline: none;
+    font-family: ui-monospace, Consolas, monospace;
+  }
+  .search-box:focus { border-color: var(--rose); }
+  .chip-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 11.5px; color: var(--muted); }
+  .q-chip {
+    background: #171319; border: 1px solid #382730; color: var(--soft); border-radius: 999px;
+    padding: 3px 10px; font-family: ui-monospace, Consolas, monospace; font-size: 11px; cursor: pointer;
+  }
+  .q-chip:hover { border-color: var(--rose); color: #FFFFFF; }
+  .pager-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 10px 14px; border-radius: 12px; background: var(--bg1); border: 1px solid var(--border);
+    font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--soft);
+  }
+  .pager-btns { display: flex; align-items: center; gap: 8px; }
+  .pg-btn {
+    background: #1D1820; border: 1px solid var(--border); color: var(--text); border-radius: 8px;
+    padding: 6px 12px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .pg-btn:hover:not(:disabled) { background: #881337; border-color: var(--wine-hi); }
+  .pg-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(264px, 1fr)); gap: 12px;
+  }
+  .item-card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 13px;
+    padding: 13px; display: flex; flex-direction: column; gap: 9px;
+    transition: border-color 0.15s ease;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+  .item-card:hover { border-color: #7A233D; }
+  .item-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .item-num {
+    font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 700;
+    color: var(--rose); background: #26141C; padding: 2px 7px; border-radius: 6px; border: 1px solid #4C1D2E;
+  }
+  .item-tag { font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; color: var(--muted); }
+  .item-title { font-size: 14px; font-weight: 700; color: var(--text); word-break: break-word; }
+  .item-desc { font-size: 11.5px; color: var(--soft); line-height: 1.4; }
+  .mini-out {
+    background: #0B0A0D; border: 1px solid #2D2228; border-radius: 8px; padding: 8px 10px;
+    font-family: ui-monospace, Consolas, monospace; font-size: 11px; color: var(--ok);
+    display: flex; flex-direction: column; gap: 6px; word-break: break-word;
+  }
+  .mini-in {
+    background: #141217; border: 1px solid #3B232D; color: var(--text); border-radius: 6px;
+    padding: 5px 8px; font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; width: 100%; outline: none;
+  }
+  .mini-in:focus { border-color: var(--rose); }
+  .glyph-box {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: #0B0A0D; border: 1px solid #2D2228; border-radius: 8px; padding: 8px 12px;
+  }
+  .glyph-char { font-size: 26px; line-height: 1; color: #FAFAFA; min-width: 34px; text-align: center; }
+  .glyph-meta { font-family: ui-monospace, Consolas, monospace; font-size: 10.5px; color: var(--soft); word-break: break-word; }
+  .swatch-bar { height: 22px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.18); }
+  .act-btn {
+    margin-top: auto; background: #1D1820; color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+    transition: all 0.14s ease;
+  }
+  .act-btn:hover { background: #881337; border-color: var(--wine-hi); color: #FFFFFF; }
+  .toast {
+    position: fixed; bottom: 20px; right: 20px; background: #881337; color: #FFFFFF;
+    border: 1px solid #FB7185; padding: 10px 16px; border-radius: 10px; font-size: 12.5px;
+    font-weight: 600; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; z-index: 99;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="pulse-dot"></div>
+      <div>
+        <h1 id="atlasHeading">BIJOY ROY // 5,684+ ENGINEERING &amp; DEV UTILITY ATLAS</h1>
+        <span>CONVERTERS • CLI / SQL COMMANDS • REGEX / HTTP / WCAG • AI VRAM &amp; CS CALCS • UNICODE / CSS</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a class="pill-link" href="./index.html">🕹️ 2D Arcade</a>
+      <a class="pill-link" href="./3d.html">🧊 3D Arcade</a>
+      <a class="pill-link" href="./tools.html">🧰 Dev Toolbox</a>
+      <a class="pill-link" href="./lab.html">🧪 100+ FX Lab</a>
+      <a class="pill-link" href="https://shadowpulse.in.net" target="_blank">🍷 ShadowPulse</a>
+      <a class="pill-link" href="https://github.com/BijoyRoyxxx/BijoyRoyxxx" target="_blank">💻 GitHub</a>
+    </div>
+  </header>
+
+  <section class="stats-row" id="statsRow"></section>
+
+  <div class="controls-bar">
+    <div class="cats" id="catBar">
+      <button class="cat-btn active" data-cat="all">All Modules</button>
+      <button class="cat-btn" data-cat="conv">⚡ Converters</button>
+      <button class="cat-btn" data-cat="cli">💻 CLI &amp; SQL</button>
+      <button class="cat-btn" data-cat="ref">🔍 Regex, HTTP &amp; WCAG</button>
+      <button class="cat-btn" data-cat="calc">🧠 AI, Math &amp; CS Calcs</button>
+      <button class="cat-btn" data-cat="sym">✨ Symbols &amp; Tokens</button>
+    </div>
+    <input class="search-box" id="searchBox" type="text" placeholder="Search 5,600+ utilities (e.g. pgvector, chmod, uuid, cidr, k8s)..." />
+  </div>
+
+  <div class="chip-row">
+    <span>Quick filters:</span>
+    <button class="q-chip" data-q="pgvector">pgvector</button>
+    <button class="q-chip" data-q="chmod">chmod</button>
+    <button class="q-chip" data-q="cidr">cidr</button>
+    <button class="q-chip" data-q="vram">vram</button>
+    <button class="q-chip" data-q="regex">regex</button>
+    <button class="q-chip" data-q="kubectl">kubectl</button>
+    <button class="q-chip" data-q="docker">docker</button>
+    <button class="q-chip" data-q="http ">http</button>
+    <button class="q-chip" data-q="wcag">wcag</button>
+    <button class="q-chip" data-q="gradient">gradient</button>
+    <button class="q-chip" data-q="">clear</button>
+  </div>
+
+  <div class="pager-bar" id="topPager"></div>
+  <main class="grid" id="atlasGrid"></main>
+  <div class="pager-bar" id="botPager"></div>
+</div>
+<div class="toast" id="toast">Copied!</div>
+
+<script src="./atlas-data.js"></script>
+<script>
+(() => {
+  const ITEMS = window.buildAtlasCatalog();
+  const PAGE_SIZE = 48;
+  const counts = { all: ITEMS.length, conv: 0, cli: 0, ref: 0, calc: 0, sym: 0 };
+  ITEMS.forEach(it => { counts[it.cat] = (counts[it.cat] || 0) + 1; });
+
+  document.getElementById("atlasHeading").textContent =
+    `BIJOY ROY // ${ITEMS.length.toLocaleString()} ENGINEERING & DEV UTILITY ATLAS`;
+
+  const STAT_CARDS = [
+    ["TOTAL USEFUL TOOLS", ITEMS.length.toLocaleString(), "#FAFAFA"],
+    ["UNIT & NET CONVERTERS", counts.conv.toLocaleString(), "#FB7185"],
+    ["CLI / SQL RECIPES", counts.cli.toLocaleString(), "#FDE68A"],
+    ["REGEX / HTTP / WCAG", counts.ref.toLocaleString(), "#86EFAC"],
+    ["AI / MATH / CS CALCS", counts.calc.toLocaleString(), "#FB7185"],
+    ["ICONS / TOKENS / CSS", counts.sym.toLocaleString(), "#D4D4D8"]
+  ];
+  document.getElementById("statsRow").innerHTML = STAT_CARDS.map(([k, v, col]) =>
+    `<div class="stat-card"><span class="stat-k">${k}</span><span class="stat-v" style="color:${col};">${v}</span></div>`
+  ).join("");
+
+  const catLabels = {
+    all: `All (${counts.all.toLocaleString()})`,
+    conv: `⚡ Converters (${counts.conv.toLocaleString()})`,
+    cli: `💻 CLI & SQL (${counts.cli.toLocaleString()})`,
+    ref: `🔍 Regex/HTTP/WCAG (${counts.ref.toLocaleString()})`,
+    calc: `🧠 AI/Math/CS (${counts.calc.toLocaleString()})`,
+    sym: `✨ Icons/Tokens (${counts.sym.toLocaleString()})`
+  };
+  document.querySelectorAll("#catBar .cat-btn").forEach(b => {
+    if (catLabels[b.dataset.cat]) b.textContent = catLabels[b.dataset.cat];
+  });
+
+  const toastEl = document.getElementById("toast");
+  function showToast(msg) {
+    toastEl.textContent = msg; toastEl.classList.add("show");
+    clearTimeout(showToast.tm); showToast.tm = setTimeout(() => toastEl.classList.remove("show"), 1800);
+  }
+  async function copyText(txt, label) {
+    try { await navigator.clipboard.writeText(txt); showToast(`Copied ${label}`); }
+    catch { showToast(`Ready: ${label}`); }
+  }
+  const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+  let curCat = new URLSearchParams(location.search).get("cat") || "all";
+  if (!["all", "conv", "cli", "ref", "calc", "sym"].includes(curCat)) curCat = "all";
+  const initQ = new URLSearchParams(location.search).get("q") || "";
+  const searchBox = document.getElementById("searchBox");
+  searchBox.value = initQ;
+  let curPage = 1;
+
+  function filteredList() {
+    const q = searchBox.value.trim().toLowerCase();
+    return ITEMS.filter(it => {
+      if (curCat !== "all" && it.cat !== curCat) return false;
+      if (!q) return true;
+      return it.title.toLowerCase().includes(q) || it.desc.toLowerCase().includes(q) || it.tag.toLowerCase().includes(q) || String(it.id) === q.replace(/^#/, "");
+    });
+  }
+
+  function renderPager(el, total, pages) {
+    const start = total ? (curPage - 1) * PAGE_SIZE + 1 : 0;
+    const end = Math.min(total, curPage * PAGE_SIZE);
+    el.innerHTML = `
+      <span>Showing <strong>${start}–${end}</strong> of <strong>${total.toLocaleString()}</strong> matches (Page ${pages ? curPage : 0}/${pages})</span>
+      <div class="pager-btns">
+        <button class="pg-btn" data-act="first" ${curPage <= 1 ? "disabled" : ""}>« First</button>
+        <button class="pg-btn" data-act="prev" ${curPage <= 1 ? "disabled" : ""}>◀ Prev</button>
+        <button class="pg-btn" data-act="next" ${curPage >= pages ? "disabled" : ""}>Next ▶</button>
+        <button class="pg-btn" data-act="last" ${curPage >= pages ? "disabled" : ""}>Last »</button>
+      </div>
+    `;
+    el.querySelectorAll("button.pg-btn").forEach(btn => {
+      btn.onclick = () => {
+        const act = btn.dataset.act;
+        if (act === "first") curPage = 1;
+        else if (act === "prev") curPage = Math.max(1, curPage - 1);
+        else if (act === "next") curPage = Math.min(pages, curPage + 1);
+        else if (act === "last") curPage = Math.max(1, pages);
+        renderAll(true);
+      };
+    });
+  }
+
+  function renderAll(scrollTop = false) {
+    const list = filteredList();
+    const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    if (curPage > pages) curPage = pages;
+    const slice = list.slice((curPage - 1) * PAGE_SIZE, curPage * PAGE_SIZE);
+
+    renderPager(document.getElementById("topPager"), list.length, list.length ? pages : 0);
+    renderPager(document.getElementById("botPager"), list.length, list.length ? pages : 0);
+
+    const grid = document.getElementById("atlasGrid");
+    grid.innerHTML = "";
+    slice.forEach(it => {
+      const card = document.createElement("article");
+      card.className = "item-card";
+      let bodyHtml = "";
+      let copyVal = it.copy || "";
+
+      if (it.kind === "eval" || it.kind === "tpl") {
+        const initOut = it.fn(it.def || "");
+        copyVal = initOut;
+        bodyHtml = `<div class="mini-out"><input class="mini-in" value="${esc(it.def || "")}" placeholder="${esc(it.ph || "")}" /><span data-out>${esc(initOut)}</span></div>`;
+      } else if (it.kind === "glyph") {
+        bodyHtml = `<div class="glyph-box"><div class="glyph-char">${esc(it.glyph)}</div><div class="glyph-meta">${esc(it.out)}</div></div>`;
+      } else {
+        const sw = it.swatch ? `<div class="swatch-bar" style="background:${esc(it.swatch)};"></div>` : "";
+        bodyHtml = `${sw}<div class="mini-out" style="color:#E4E4E7;">${esc(it.out || it.copy || it.title)}</div>`;
+      }
+
+      card.innerHTML = `
+        <div class="item-top"><span class="item-num">#${String(it.id).padStart(4, "0")}</span><span class="item-tag">${esc(it.tag)}</span></div>
+        <div class="item-title">${esc(it.title)}</div>
+        <div class="item-desc">${esc(it.desc)}</div>
+        ${bodyHtml}
+        <button class="act-btn">${it.kind === "eval" ? "⚡ Evaluate & Copy Result" : it.kind === "tpl" ? "📋 Copy Command" : "📋 Copy Value"}</button>
+      `;
+
+      const btn = card.querySelector("button.act-btn");
+      if (it.kind === "eval" || it.kind === "tpl") {
+        const inp = card.querySelector("input.mini-in");
+        const outEl = card.querySelector("[data-out]");
+        const sync = () => {
+          const val = it.fn(inp.value);
+          outEl.textContent = val;
+          return val;
+        };
+        inp.addEventListener("input", sync);
+        btn.onclick = () => copyText(sync(), `#${it.id}`);
+      } else {
+        btn.onclick = () => copyText(copyVal, `#${it.id} ${it.title}`);
+      }
+      grid.appendChild(card);
+    });
+    if (scrollTop) document.getElementById("topPager").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  document.querySelectorAll("#catBar .cat-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.cat === curCat);
+    b.onclick = () => {
+      curCat = b.dataset.cat;
+      curPage = 1;
+      document.querySelectorAll("#catBar .cat-btn").forEach(x => x.classList.toggle("active", x === b));
+      renderAll();
+    };
+  });
+  searchBox.addEventListener("input", () => { curPage = 1; renderAll(); });
+  document.querySelectorAll(".q-chip").forEach(c => {
+    c.onclick = () => { searchBox.value = c.dataset.q; curPage = 1; renderAll(); };
+  });
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

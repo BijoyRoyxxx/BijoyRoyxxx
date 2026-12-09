@@ -25,6 +25,7 @@
 [![3D Arcade Live](https://img.shields.io/badge/3D_ARCADE-PLAY_8_GAMES-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 [![Dev Toolbox](https://img.shields.io/badge/DEV_TOOLBOX-6_UTILITIES-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
 [![Motion Lab](https://img.shields.io/badge/MOTION_LAB-100+_MODULES-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
+[![Dev Atlas](https://img.shields.io/badge/DEV_ATLAS-5%2C684+_TOOLS-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html)
 
 <br/>
 
@@ -33,6 +34,7 @@
 [![3D Arcade](https://img.shields.io/badge/3D_Web_Arcade-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/3d.html)
 [![Toolbox](https://img.shields.io/badge/Dev_Toolbox-9F1239?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/tools.html)
 [![FX Lab](https://img.shields.io/badge/100+_FX_Lab-881337?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html)
+[![Dev Atlas](https://img.shields.io/badge/5%2C684+_Atlas-BE123C?style=flat-square)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html)
 [![Cockpit](https://img.shields.io/badge/Cockpit-27272A?style=flat-square)](#developer-cockpit)
 [![Capabilities](https://img.shields.io/badge/Capabilities-27272A?style=flat-square)](#engineering-capabilities)
 [![Playables](https://img.shields.io/badge/In--README_Games-27272A?style=flat-square)](#interactive-playables)
@@ -213,6 +215,32 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
 [![20 Micro Tools](https://img.shields.io/badge/20_INTERACTIVE-MICRO_TOOLS-3F3F46?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html?cat=widget)
 
 <sub><i>Searchable 100-module playground featuring real-time HiDPI shaders (4D Tesseract, Torus, Boids, Fourier), copyable CSS/SVG animations, stack presets, procedural Web Audio SFX &amp; live dev calculators!</i></sub>
+
+</div>
+
+<p align="center"><img src="./src/glow-divider.svg" width="100%" alt="divider" /></p>
+
+<!-- 5,684+ ENGINEERING & DEV UTILITY ATLAS -->
+<a id="dev-atlas"></a>
+## 🧭 Engineering &amp; Developer Utility Atlas — *5,684 Searchable Live Tools!*
+
+<p align="center">
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html" target="_blank">
+    <img src="./src/engineering-atlas-banner.svg" alt="5,684+ Engineering & Developer Utility Atlas" width="100%" />
+  </a>
+</p>
+
+<div align="center">
+
+[![Launch 5,684+ Atlas](https://img.shields.io/badge/DEV_ATLAS-EXPLORE_5%2C684+_TOOLS-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html)
+[![1,451 Converters](https://img.shields.io/badge/1%2C451_LIVE-CONVERTERS-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html?cat=conv)
+[![758 CLI & SQL](https://img.shields.io/badge/758_PARAM-CLI_%26_SQL-881337?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html?cat=cli)
+<br/>
+[![808 Regex & WCAG](https://img.shields.io/badge/808_REGEX-HTTP_%26_WCAG-9F1239?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html?cat=ref)
+[![825 AI & CS Calcs](https://img.shields.io/badge/825_AI_VRAM-SLA_%26_MATH-BE123C?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html?cat=calc)
+[![1,842 Icons & CSS](https://img.shields.io/badge/1%2C842_ICONS-TOKENS_%26_CSS-3F3F46?style=for-the-badge&labelColor=18181B)](https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html?cat=sym)
+
+<sub><i>100% browser-private paginated suite indexing <b>5,684 verified tools</b>: SI/IEC/CIDR/chmod converters, parameterized Git/Docker/K8s/pgvector commands, live Regex &amp; WCAG palette evaluators, LLM VRAM &amp; SLA budgets, plus copyable Unicode/CSS assets!</i></sub>
 
 </div>
 
@@ -664,6 +692,9 @@ git clone https://github.com/BijoyRoyxxx/tenderpulseAI.git    # RAG-based B2B te
   </a>
   <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/lab.html" target="_blank">
     <img src="https://img.shields.io/badge/OPEN_MOTION_LAB-100+_FX_%26_SHADERS-BE123C?style=for-the-badge&labelColor=18181B" alt="Open 100+ Motion Lab" />
+  </a>
+  <a href="https://bijoyroyxxx.github.io/BijoyRoyxxx/atlas.html" target="_blank">
+    <img src="https://img.shields.io/badge/OPEN_DEV_ATLAS-5%2C684+_UTILITIES-881337?style=for-the-badge&labelColor=18181B" alt="Open 5,684+ Dev Atlas" />
   </a>
 </p>
 
